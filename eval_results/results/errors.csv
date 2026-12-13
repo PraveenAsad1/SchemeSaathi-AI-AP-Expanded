@@ -1,0 +1,16 @@
+case_id,scheme,gold,pred,reason
+C0012,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0042,PMAYG,ineligible,eligible,App rules passed; gold ineligibility cites PMAYG-v1-E4
+C0053,PMAYG,ineligible,eligible,App rules passed; gold ineligibility cites PMAYG-v1-E4
+C0055,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0071,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0085,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0193,PMAYG,ineligible,eligible,App rules passed; gold ineligibility cites PMAYG-v1-E4
+C0294,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0304,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0321,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0372,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0383,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0404,PMKISAN,eligible,ineligible,"App failed PMKISAN-v2-E5; gold cites PMKISAN-v1-E1, PMKISAN-v1-E2, PMKISAN-v1-E3, PMKISAN-v1-E4, PMKISAN-v1-R1"
+C0418,PMAYG,eligible,ineligible,"App failed PMAYG-v2-E2; gold cites PMAYG-v2-E1, PMAYG-v2-E2, PMAYG-v2-E3, PMAYG-v2-E4, PMAYG-v2-R1, PMAYG-v2-R2"
+C0512,PMAYG,ineligible,eligible,App rules passed; gold ineligibility cites PMAYG-v1-E4

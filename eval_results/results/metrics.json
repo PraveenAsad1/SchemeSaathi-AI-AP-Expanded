@@ -1,0 +1,1774 @@
+{
+  "generated_utc": "2026-12-13T08:19:28.933267+00:00",
+  "random_seed": 20261213,
+  "eligibility": {
+    "scored_labels": [
+      "eligible",
+      "ineligible"
+    ],
+    "overall": {
+      "n": 810,
+      "accuracy": 0.9654320987654321,
+      "macro_f1": 0.9648751115075825,
+      "classes": {
+        "eligible": {
+          "precision": 0.9770114942528736,
+          "recall": 0.9444444444444444,
+          "f1": 0.96045197740113,
+          "support": 360
+        },
+        "ineligible": {
+          "precision": 0.9567099567099567,
+          "recall": 0.9822222222222222,
+          "f1": 0.9692982456140351,
+          "support": 450
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "eligible",
+          "ineligible"
+        ],
+        "matrix": [
+          [
+            340,
+            20
+          ],
+          [
+            8,
+            442
+          ]
+        ]
+      }
+    },
+    "by_scheme": {
+      "PMKISAN": {
+        "n": 135,
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.8581932773109243,
+        "classes": {
+          "eligible": {
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 60
+          },
+          "ineligible": {
+            "precision": 0.8064516129032258,
+            "recall": 1.0,
+            "f1": 0.8928571428571428,
+            "support": 75
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              42,
+              18
+            ],
+            [
+              0,
+              75
+            ]
+          ]
+        }
+      },
+      "PMJAY": {
+        "n": 135,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "classes": {
+          "eligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 60
+          },
+          "ineligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 75
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              60,
+              0
+            ],
+            [
+              0,
+              75
+            ]
+          ]
+        }
+      },
+      "NSAP_IGNOAPS": {
+        "n": 135,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "classes": {
+          "eligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 60
+          },
+          "ineligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 75
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              60,
+              0
+            ],
+            [
+              0,
+              75
+            ]
+          ]
+        }
+      },
+      "PMAYG": {
+        "n": 135,
+        "accuracy": 0.9259259259259259,
+        "macro_f1": 0.9255952380952381,
+        "classes": {
+          "eligible": {
+            "precision": 0.8787878787878788,
+            "recall": 0.9666666666666667,
+            "f1": 0.9206349206349207,
+            "support": 60
+          },
+          "ineligible": {
+            "precision": 0.9710144927536232,
+            "recall": 0.8933333333333333,
+            "f1": 0.9305555555555556,
+            "support": 75
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              58,
+              2
+            ],
+            [
+              8,
+              67
+            ]
+          ]
+        }
+      },
+      "PMUY": {
+        "n": 135,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "classes": {
+          "eligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 60
+          },
+          "ineligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 75
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              60,
+              0
+            ],
+            [
+              0,
+              75
+            ]
+          ]
+        }
+      },
+      "SSY": {
+        "n": 135,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "classes": {
+          "eligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 60
+          },
+          "ineligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 75
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              60,
+              0
+            ],
+            [
+              0,
+              75
+            ]
+          ]
+        }
+      }
+    },
+    "by_gold_policy_version": {
+      "1": {
+        "n": 669,
+        "accuracy": 0.9611360239162929,
+        "macro_f1": 0.9604358111181877,
+        "classes": {
+          "eligible": {
+            "precision": 0.9719298245614035,
+            "recall": 0.9389830508474576,
+            "f1": 0.9551724137931034,
+            "support": 295
+          },
+          "ineligible": {
+            "precision": 0.953125,
+            "recall": 0.9786096256684492,
+            "f1": 0.9656992084432718,
+            "support": 374
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              277,
+              18
+            ],
+            [
+              8,
+              366
+            ]
+          ]
+        }
+      },
+      "2": {
+        "n": 141,
+        "accuracy": 0.9858156028368794,
+        "macro_f1": 0.9856939935064934,
+        "classes": {
+          "eligible": {
+            "precision": 1.0,
+            "recall": 0.9692307692307692,
+            "f1": 0.9843749999999999,
+            "support": 65
+          },
+          "ineligible": {
+            "precision": 0.9743589743589743,
+            "recall": 1.0,
+            "f1": 0.9870129870129869,
+            "support": 76
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              63,
+              2
+            ],
+            [
+              0,
+              76
+            ]
+          ]
+        }
+      }
+    },
+    "by_tag": {
+      "boundary": {
+        "n": 65,
+        "accuracy": 0.8,
+        "macro_f1": 0.7982812126999284,
+        "classes": {
+          "eligible": {
+            "precision": 0.7837837837837838,
+            "recall": 0.8529411764705882,
+            "f1": 0.8169014084507041,
+            "support": 34
+          },
+          "ineligible": {
+            "precision": 0.8214285714285714,
+            "recall": 0.7419354838709677,
+            "f1": 0.7796610169491526,
+            "support": 31
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              29,
+              5
+            ],
+            [
+              8,
+              23
+            ]
+          ]
+        }
+      },
+      "clear_eligible": {
+        "n": 360,
+        "accuracy": 0.9444444444444444,
+        "macro_f1": 0.4857142857142857,
+        "classes": {
+          "eligible": {
+            "precision": 1.0,
+            "recall": 0.9444444444444444,
+            "f1": 0.9714285714285714,
+            "support": 360
+          },
+          "ineligible": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              340,
+              20
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "exclusion_hit": {
+        "n": 173,
+        "accuracy": 0.953757225433526,
+        "macro_f1": 0.4881656804733728,
+        "classes": {
+          "eligible": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ineligible": {
+            "precision": 1.0,
+            "recall": 0.953757225433526,
+            "f1": 0.9763313609467456,
+            "support": 173
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              165
+            ]
+          ]
+        }
+      },
+      "missing_information": {
+        "n": 0,
+        "accuracy": null,
+        "macro_f1": null,
+        "classes": {
+          "eligible": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ineligible": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "multiple_violations": {
+        "n": 214,
+        "accuracy": 1.0,
+        "macro_f1": 0.5,
+        "classes": {
+          "eligible": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ineligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 214
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              214
+            ]
+          ]
+        }
+      },
+      "single_violation": {
+        "n": 207,
+        "accuracy": 1.0,
+        "macro_f1": 0.5,
+        "classes": {
+          "eligible": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ineligible": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 207
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              207
+            ]
+          ]
+        }
+      },
+      "temporal_sensitive": {
+        "n": 59,
+        "accuracy": 0.5254237288135594,
+        "macro_f1": 0.5241935483870968,
+        "classes": {
+          "eligible": {
+            "precision": 0.68,
+            "recall": 0.4594594594594595,
+            "f1": 0.5483870967741935,
+            "support": 37
+          },
+          "ineligible": {
+            "precision": 0.4117647058823529,
+            "recall": 0.6363636363636364,
+            "f1": 0.5,
+            "support": 22
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "eligible",
+            "ineligible"
+          ],
+          "matrix": [
+            [
+              17,
+              20
+            ],
+            [
+              8,
+              14
+            ]
+          ]
+        }
+      }
+    },
+    "misclassified_case_count": 28,
+    "errors_csv_rows": 15
+  },
+  "clause_attribution": {
+    "overall": {
+      "n": 450,
+      "exact_match_rate": 0.7088888888888889,
+      "clause_precision": 0.7840112201963534,
+      "clause_recall": 0.7615803814713896,
+      "clause_f1": 0.7726330338631651,
+      "mean_jaccard": 0.7177777777777777,
+      "micro_counts": {
+        "tp": 559,
+        "fp": 154,
+        "fn": 175
+      }
+    },
+    "by_gold_policy_version": {
+      "1": {
+        "n": 374,
+        "exact_match_rate": 0.6497326203208557,
+        "clause_precision": 0.7398648648648649,
+        "clause_recall": 0.7145187601957586,
+        "clause_f1": 0.7269709543568464,
+        "mean_jaccard": 0.660427807486631,
+        "micro_counts": {
+          "tp": 438,
+          "fp": 154,
+          "fn": 175
+        }
+      },
+      "2": {
+        "n": 76,
+        "exact_match_rate": 1.0,
+        "clause_precision": 1.0,
+        "clause_recall": 1.0,
+        "clause_f1": 1.0,
+        "mean_jaccard": 1.0,
+        "micro_counts": {
+          "tp": 121,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    }
+  },
+  "temporal": {
+    "n": 59,
+    "accuracy": 0.5254237288135594,
+    "by_gold_policy_version": {
+      "1": {
+        "n": 30,
+        "accuracy": 0.13333333333333333
+      },
+      "2": {
+        "n": 29,
+        "accuracy": 0.9310344827586207
+      }
+    },
+    "selects_version_by_application_date": false
+  },
+  "needs_more_info": {
+    "n": 144,
+    "refusal_count": 144,
+    "refusal_rate": 1.0,
+    "correct_field_names_count": 126,
+    "correct_refusal_and_names_count": 126,
+    "correct_refusal_and_names_rate": 0.875,
+    "unmapped_gold_field_count": 0,
+    "naming_mismatches_by_scheme": {
+      "PMAYG": 1,
+      "PMKISAN": 1,
+      "SSY": 16
+    },
+    "expected_labels_not_returned": {
+      "Age of the girl child (years)": 16,
+      "Land owned (acres)": 1,
+      "Number of rooms in the house": 1
+    },
+    "unexpected_labels_returned": {}
+  },
+  "latency": {
+    "eligibility_rules": {
+      "n": 954,
+      "mean_ms": 0.0014144727467103563,
+      "p50_ms": 0.0011825000001408625,
+      "p95_ms": 0.0021951499775241254,
+      "p99_ms": 0.003052170059163489,
+      "requests_per_second": 607206.6646686869,
+      "percentile_method": "linear interpolation at (n - 1) * p"
+    },
+    "api_eligibility_test_client": {
+      "n": 954,
+      "mean_ms": 6.373402395181896,
+      "p50_ms": 5.234344499967847,
+      "p95_ms": 13.069130649978433,
+      "p99_ms": 17.583189070255692,
+      "requests_per_second": 156.7202323371738,
+      "percentile_method": "linear interpolation at (n - 1) * p",
+      "status_counts": {
+        "200": 954
+      }
+    },
+    "warmup_rule_calls": 50,
+    "timed_rule_cases": 954,
+    "timed_api_cases": 954
+  },
+  "assistant": {
+    "api_key_configured": true,
+    "question_count": 30,
+    "runs": {
+      "with_configured_key": {
+        "run_label": "with_configured_key",
+        "api_key_configured": true,
+        "ai_attempted": true,
+        "n": 30,
+        "latency": {
+          "n": 30,
+          "mean_ms": 300.8194927667167,
+          "p50_ms": 285.8181095000418,
+          "p95_ms": 404.3919314999812,
+          "p99_ms": 548.1462028397938,
+          "requests_per_second": null,
+          "percentile_method": "linear interpolation at (n - 1) * p"
+        },
+        "response_mode_counts": {
+          "fallback": 30
+        },
+        "status_counts": {
+          "200": 30
+        },
+        "ai_error_count": 30,
+        "ai_error_rate": 1.0,
+        "hit_at_5_rate": 0.5333333333333333,
+        "language_metrics": {
+          "en": {
+            "n": 10,
+            "hit_at_5_rate": 1.0,
+            "language_match_rate": 1.0,
+            "language_check_n": 10
+          },
+          "te": {
+            "n": 7,
+            "hit_at_5_rate": 0.0,
+            "language_match_rate": 0.0,
+            "language_check_n": 7
+          },
+          "hi": {
+            "n": 7,
+            "hit_at_5_rate": 0.0,
+            "language_match_rate": 0.0,
+            "language_check_n": 7
+          },
+          "tenglish": {
+            "n": 6,
+            "hit_at_5_rate": 1.0,
+            "language_match_rate": null,
+            "language_check_n": 0
+          }
+        },
+        "responses": [
+          {
+            "id": "en01",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1100
+          },
+          {
+            "id": "en02",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 996
+          },
+          {
+            "id": "en03",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1066
+          },
+          {
+            "id": "en04",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 918
+          },
+          {
+            "id": "en05",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 988
+          },
+          {
+            "id": "en06",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 963
+          },
+          {
+            "id": "en07",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1015
+          },
+          {
+            "id": "en08",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1051
+          },
+          {
+            "id": "en09",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1085
+          },
+          {
+            "id": "en10",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 283
+          },
+          {
+            "id": "te01",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te02",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te03",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te04",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te05",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te06",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te07",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi01",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi02",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi03",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi04",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi05",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi06",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi07",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te-en01",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 1100
+          },
+          {
+            "id": "te-en02",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 996
+          },
+          {
+            "id": "te-en03",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 291
+          },
+          {
+            "id": "te-en04",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 987
+          },
+          {
+            "id": "te-en05",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 996
+          },
+          {
+            "id": "te-en06",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 946
+          }
+        ]
+      },
+      "fallback_no_key": {
+        "run_label": "fallback_no_key",
+        "api_key_configured": false,
+        "ai_attempted": false,
+        "n": 30,
+        "latency": {
+          "n": 30,
+          "mean_ms": 8.888456666666874,
+          "p50_ms": 8.835593499952665,
+          "p95_ms": 10.065799400035758,
+          "p99_ms": 10.771706319997065,
+          "requests_per_second": null,
+          "percentile_method": "linear interpolation at (n - 1) * p"
+        },
+        "response_mode_counts": {
+          "fallback": 30
+        },
+        "status_counts": {
+          "200": 30
+        },
+        "ai_error_count": null,
+        "ai_error_rate": null,
+        "hit_at_5_rate": 0.5333333333333333,
+        "language_metrics": {
+          "en": {
+            "n": 10,
+            "hit_at_5_rate": 1.0,
+            "language_match_rate": 1.0,
+            "language_check_n": 10
+          },
+          "te": {
+            "n": 7,
+            "hit_at_5_rate": 0.0,
+            "language_match_rate": 0.0,
+            "language_check_n": 7
+          },
+          "hi": {
+            "n": 7,
+            "hit_at_5_rate": 0.0,
+            "language_match_rate": 0.0,
+            "language_check_n": 7
+          },
+          "tenglish": {
+            "n": 6,
+            "hit_at_5_rate": 1.0,
+            "language_match_rate": null,
+            "language_check_n": 0
+          }
+        },
+        "responses": [
+          {
+            "id": "en01",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1100
+          },
+          {
+            "id": "en02",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 996
+          },
+          {
+            "id": "en03",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1066
+          },
+          {
+            "id": "en04",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 918
+          },
+          {
+            "id": "en05",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 988
+          },
+          {
+            "id": "en06",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 963
+          },
+          {
+            "id": "en07",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1015
+          },
+          {
+            "id": "en08",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1051
+          },
+          {
+            "id": "en09",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 1085
+          },
+          {
+            "id": "en10",
+            "language": "en",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": true,
+            "answer_length": 283
+          },
+          {
+            "id": "te01",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te02",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te03",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te04",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te05",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te06",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te07",
+            "language": "te",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi01",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi02",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi03",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi04",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi05",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi06",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "hi07",
+            "language": "hi",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": false,
+            "language_match": false,
+            "answer_length": 212
+          },
+          {
+            "id": "te-en01",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 1100
+          },
+          {
+            "id": "te-en02",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 996
+          },
+          {
+            "id": "te-en03",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 291
+          },
+          {
+            "id": "te-en04",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 987
+          },
+          {
+            "id": "te-en05",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 996
+          },
+          {
+            "id": "te-en06",
+            "language": "tenglish",
+            "mode": "fallback",
+            "status_code": 200,
+            "hit_at_5": true,
+            "language_match": null,
+            "answer_length": 946
+          }
+        ]
+      }
+    },
+    "language_order": [
+      "en",
+      "te",
+      "hi",
+      "tenglish"
+    ],
+    "language_names": {
+      "en": "English",
+      "te": "Telugu",
+      "hi": "Hindi",
+      "tenglish": "Tenglish"
+    },
+    "language_check": {
+      "English": "at least 60% of Unicode letters are ASCII Latin",
+      "Telugu": "at least one Telugu-range letter (U+0C00–U+0C7F)",
+      "Hindi": "at least one Devanagari-range letter (U+0900–U+097F)",
+      "Tenglish": "recorded only; language match is not scored"
+    }
+  },
+  "corpus": {
+    "scheme_catalog_count_in_state_schemes_json": 24,
+    "scheme_counts_by_state": {
+      "Andhra Pradesh": 11,
+      "Central Government": 11,
+      "Telangana": 2
+    },
+    "scheme_counts_by_category": {
+      "Agriculture & Rural Development": 1,
+      "Agriculture & Rural Development / Business & Entrepreneurship": 1,
+      "Agriculture & Rural Development / Digital Services": 1,
+      "Education": 3,
+      "Education & Learning": 1,
+      "Education & Learning / Social Welfare": 1,
+      "Farmers": 2,
+      "Health & Wellness": 1,
+      "Health & Wellness / Social Welfare": 1,
+      "Household": 6,
+      "Social Welfare & Empowerment": 1,
+      "Social Welfare & Empowerment / Skills & Employment": 1,
+      "Women": 1,
+      "Women & Family / Transport": 1,
+      "Women & Family / Transport / Utility": 1,
+      "Women & Family / Utility & Sanitation": 1
+    },
+    "scheme_counts_by_state_and_category": [
+      {
+        "state": "Andhra Pradesh",
+        "category": "Agriculture & Rural Development",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Agriculture & Rural Development / Business & Entrepreneurship",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Agriculture & Rural Development / Digital Services",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Education",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Education & Learning",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Education & Learning / Social Welfare",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Health & Wellness",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Social Welfare & Empowerment",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Social Welfare & Empowerment / Skills & Employment",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Women & Family / Transport",
+        "count": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "category": "Women & Family / Utility & Sanitation",
+        "count": 1
+      },
+      {
+        "state": "Central Government",
+        "category": "Education",
+        "count": 2
+      },
+      {
+        "state": "Central Government",
+        "category": "Farmers",
+        "count": 2
+      },
+      {
+        "state": "Central Government",
+        "category": "Household",
+        "count": 6
+      },
+      {
+        "state": "Central Government",
+        "category": "Women",
+        "count": 1
+      },
+      {
+        "state": "Telangana",
+        "category": "Health & Wellness / Social Welfare",
+        "count": 1
+      },
+      {
+        "state": "Telangana",
+        "category": "Women & Family / Transport / Utility",
+        "count": 1
+      }
+    ],
+    "policy_clause_count": 66,
+    "clause_counts_by_scheme_version_type": [
+      {
+        "scheme_id": "NSAP_IGNOAPS",
+        "version": "1",
+        "clause_type": "benefit",
+        "count": 2
+      },
+      {
+        "scheme_id": "NSAP_IGNOAPS",
+        "version": "1",
+        "clause_type": "documents",
+        "count": 1
+      },
+      {
+        "scheme_id": "NSAP_IGNOAPS",
+        "version": "1",
+        "clause_type": "eligibility_criterion",
+        "count": 2
+      },
+      {
+        "scheme_id": "NSAP_IGNOAPS",
+        "version": "1",
+        "clause_type": "procedure",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "1",
+        "clause_type": "benefit",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "1",
+        "clause_type": "definition",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "1",
+        "clause_type": "documents",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "1",
+        "clause_type": "eligibility_criterion",
+        "count": 2
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "1",
+        "clause_type": "exclusion_criterion",
+        "count": 4
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "1",
+        "clause_type": "procedure",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "2",
+        "clause_type": "benefit",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "2",
+        "clause_type": "definition",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "2",
+        "clause_type": "documents",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "2",
+        "clause_type": "eligibility_criterion",
+        "count": 2
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "2",
+        "clause_type": "exclusion_criterion",
+        "count": 4
+      },
+      {
+        "scheme_id": "PMAYG",
+        "version": "2",
+        "clause_type": "procedure",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMJAY",
+        "version": "1",
+        "clause_type": "benefit",
+        "count": 2
+      },
+      {
+        "scheme_id": "PMJAY",
+        "version": "1",
+        "clause_type": "definition",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMJAY",
+        "version": "1",
+        "clause_type": "eligibility_criterion",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMJAY",
+        "version": "1",
+        "clause_type": "exclusion_criterion",
+        "count": 3
+      },
+      {
+        "scheme_id": "PMJAY",
+        "version": "1",
+        "clause_type": "procedure",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "1",
+        "clause_type": "benefit",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "1",
+        "clause_type": "definition",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "1",
+        "clause_type": "documents",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "1",
+        "clause_type": "eligibility_criterion",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "1",
+        "clause_type": "exclusion_criterion",
+        "count": 4
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "1",
+        "clause_type": "procedure",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "2",
+        "clause_type": "benefit",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "2",
+        "clause_type": "definition",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "2",
+        "clause_type": "documents",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "2",
+        "clause_type": "eligibility_criterion",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "2",
+        "clause_type": "exclusion_criterion",
+        "count": 5
+      },
+      {
+        "scheme_id": "PMKISAN",
+        "version": "2",
+        "clause_type": "procedure",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMUY",
+        "version": "1",
+        "clause_type": "benefit",
+        "count": 2
+      },
+      {
+        "scheme_id": "PMUY",
+        "version": "1",
+        "clause_type": "documents",
+        "count": 1
+      },
+      {
+        "scheme_id": "PMUY",
+        "version": "1",
+        "clause_type": "eligibility_criterion",
+        "count": 2
+      },
+      {
+        "scheme_id": "PMUY",
+        "version": "1",
+        "clause_type": "exclusion_criterion",
+        "count": 1
+      },
+      {
+        "scheme_id": "SSY",
+        "version": "1",
+        "clause_type": "benefit",
+        "count": 2
+      },
+      {
+        "scheme_id": "SSY",
+        "version": "1",
+        "clause_type": "documents",
+        "count": 1
+      },
+      {
+        "scheme_id": "SSY",
+        "version": "1",
+        "clause_type": "eligibility_criterion",
+        "count": 3
+      },
+      {
+        "scheme_id": "SSY",
+        "version": "1",
+        "clause_type": "exclusion_criterion",
+        "count": 1
+      }
+    ],
+    "case_count": 954,
+    "case_counts_by_label": {
+      "eligible": 360,
+      "ineligible": 450,
+      "needs_more_info": 144
+    },
+    "case_counts_by_tag": {
+      "boundary": 72,
+      "clear_eligible": 360,
+      "exclusion_hit": 173,
+      "missing_information": 144,
+      "multiple_violations": 214,
+      "single_violation": 207,
+      "temporal_sensitive": 66
+    },
+    "app_catalog_rule_coverage": {
+      "catalogue_scheme_count": 28,
+      "clause_backed_scheme_count": 6,
+      "indicative_rule_scheme_count": 22,
+      "catalogue_schemes_without_form_rules": 0,
+      "clause_backed_scheme_ids": [
+        "NSAP_IGNOAPS",
+        "PMAYG",
+        "PMJAY",
+        "PMKISAN",
+        "PMUY",
+        "SSY"
+      ],
+      "indicative_rule_scheme_ids": [
+        "AP_ANNADATA_SUKHIBHAVA",
+        "AP_DEEPAM_2",
+        "AP_DOKKA_SEETHAMMA",
+        "AP_EPSS",
+        "AP_FARMER_REGISTRY",
+        "AP_FISHERIES_WELFARE",
+        "AP_NTR_BHAROSA",
+        "AP_NTR_VAIDYA_SEVA",
+        "AP_STREE_SHAKTI",
+        "AP_TALLIKI_VANDANAM",
+        "AP_ZERO_POVERTY_P4",
+        "CENTRAL_APY",
+        "CENTRAL_CSSS_COLLEGE",
+        "CENTRAL_KCC",
+        "CENTRAL_PMFBY",
+        "CENTRAL_PMJJBY",
+        "CENTRAL_PMMVY",
+        "CENTRAL_PMMY",
+        "CENTRAL_PMSBY",
+        "CENTRAL_PM_SVANIDHI",
+        "CENTRAL_PM_VIDYALAXMI",
+        "CENTRAL_PM_VISHWAKARMA"
+      ],
+      "no_rule_scheme_ids": []
+    }
+  },
+  "method": {
+    "rule_prediction": "eligible iff rules are non-empty and all have ok=true",
+    "binary_accuracy_excludes_needs_more_info": true,
+    "assistant_expected_ids_source": "data/state_schemes.json",
+    "assistant_calls_per_run": 30,
+    "assistant_delay_between_calls_seconds": 1.0,
+    "errors_csv_order": "case_id ascending; first 15 misclassifications"
+  }
+}
