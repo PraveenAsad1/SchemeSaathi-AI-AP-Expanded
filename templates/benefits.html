@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benefits | SchemeSaathi AI</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/page-hero.css') }}">
+
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    color: #202b45;
+}
+.navbar {
+    background: #14264d;
+    padding: 17px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.brand {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.brand span { color: #63d6c4; }
+.nav-links { display: flex; gap: 22px; flex-wrap: wrap; }
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+.nav-links a:hover { color: #63d6c4; }
+
+.welcome {
+    background: #e4f7f3;
+    color: #145c50;
+    padding: 17px 6%;
+    font-size: 18px;
+    font-weight: bold;
+}
+.hero {
+    text-align: center;
+    padding: 65px 20px 45px;
+    background: linear-gradient(135deg,#172b59,#315c91);
+    color: white;
+}
+.hero h1 { font-size: 38px; font-weight: 750; }
+.hero p {
+    max-width: 720px;
+    margin: 15px auto 0;
+    line-height: 1.7;
+    color: #e1eaff;
+}
+.container-box {
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    background: #fff;
+    border: 1px solid #e1e8f2;
+    border-radius: 16px;
+    padding: 22px 20px 16px;
+    box-shadow: 0 10px 30px rgba(17,42,90,.08);
+}
+.section-title h2 { font-weight: 750; }
+.section-title p { color: #667085; }
+
+.benefit-card {
+    background: white;
+    border-radius: 16px;
+    padding: 27px;
+    height: 100%;
+    border: 1px solid #e8ecf4;
+    box-shadow: 0 5px 20px rgba(20,38,77,.05);
+    transition: .2s;
+}
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(20,38,77,.10);
+}
+.benefit-icon {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+.benefit-card h5 { font-weight: 700; margin-bottom: 12px; }
+.benefit-card p { color: #687386; line-height: 1.7; margin: 0; }
+
+.bottom-banner {
+    background: #e8f1ff;
+    padding: 35px;
+    text-align: center;
+    border-radius: 16px;
+    margin-top: 45px;
+}
+.bottom-banner h3 { font-weight: 750; }
+.bottom-banner p { color: #64748b; }
+.bottom-banner a {
+    display: inline-block;
+    background: #1d4e89;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+.page-hero-inner { max-width: 1110px; }
+footer {
+    background: #14264d;
+    color: #dce5f5;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+@media(max-width:700px) {
+    .navbar { gap: 15px; }
+    .nav-links { gap: 12px; }
+    .hero h1 { font-size: 29px; }
+}
+</style>
+</head>
+
+<body class="ss-page">
+
+<nav class="navbar">
+    <a class="brand" href="/">SchemeSaathi <span>AI</span></a>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/schemes">Explore Schemes</a>
+        <a href="/assistant">AI Assistant</a>
+        <a href="/benefits">Benefits</a>
+        <a href="/eligibility">Eligibility</a>
+        <a href="/my-activity">My Activity</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<header class="page-hero">
+    <div class="page-hero-inner">
+        <span class="ph-eyebrow">Welcome, {{ session.get('user_name', 'User') }}</span>
+        <h1>Benefits of SchemeSaathi AI</h1>
+        <p>Your companion for discovering government schemes. Explore scheme details, understand eligibility and get AI-powered help, all in one place.</p>
+    </div>
+</header>
+
+<div class="container-box ph-overlap">
+    <div class="section-title">
+        <h2>How Our Website Helps You</h2>
+        <p>Simple features designed to make scheme information more accessible.</p>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4">
+            <div class="benefit-card">
+                <div class="benefit-icon">🔎</div>
+                <h5>Easy Scheme Discovery</h5>
+                <p>Explore different Central and Andhra Pradesh government schemes in one place without visiting multiple websites.</p>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="benefit-card">
+                <div class="benefit-icon">🤖</div>
+                <h5>AI-Powered Assistance</h5>
+                <p>Ask questions in simple language and receive helpful responses about government schemes through our AI Assistant.</p>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="benefit-card">
+                <div class="benefit-icon">🎯</div>
+                <h5>Eligibility Guidance</h5>
+                <p>Understand important eligibility conditions and identify scheme requirements using the available eligibility guidance feature.</p>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="benefit-card">
+                <div class="benefit-icon">⏱️</div>
+                <h5>Saves Time and Effort</h5>
+                <p>Find scheme information quickly through search and organized categories instead of manually browsing many sources.</p>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="benefit-card">
+                <div class="benefit-icon">📚</div>
+                <h5>Information in One Place</h5>
+                <p>View scheme summaries, benefits, eligibility details and available source links through a single platform.</p>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="benefit-card">
+                <div class="benefit-icon">🌐</div>
+                <h5>Better Awareness</h5>
+                <p>Discover schemes that you may not know about and improve your awareness of available government support programs.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="bottom-banner">
+        <h3>Find the Right Scheme for You!</h3>
+        <p>Start exploring schemes and make better use of available information.</p>
+        <a href="/schemes">Explore Schemes →</a>
+    </div>
+</div>
+
+<footer>
+    © 2026 SchemeSaathi AI | Making Government Scheme Information Accessible
+</footer>
+
+</body>
+</html>

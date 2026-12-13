@@ -1,0 +1,1518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title|default("Admin") }} | SchemeSaathi Admin</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: #f4f7fb;
+            font-family: 'Inter', sans-serif;
+            color: #172b4d;
+        }
+
+        .top-strip {
+            background: #102b46;
+            color: white;
+            padding: 9px 5%;
+            font-size: 12px;
+            letter-spacing: .5px;
+        }
+
+        .navbar {
+            background: white;
+            padding: 15px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #e7edf3;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #173b5e;
+            font-size: 19px;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        .brand-mark {
+            width: 38px;
+            height: 38px;
+            display: grid;
+            place-items: center;
+            background: #16845c;
+            color: white;
+            border-radius: 11px;
+        }
+
+        .brand b { color: #16845c; }
+
+        .nav-login {
+            background: #eaf5ef;
+            color: #14764f;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 13px;
+        }
+
+        .dashboard-layout {
+            display: flex;
+            min-height: calc(100vh - 90px);
+        }
+
+        .sidebar {
+            width: 235px;
+            flex-shrink: 0;
+            background: #102b46;
+            color: white;
+            padding: 27px 17px;
+        }
+
+        .sidebar-label {
+            color: #9fb3c8;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            padding: 12px;
+            text-transform: uppercase;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #d5e1ed;
+            padding: 12px 13px;
+            margin: 4px 0;
+            border-radius: 8px;
+            font-size: 13px;
+            text-decoration: none;
+            transition: .2s;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background: #1c4666;
+            color: white;
+        }
+
+        .sidebar a span { margin-right: 9px; }
+
+        .main-content {
+            flex: 1;
+            min-width: 0;
+            padding: 32px;
+        }
+
+        .page-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .page-heading h1 {
+            font-size: 27px;
+            margin: 0 0 7px;
+            color: #173b5e;
+        }
+
+        .page-heading p {
+            color: #748399;
+            font-size: 13px;
+            margin: 0;
+        }
+
+        .admin-tag {
+            background: #e9f5ef;
+            color: #13744d;
+            padding: 9px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .flash {
+            background: #e9f7ef;
+            color: #176b43;
+            padding: 13px 16px;
+            border-radius: 9px;
+            margin: 12px 0;
+            font-size: 13px;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin: 30px 0 16px;
+        }
+
+        .section-heading h2 {
+            font-size: 17px;
+            margin: 0;
+            color: #173b5e;
+        }
+
+        .section-heading p {
+            margin: 5px 0 0;
+            font-size: 12px;
+            color: #8996a8;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 17px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border: 1px solid #e9eef4;
+            border-radius: 13px;
+            box-shadow: 0 3px 12px rgba(20,48,75,.035);
+        }
+
+        .stat-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 17px;
+        }
+
+        .stat-icon {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            font-size: 19px;
+            background: #eaf5ef;
+        }
+
+        .stat-card:nth-child(2) .stat-icon { background: #eaf1ff; }
+        .stat-card:nth-child(3) .stat-icon { background: #fff3e7; }
+        .stat-card:nth-child(4) .stat-icon { background: #f3edff; }
+        .stat-card:nth-child(5) .stat-icon { background: #e7f5fa; }
+        .stat-card:nth-child(6) .stat-icon { background: #fff0f1; }
+
+        .stat-label {
+            font-size: 12px;
+            color: #8190a4;
+            font-weight: 600;
+        }
+
+        .stat-number {
+            font-size: 29px;
+            font-weight: 800;
+            color: #173b5e;
+            margin-top: 8px;
+        }
+
+        .stat-description {
+            color: #98a3b1;
+            font-size: 11px;
+            margin-top: 7px;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .panel {
+            background: white;
+            padding: 21px;
+            border-radius: 13px;
+            border: 1px solid #e9eef4;
+            box-shadow: 0 3px 12px rgba(20,48,75,.035);
+            min-width: 0;
+        }
+
+        .panel h3 {
+            color: #173b5e;
+            font-size: 15px;
+            margin: 0 0 5px;
+        }
+
+        .panel-subtitle {
+            color: #98a3b1;
+            font-size: 11px;
+            margin-bottom: 20px;
+        }
+
+        .rank-row { margin: 17px 0; }
+
+        .rank-info {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+
+        .rank-info strong { color: #344b63; }
+
+        .rank-info span {
+            color: #16845c;
+            font-weight: 700;
+        }
+
+        .progress-track {
+            height: 7px;
+            border-radius: 10px;
+            background: #edf1f5;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 10px;
+            background: #16845c;
+        }
+
+        .empty-state {
+            padding: 25px 10px;
+            text-align: center;
+            color: #9aa7b5;
+            font-size: 12px;
+        }
+
+
+        /* ===== ANALYTICS CHARTS ===== */
+        .chart-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; margin: 18px 0; }
+        .chart-card { grid-column: span 3; background: #13233a; padding: 21px; border-radius: 13px; border: 1px solid #22364f; box-shadow: 0 4px 18px rgba(0,0,0,.25); min-width: 0; }
+        .chart-card.wide { grid-column: span 6; }
+        .chart-card.third { grid-column: span 2; }
+        .chart-card h3 { color: #f1f6fd; font-size: 15px; margin: 0 0 4px; }
+        .chart-card .panel-subtitle { margin-bottom: 14px; color: #8da2bd; }
+        .chart-box { position: relative; height: 270px; }
+        .chart-card.wide .chart-box { height: 300px; }
+        .chart-empty { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; text-align: center; color: #8da2bd; font-size: 12px; background: #13233a; padding: 20px; }
+        .chart-box.is-empty .chart-empty { display: flex; }
+        @media (max-width: 1000px) { .chart-card, .chart-card.third { grid-column: span 6; } }
+
+        /* NEW SCHEME FORM */
+
+        .upload-card {
+            background: white;
+            border: 1px solid #e9eef4;
+            border-radius: 13px;
+            padding: 25px;
+        }
+
+        .upload-card h3 {
+            margin: 0 0 7px;
+            color: #173b5e;
+            font-size: 17px;
+        }
+
+        .upload-card > p {
+            font-size: 12px;
+            color: #8996a8;
+            margin: 0 0 22px;
+            line-height: 1.7;
+        }
+
+        .scheme-form {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 17px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            min-width: 0;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            color: #344b63;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            background: #f8fafc;
+            border: 1px solid #dfe6ed;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 12px;
+            color: #344b63;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #16845c;
+            background: white;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 95px;
+            line-height: 1.6;
+        }
+
+        .form-hint {
+            color: #98a3b1;
+            font-size: 10px;
+        }
+
+        .pdf-upload-box {
+            background: #f8fafc;
+            border: 1px dashed #b9c9d8;
+            border-radius: 10px;
+            padding: 18px;
+        }
+
+        .pdf-upload-box input {
+            background: white;
+        }
+
+        .upload-button {
+            border: none;
+            background: #16845c;
+            color: white;
+            padding: 14px 20px;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 12px;
+            width: 100%;
+        }
+
+        .upload-button:hover { background: #116d4a; }
+
+        .table-panel {
+            background: white;
+            border: 1px solid #e9eef4;
+            border-radius: 13px;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        .table-scroll {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 580px;
+        }
+
+        th {
+            background: #f5f8fb;
+            color: #64758a;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: .4px;
+            text-align: left;
+            padding: 13px;
+        }
+
+        td {
+            padding: 13px;
+            border-bottom: 1px solid #edf1f5;
+            color: #43556b;
+            font-size: 12px;
+        }
+
+        tbody tr:last-child td { border-bottom: none; }
+        tbody tr:hover { background: #fbfcfe; }
+
+        .user-badge {
+            background: #eaf5ef;
+            color: #16845c;
+            border-radius: 20px;
+            padding: 5px 9px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .document-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .document-item {
+            border: 1px solid #e9eef4;
+            background: #fafcfe;
+            border-radius: 9px;
+            padding: 14px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .pdf-icon {
+            width: 38px;
+            height: 38px;
+            display: grid;
+            place-items: center;
+            border-radius: 9px;
+            background: #fff0f0;
+            color: #d34d4d;
+            font-size: 11px;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+
+        .document-name {
+            font-size: 12px;
+            font-weight: 700;
+            color: #344b63;
+            overflow-wrap: anywhere;
+        }
+
+        .document-date {
+            font-size: 10px;
+            color: #98a3b1;
+            margin-top: 5px;
+        }
+
+        .footer-note {
+            text-align: center;
+            color: #a0aaba;
+            font-size: 11px;
+            margin-top: 35px;
+            padding: 18px;
+        }
+
+        @media (max-width: 1050px) {
+            .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .sidebar { width: 190px; }
+            .main-content { padding: 22px; }
+        }
+
+        @media (max-width: 720px) {
+            .dashboard-layout { display: block; }
+            .sidebar {
+                width: 100%;
+                padding: 10px;
+                display: flex;
+                overflow-x: auto;
+                align-items: center;
+            }
+            .sidebar-label { display: none; }
+            .sidebar a { white-space: nowrap; margin: 0 3px; }
+            .main-content { padding: 17px; }
+            .content-grid { grid-template-columns: 1fr; }
+            .page-heading { align-items: flex-start; flex-direction: column; }
+            .document-list { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 520px) {
+            .stats-grid { grid-template-columns: 1fr; }
+            .scheme-form { grid-template-columns: 1fr; }
+            .form-group.full-width { grid-column: auto; }
+            .stat-card { padding: 17px; }
+            .page-heading h1 { font-size: 23px; }
+        }
+        /* ===== PROFESSIONAL DARK THEME ===== */
+        body { background: #0b1626; color: #d6e0ee; }
+        .top-strip { background: #070f1b; color: #8fa6c2; border-bottom: 1px solid #16263c; }
+        .navbar { background: #0f1d31; border-bottom: 1px solid #1b2e47; }
+        .brand { color: #e8f0fb; }
+        .brand b { color: #4cc38a; }
+        .brand-mark { background: #1f7a5a; }
+        .nav-login { background: #17304d; color: #9cc4f0; }
+        .nav-login:hover { background: #1d3b5f; }
+        .sidebar { background: #0d1a2c; border-right: 1px solid #1b2e47; }
+        .sidebar a:hover, .sidebar a.active { background: #17304d; color: #fff; }
+        .page-heading h1, .section-heading h2, .panel h3, .upload-card h3 { color: #f1f6fd; }
+        .page-heading p, .section-heading p, .upload-card > p, .panel-subtitle { color: #8da2bd; }
+        .admin-tag { background: #12392f; color: #5fd3a0; }
+        .flash { background: #12392f; color: #8ee6bd; border: 1px solid #1d5a47; }
+        .stat-card, .panel, .upload-card, .table-panel { background: #13233a; border: 1px solid #22364f; box-shadow: 0 4px 18px rgba(0,0,0,.25); }
+        
+        .stat-label { color: #8da2bd; }
+        .stat-number { color: #f1f6fd; }
+        .stat-description { color: #6f86a3; }
+        .rank-info strong { color: #d6e0ee; }
+        .rank-info span { color: #5fd3a0; }
+        .progress-track { background: #1d3049; }
+        .progress-fill { background: #3fb984; }
+        .empty-state { color: #7d92ad; }
+        .form-group label { color: #c4d3e6; }
+        .form-group input, .form-group select, .form-group textarea { background: #0e1b2e; border-color: #284160; color: #e3ecf8; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: #3fb984; background: #0e1b2e; }
+        .form-hint { color: #6f86a3; }
+        .pdf-upload-box { background: #0e1b2e; border-color: #2e4a6d; }
+        .pdf-upload-box input { background: #13233a; }
+        .upload-button { background: #1f8a62; }
+        .upload-button:hover { background: #26a174; }
+        th { background: #0e1b2e; color: #8da2bd; }
+        td { color: #c4d3e6; border-bottom-color: #1d3049; }
+        tbody tr:hover { background: #172a44; }
+        .user-badge { background: #12392f; color: #5fd3a0; }
+        .user-badge.pending { background: #3d2f10; color: #f0b84f; }
+        .user-badge.rejected { background: #40181c; color: #f28a8f; }
+        .document-item { background: #0e1b2e; border-color: #22364f; }
+        .document-name { color: #d6e0ee; }
+        .document-date { color: #6f86a3; }
+        .pdf-icon { background: #40181c; color: #f28a8f; }
+        .footer-note { color: #6f86a3; }
+        th.right, td.right { text-align: right; white-space: nowrap; }
+        .user-counts { display: flex; gap: 8px; flex-wrap: wrap; }
+        .user-counts .count { font-size: 11px; font-weight: 700; padding: 6px 11px; border-radius: 20px; }
+        .count.pending { background: #3d2f10; color: #f0b84f; }
+        .count.approved { background: #12392f; color: #5fd3a0; }
+        .count.rejected { background: #40181c; color: #f28a8f; }
+        .user-actions { display: inline-flex; gap: 8px; margin: 0; }
+        .act-btn { border: 0; border-radius: 7px; padding: 8px 14px; font: inherit; font-size: 11px; font-weight: 700; cursor: pointer; color: #fff; }
+        .act-btn.approve { background: #1f8a62; }
+        .act-btn.approve:hover { background: #26a174; }
+        .act-btn.reject { background: #b8323a; }
+        .act-btn.reject:hover { background: #d03d46; }
+
+        /* ===== STAT CARDS: dark, clearly visible numbers ===== */
+        .stats-grid .stat-card { background: #eaf1fa; border: 1px solid #c9d8ec; padding: 20px; display: block; text-align: left; }
+        .stats-grid .stat-card div { background: transparent; padding: 0; display: block; text-align: left; border-radius: 0; }
+        .stats-grid .stat-top { display: flex; justify-content: flex-start; margin-bottom: 14px; }
+        .stats-grid .stat-icon { display: grid; background: #cfe0f5; width: 40px; height: 40px; border-radius: 11px; }
+        .stats-grid .stat-label { color: #2b3f5c; font-size: 13px; font-weight: 700; }
+        .stats-grid .stat-number { color: #0a1626; font-size: 34px; font-weight: 800; margin-top: 6px; }
+        .stats-grid .stat-description { color: #4a5d78; font-size: 11px; margin-top: 6px; }
+
+        /* ===== SIDEBAR: white, highlighted options ===== */
+        .sidebar-label { color: #c9d8ec; }
+        .sidebar a { color: #ffffff; font-weight: 600; background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.16); }
+        .sidebar a span { color: #ffffff; }
+        .sidebar a:hover, .sidebar a.active { background: #ffffff; color: #0d1a2c; border-color: #ffffff; }
+        .sidebar a:hover span, .sidebar a.active span { color: #0d1a2c; }
+
+        /* ===== MULTI-PAGE ADMIN: search history & user activity ===== */
+        .sidebar a { text-decoration: none; }
+        .page-heading { margin-bottom: 22px; }
+        .breadcrumb { font-size: 12px; color: #8da2bd; margin-bottom: 8px; }
+        .breadcrumb a { color: #7fb6ee; text-decoration: none; font-weight: 600; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        .user-link { color: #8cc8ff; font-weight: 700; text-decoration: none; }
+        .user-link:hover { text-decoration: underline; color: #b8dcff; }
+        .muted { color: #6f86a3; font-size: 12px; }
+        .pill { display: inline-block; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 20px; white-space: nowrap; }
+        .pill.applied { background: #12392f; color: #5fd3a0; }
+        .pill.viewed { background: #17304d; color: #9cc4f0; }
+        .pill.search { background: #2b2350; color: #b9adf5; }
+        .pill.download { background: #3d2f10; color: #f0b84f; }
+        .pill.general { background: #1d3049; color: #8da2bd; }
+        .open-link { color: #8cc8ff; font-size: 12px; font-weight: 700; text-decoration: none; }
+        .open-link:hover { text-decoration: underline; }
+        .profile-card { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 20px 22px; margin-bottom: 22px; }
+        .avatar { width: 52px; height: 52px; border-radius: 14px; background: #1f7a5a; color: #fff; display: grid; place-items: center; font-size: 22px; font-weight: 800; }
+        .profile-card h3 { margin: 0 0 3px; }
+        .mini-stats { display: flex; gap: 10px; flex-wrap: wrap; margin-left: auto; }
+        .mini-stat { background: #0e1b2e; border: 1px solid #22364f; border-radius: 10px; padding: 9px 14px; text-align: center; min-width: 86px; }
+        .mini-stat b { display: block; font-size: 20px; color: #f1f6fd; }
+        .mini-stat span { font-size: 11px; color: #8da2bd; }
+        .panel-link { display: inline-block; margin-top: 12px; color: #8cc8ff; font-size: 12px; font-weight: 700; text-decoration: none; }
+        .stack { display: grid; gap: 22px; }
+        .rank-info .who { color: #8da2bd; font-weight: 500; }
+        .stack .section-heading { display: block; text-align: left; margin: 0 0 14px; }
+        .stack .section-heading > div { text-align: left; }
+        .stack .section-heading h2 { margin: 0 0 4px; }
+    </style>
+</head>
+
+<body>
+
+<div class="top-strip">
+    SchemeSaathi AI | Administration Portal
+</div>
+
+<nav class="navbar">
+    <a class="brand" href="/">
+        <span class="brand-mark">S</span>
+        <span>SchemeSaathi <b>AI</b></span>
+    </a>
+    <a class="nav-login" href="/admin/logout">Logout ↗</a>
+</nav>
+
+{% set icons = {
+    'overview': '▦', 'analytics': '▤', 'search-history': '⌕',
+    'add-scheme': '＋', 'users': '♙', 'assistant-queries': '✦',
+    'documents': '▧', 'login-history': '◷'
+} %}
+{% set current = 'search-history' if page == 'user-history' else page %}
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-label">Main Menu</div>
+        {% for key, label in admin_pages.items() %}
+            <a href="{{ url_for('admin', page=key) }}" class="{{ 'active' if current == key }}"><span>{{ icons[key] }}</span> {{ label }}</a>
+        {% endfor %}
+
+        <div class="sidebar-label">Account</div>
+        <a href="/admin/logout"><span>⇥</span> Logout</a>
+    </aside>
+
+    <main class="main-content">
+
+        {% with messages = get_flashed_messages() %}
+            {% for m in messages %}
+                <div class="flash">{{ m }}</div>
+            {% endfor %}
+        {% endwith %}
+
+{# ================= OVERVIEW ================= #}
+{% if page == 'overview' %}
+
+        <section class="page-heading">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Monitor schemes, users, searches and platform activity.</p>
+            </div>
+            <div class="admin-tag">● Administrator</div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-top"><span class="stat-icon">📋</span></div>
+                <div class="stat-label">Total Schemes</div>
+                <div class="stat-number">{{ total_schemes|default(0) }}</div>
+                <div class="stat-description">Central, Andhra Pradesh and added schemes</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-top"><span class="stat-icon">👥</span></div>
+                <div class="stat-label">Registered Users</div>
+                <div class="stat-number">{{ total_users|default(0) }}</div>
+                <div class="stat-description">Total user accounts</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-top"><span class="stat-icon">🔍</span></div>
+                <div class="stat-label">Scheme Searches</div>
+                <div class="stat-number">{{ total_searches|default(0) }}</div>
+                <div class="stat-description">Searches made by logged-in users</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-top"><span class="stat-icon">🔗</span></div>
+                <div class="stat-label">Applied (Official Link Opened)</div>
+                <div class="stat-number">{{ total_applied|default(0) }}</div>
+                <div class="stat-description">Users who opened a scheme's official link</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-top"><span class="stat-icon">🤖</span></div>
+                <div class="stat-label">AI Assistant Queries</div>
+                <div class="stat-number">{{ total_assistant_queries|default(0) }}</div>
+                <div class="stat-description">Questions submitted to the assistant</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-top"><span class="stat-icon">✓</span></div>
+                <div class="stat-label">Eligibility Checks</div>
+                <div class="stat-number">{{ total_eligibility_checks|default(0) }}</div>
+                <div class="stat-description">{{ eligible_benchmark_matches|default(0) }} eligible results</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-top"><span class="stat-icon">📄</span></div>
+                <div class="stat-label">PDFs Downloaded</div>
+                <div class="stat-number">{{ total_downloads|default(0) }}</div>
+                <div class="stat-description">Eligibility guide PDFs downloaded by users</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-top"><span class="stat-icon">⏳</span></div>
+                <div class="stat-label">Pending Approvals</div>
+                <div class="stat-number">{{ pending_users|default(0) }}</div>
+                <div class="stat-description">New users waiting for approval</div>
+            </div>
+        </section>
+
+        <section class="chart-grid">
+            <div class="chart-card wide">
+                <h3>Activity – last 14 days</h3>
+                <div class="panel-subtitle">Searches, AI questions, eligibility checks and logins per day</div>
+                <div class="chart-box"><canvas id="ch-trend"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card ">
+                <h3>Activity Mix</h3>
+                <div class="panel-subtitle">Total recorded actions by type</div>
+                <div class="chart-box"><canvas id="ch-totals"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card ">
+                <h3>Users by Status</h3>
+                <div class="panel-subtitle">Approved, pending and rejected accounts</div>
+                <div class="chart-box"><canvas id="ch-users"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel">
+                <h3>Most Searched Schemes</h3>
+                <div class="panel-subtitle">Searches plus scheme detail views by users</div>
+
+                {% set max_search = namespace(value=1) %}
+                {% for item in most_searched_schemes %}
+                    {% if item.total > max_search.value %}{% set max_search.value = item.total %}{% endif %}
+                {% endfor %}
+
+                {% for item in most_searched_schemes %}
+                    <div class="rank-row">
+                        <div class="rank-info">
+                            <strong>{{ item.scheme_name }}</strong>
+                            <span>{{ item.search_count }} searches · {{ item.view_count }} views</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: {{ (item.total / max_search.value * 100)|round|int }}%"></div>
+                        </div>
+                    </div>
+                {% else %}
+                    <div class="empty-state">No scheme searches recorded yet. Searches appear here as soon as users search in Explore Schemes.</div>
+                {% endfor %}
+                {% if page == 'overview' %}<a class="panel-link" href="{{ url_for('admin', page='analytics') }}">View full analytics</a>{% endif %}
+            </div>
+
+            <div class="panel">
+                <h3>Recent Scheme Searches</h3>
+                <div class="panel-subtitle">Latest searches with the user who made them</div>
+
+                {% for item in recent_searches %}
+                    <div class="rank-row">
+                        <div class="rank-info">
+                            <strong>{{ item.search_query }}</strong>
+                            <span>{{ item.scheme_name or 'General search' }}</span>
+                        </div>
+                        <div style="font-size:11px;color:#98a3b1;">
+                            {% if item.user_id and item.full_name %}<a class="user-link" href="{{ url_for('admin_user_history', user_id=item.user_id) }}">{{ item.full_name }}</a> · {% endif %}{{ item.searched_at }}
+                        </div>
+                    </div>
+                {% else %}
+                    <div class="empty-state">No searches recorded yet.</div>
+                {% endfor %}
+                {% if page == 'overview' %}<a class="panel-link" href="{{ url_for('admin', page='search-history') }}">Open user search history</a>{% endif %}
+            </div>
+
+        </section>
+
+{# ================= ANALYTICS ================= #}
+{% elif page == 'analytics' %}
+
+        <section class="page-heading">
+            <div>
+                <h1>Analytics &amp; Insights</h1>
+                <p>Which schemes users search for, open and apply to.</p>
+            </div>
+        </section>
+
+        <section class="chart-grid">
+            <div class="chart-card wide">
+                <h3>Activity Trend – last 14 days</h3>
+                <div class="panel-subtitle">Searches, AI questions, eligibility checks and logins per day</div>
+                <div class="chart-box"><canvas id="ch-trend"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card ">
+                <h3>Activity Mix</h3>
+                <div class="panel-subtitle">Total recorded actions by type</div>
+                <div class="chart-box"><canvas id="ch-totals"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card ">
+                <h3>Most Searched Schemes</h3>
+                <div class="panel-subtitle">Searches and detail views per scheme</div>
+                <div class="chart-box"><canvas id="ch-top"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card ">
+                <h3>Most Applied Schemes</h3>
+                <div class="panel-subtitle">Users who opened the official application link</div>
+                <div class="chart-box"><canvas id="ch-applied"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card ">
+                <h3>Users by Status</h3>
+                <div class="panel-subtitle">Approved, pending and rejected accounts</div>
+                <div class="chart-box"><canvas id="ch-users"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card third">
+                <h3>AI Assistant Questions by Category</h3>
+                <div class="panel-subtitle">What citizens ask the assistant about</div>
+                <div class="chart-box"><canvas id="ch-ai"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card third">
+                <h3>Eligibility Results</h3>
+                <div class="panel-subtitle">Eligible vs not eligible outcomes</div>
+                <div class="chart-box"><canvas id="ch-elig"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card third">
+                <h3>Eligibility Checks by Scheme</h3>
+                <div class="panel-subtitle">Most checked schemes</div>
+                <div class="chart-box"><canvas id="ch-eligscheme"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card ">
+                <h3>Schemes by Category</h3>
+                <div class="panel-subtitle">Catalogue size per category</div>
+                <div class="chart-box"><canvas id="ch-cat"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+            <div class="chart-card ">
+                <h3>Schemes by State</h3>
+                <div class="panel-subtitle">Central, Andhra Pradesh, Telangana and added schemes</div>
+                <div class="chart-box"><canvas id="ch-state"></canvas><div class="chart-empty">No data yet. This graph fills in as users start using the platform.</div></div>
+            </div>
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel">
+                <h3>Most Searched Schemes</h3>
+                <div class="panel-subtitle">Searches plus scheme detail views by users</div>
+
+                {% set max_search = namespace(value=1) %}
+                {% for item in most_searched_schemes %}
+                    {% if item.total > max_search.value %}{% set max_search.value = item.total %}{% endif %}
+                {% endfor %}
+
+                {% for item in most_searched_schemes %}
+                    <div class="rank-row">
+                        <div class="rank-info">
+                            <strong>{{ item.scheme_name }}</strong>
+                            <span>{{ item.search_count }} searches · {{ item.view_count }} views</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: {{ (item.total / max_search.value * 100)|round|int }}%"></div>
+                        </div>
+                    </div>
+                {% else %}
+                    <div class="empty-state">No scheme searches recorded yet. Searches appear here as soon as users search in Explore Schemes.</div>
+                {% endfor %}
+                {% if page == 'overview' %}<a class="panel-link" href="{{ url_for('admin', page='analytics') }}">View full analytics</a>{% endif %}
+            </div>
+
+            <div class="panel">
+                <h3>Recent Scheme Searches</h3>
+                <div class="panel-subtitle">Latest searches with the user who made them</div>
+
+                {% for item in recent_searches %}
+                    <div class="rank-row">
+                        <div class="rank-info">
+                            <strong>{{ item.search_query }}</strong>
+                            <span>{{ item.scheme_name or 'General search' }}</span>
+                        </div>
+                        <div style="font-size:11px;color:#98a3b1;">
+                            {% if item.user_id and item.full_name %}<a class="user-link" href="{{ url_for('admin_user_history', user_id=item.user_id) }}">{{ item.full_name }}</a> · {% endif %}{{ item.searched_at }}
+                        </div>
+                    </div>
+                {% else %}
+                    <div class="empty-state">No searches recorded yet.</div>
+                {% endfor %}
+                {% if page == 'overview' %}<a class="panel-link" href="{{ url_for('admin', page='search-history') }}">Open user search history</a>{% endif %}
+            </div>
+
+        </section>
+
+        <section class="content-grid" style="margin-top:22px;">
+            <div class="panel">
+                <h3>Most Applied Schemes</h3>
+                <div class="panel-subtitle">Number of users who opened the official link</div>
+                {% set max_ap = namespace(value=1) %}
+                {% for item in most_applied_schemes %}{% if item.user_count > max_ap.value %}{% set max_ap.value = item.user_count %}{% endif %}{% endfor %}
+                {% for item in most_applied_schemes %}
+                    <div class="rank-row">
+                        <div class="rank-info">
+                            <strong>{{ item.scheme_name }}</strong>
+                            <span>{{ item.user_count }} user{{ '' if item.user_count == 1 else 's' }}</span>
+                        </div>
+                        <div class="progress-track"><div class="progress-fill" style="width: {{ (item.user_count / max_ap.value * 100)|round|int }}%"></div></div>
+                    </div>
+                {% else %}
+                    <div class="empty-state">No official links opened yet.</div>
+                {% endfor %}
+            </div>
+            <div class="panel">
+                <h3>Activity Totals</h3>
+                <div class="panel-subtitle">All recorded user activity</div>
+                <div class="rank-row"><div class="rank-info"><strong>Scheme searches</strong><span>{{ total_searches }}</span></div></div>
+                <div class="rank-row"><div class="rank-info"><strong>Official links opened (applied)</strong><span>{{ total_applied }}</span></div></div>
+                <div class="rank-row"><div class="rank-info"><strong>PDFs downloaded</strong><span>{{ total_downloads }}</span></div></div>
+                <div class="rank-row"><div class="rank-info"><strong>Eligibility checks</strong><span>{{ total_eligibility_checks }}</span></div></div>
+                <div class="rank-row"><div class="rank-info"><strong>AI assistant questions</strong><span>{{ total_assistant_queries }}</span></div></div>
+            </div>
+        </section>
+
+{# ================= USER SEARCH HISTORY (LIST) ================= #}
+{% elif page == 'search-history' %}
+
+        <section class="page-heading">
+            <div>
+                <h1>User Search History</h1>
+                <p>Every user who has logged in. Click a name to see what they searched, opened and applied for.</p>
+            </div>
+        </section>
+
+        <section class="table-panel">
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>User Name</th>
+                            <th>Email Address</th>
+                            <th>Logins</th>
+                            <th>Last Login</th>
+                            <th>Searches</th>
+                            <th>Applied</th>
+                            <th>PDFs</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for u in history_users %}
+                            <tr>
+                                <td><a class="user-link" href="{{ url_for('admin_user_history', user_id=u.id) }}">{{ u.full_name }}</a></td>
+                                <td>{{ u.email }}</td>
+                                <td>{{ u.login_count }}</td>
+                                <td>{{ u.last_login }}</td>
+                                <td>{{ u.search_count }}</td>
+                                <td>{% if u.applied_count %}<span class="pill applied">{{ u.applied_count }} scheme{{ '' if u.applied_count == 1 else 's' }}</span>{% else %}<span class="muted">0</span>{% endif %}</td>
+                                <td>{{ u.download_count }}</td>
+                            </tr>
+                        {% else %}
+                            <tr><td colspan="7" class="empty-state">No user has logged in yet.</td></tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+{# ================= ONE USER'S HISTORY ================= #}
+{% elif page == 'user-history' %}
+
+        <div class="breadcrumb"><a href="{{ url_for('admin', page='search-history') }}">User Search History</a> / {{ history_user.full_name }}</div>
+
+        <section class="panel profile-card">
+            <div class="avatar">{{ history_user.full_name[:1]|upper }}</div>
+            <div>
+                <h3>{{ history_user.full_name }}</h3>
+                <div class="muted">{{ history_user.email }} · Registered {{ history_user.created_at }}</div>
+                <div class="muted">Last login: {{ act.logins[0].login_time if act.logins else 'Never' }}</div>
+            </div>
+            <div class="mini-stats">
+                <div class="mini-stat"><b>{{ act.searches|length }}</b><span>Searches</span></div>
+                <div class="mini-stat"><b>{{ act.schemes|selectattr('applied')|list|length }}</b><span>Applied</span></div>
+                <div class="mini-stat"><b>{{ act.downloads|length }}</b><span>PDFs</span></div>
+                <div class="mini-stat"><b>{{ act.checks|length }}</b><span>Checks</span></div>
+            </div>
+        </section>
+
+        <div class="stack">
+
+            <section>
+                <div class="section-heading"><div><h2>Schemes Searched &amp; Opened</h2><p>“Applied for this scheme” means the user opened the scheme's official link.</p></div></div>
+                <div class="table-panel"><div class="table-scroll">
+                    <table>
+                        <thead><tr><th>Scheme</th><th>Searched</th><th>Opened</th><th>Status</th><th>Last Activity</th></tr></thead>
+                        <tbody>
+                        {% for r in act.schemes %}
+                            <tr>
+                                <td><strong>{{ r.scheme_name }}</strong></td>
+                                <td>{{ r.searched }}</td>
+                                <td>{{ r.viewed }}</td>
+                                <td>
+                                    {% if r.applied %}
+                                        <span class="pill applied">✓ Applied for this scheme</span>
+                                        {% if r.apply_link %}<br><a class="open-link" href="{{ r.apply_link }}" target="_blank" rel="noopener">Official link ↗</a>{% endif %}
+                                    {% elif r.viewed %}<span class="pill viewed">Viewed details</span>
+                                    {% else %}<span class="pill search">Searched only</span>{% endif %}
+                                </td>
+                                <td>{{ r.last_seen }}</td>
+                            </tr>
+                        {% else %}
+                            <tr><td colspan="5" class="empty-state">This user has not searched or opened any scheme yet.</td></tr>
+                        {% endfor %}
+                        </tbody>
+                    </table>
+                </div></div>
+            </section>
+
+            <section>
+                <div class="section-heading"><div><h2>Search History</h2><p>Exactly what the user typed in Explore Schemes or the homepage search</p></div></div>
+                <div class="table-panel"><div class="table-scroll">
+                    <table>
+                        <thead><tr><th>Searched Text</th><th>Matched Scheme</th><th>Date &amp; Time</th></tr></thead>
+                        <tbody>
+                        {% for s in act.searches %}
+                            <tr>
+                                <td><strong>{{ s.search_query }}</strong></td>
+                                <td>{% if s.scheme_name %}{{ s.scheme_name }}{% else %}<span class="pill general">General search</span>{% endif %}</td>
+                                <td>{{ s.searched_at }}</td>
+                            </tr>
+                        {% else %}
+                            <tr><td colspan="3" class="empty-state">No searches recorded.</td></tr>
+                        {% endfor %}
+                        </tbody>
+                    </table>
+                </div></div>
+            </section>
+
+            <section class="content-grid">
+                <div class="panel">
+                    <h3>Downloaded PDFs</h3>
+                    <div class="panel-subtitle">Eligibility guide documents</div>
+                    {% for d in act.downloads %}
+                        <div class="rank-row"><div class="rank-info"><strong>{{ d.scheme_name }}</strong><span>{{ d.created_at }}</span></div></div>
+                    {% else %}
+                        <div class="empty-state">No PDFs downloaded.</div>
+                    {% endfor %}
+                </div>
+                <div class="panel">
+                    <h3>Eligibility Checks</h3>
+                    <div class="panel-subtitle">Result for each scheme checked</div>
+                    {% for c in act.checks %}
+                        <div class="rank-row"><div class="rank-info"><strong>{{ c.scheme_name }}</strong><span>{{ (c.benchmark_label or '')|capitalize }} · {{ c.checked_at }}</span></div></div>
+                    {% else %}
+                        <div class="empty-state">No eligibility checks.</div>
+                    {% endfor %}
+                </div>
+            </section>
+
+            <section>
+                <div class="section-heading"><div><h2>AI Assistant Questions</h2><p>Questions this user asked the assistant</p></div></div>
+                <div class="table-panel"><div class="table-scroll">
+                    <table>
+                        <thead><tr><th>Category</th><th>Question</th><th>Asked At</th></tr></thead>
+                        <tbody>
+                        {% for q in act.assistant %}
+                            <tr><td>{{ q.category or 'General' }}</td><td>{{ q.question }}</td><td>{{ q.created_at }}</td></tr>
+                        {% else %}
+                            <tr><td colspan="3" class="empty-state">No questions asked.</td></tr>
+                        {% endfor %}
+                        </tbody>
+                    </table>
+                </div></div>
+            </section>
+
+        </div>
+
+{# ================= ADD SCHEME ================= #}
+{% elif page == 'add-scheme' %}
+
+        <section class="page-heading">
+            <div>
+                <h1>Add New Government Scheme</h1>
+                <p>Add a new scheme with its details and official PDF document.</p>
+            </div>
+        </section>
+
+        <section class="upload-card">
+
+            <h3>＋ New Scheme Registration</h3>
+
+            <p>
+                Enter the scheme information below and upload its corresponding PDF.
+                Once successfully saved, the new scheme will be included in Explore Schemes.
+            </p>
+
+            <form method="POST"
+                  action="{{ url_for('admin_upload') }}"
+                  enctype="multipart/form-data"
+                  class="scheme-form">
+
+                <div class="form-group">
+                    <label for="scheme-name">Scheme Name *</label>
+                    <input type="text"
+                           id="scheme-name"
+                           name="name"
+                           placeholder="Enter scheme name"
+                           maxlength="200"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="scheme-state">Government / State *</label>
+                    <select id="scheme-state" name="state" required>
+                        <option value="">Select Government / State</option>
+                        <option value="Central Government">Central Government</option>
+                        <option value="Andhra Pradesh">Andhra Pradesh</option>
+                        <option value="Other State">Other State</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="scheme-category">Scheme Category *</label>
+                    <select id="scheme-category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option value="Farmers">Farmers</option>
+                        <option value="Education">Education</option>
+                        <option value="Health Care">Health Care</option>
+                        <option value="Women">Women</option>
+                        <option value="Household">Household</option>
+                        <option value="Others">Others</option>
+                        <option value="Financial Assistance and Loans">Financial Assistance and Loans</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="scheme-summary">Short Description</label>
+                    <input type="text"
+                           id="scheme-summary"
+                           name="summary"
+                           placeholder="Enter a short scheme summary"
+                           maxlength="500">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="scheme-benefits">Scheme Benefits</label>
+                    <textarea id="scheme-benefits"
+                              name="benefits"
+                              placeholder="Explain the benefits provided under this scheme..."></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="scheme-eligibility">Eligibility Criteria</label>
+                    <textarea id="scheme-eligibility"
+                              name="eligibility"
+                              placeholder="Mention age, income, residence and other eligibility conditions..."></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="scheme-documents">Required Documents</label>
+                    <textarea id="scheme-documents"
+                              name="documents"
+                              placeholder="List the documents required to apply..."></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="scheme-application">How to Apply</label>
+                    <textarea id="scheme-application"
+                              name="how_to_apply"
+                              placeholder="Explain the application procedure..."></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="scheme-url">Official Scheme Website URL (Optional)</label>
+                    <input type="url"
+                           id="scheme-url"
+                           name="source_url"
+                           placeholder="https://official-government-website.gov.in">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="scheme-pdf">Upload Official Scheme PDF *</label>
+                    <div class="pdf-upload-box">
+                        <input type="file"
+                               id="scheme-pdf"
+                               name="scheme_pdf"
+                               accept=".pdf,application/pdf"
+                               required>
+                        <div class="form-hint">
+                            PDF format only. Maximum file size: 16 MB.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <button type="submit" class="upload-button">
+                        ＋ Add Scheme to Explore Schemes
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+
+{# ================= DOCUMENTS ================= #}
+{% elif page == 'documents' %}
+
+        <section class="page-heading">
+            <div>
+                <h1>Uploaded Reference PDFs</h1>
+                <p>Documents currently recorded in the project.</p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="document-list">
+                {% for file in uploads %}
+                    <div class="document-item">
+                        <div class="pdf-icon">PDF</div>
+                        <div style="min-width:0;">
+                            <div class="document-name">{{ file.name }}</div>
+                            <div class="document-date">{{ file.uploaded_at }}</div>
+                        </div>
+                    </div>
+                {% else %}
+                    <div class="empty-state">No PDF documents uploaded yet.</div>
+                {% endfor %}
+            </div>
+        </section>
+
+
+{# ================= USERS ================= #}
+{% elif page == 'users' %}
+
+        <section class="page-heading">
+            <div>
+                <h1>Registered Users</h1>
+                <p>New registrations appear here. Approve or reject each user.</p>
+            </div>
+            <div class="user-counts">
+                <span class="count pending">{{ pending_users|default(0) }} Pending</span>
+                <span class="count approved">{{ approved_users|default(0) }} Approved</span>
+                <span class="count rejected">{{ rejected_users|default(0) }} Rejected</span>
+            </div>
+        </section>
+
+        <section class="table-panel">
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>User ID</th>
+                            <th>Full Name</th>
+                            <th>Email Address</th>
+                            <th>Registered Date</th>
+                            <th>Status</th>
+                            <th class="right">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for user in users %}
+                            <tr>
+                                <td>#{{ user.id }}</td>
+                                <td><a class="user-link" href="{{ url_for('admin_user_history', user_id=user.id) }}">{{ user.full_name }}</a></td>
+                                <td>{{ user.email }}</td>
+                                <td>{{ user.created_at }}</td>
+                                <td><span class="user-badge {{ user.status }}">{{ user.status|capitalize }}</span></td>
+                                <td class="right">
+                                    <form class="user-actions" method="post">
+                                        <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+                                        {% if user.status != 'approved' %}
+                                        <button class="act-btn approve" type="submit" formaction="{{ url_for('admin_user_action', user_id=user.id, action='approve') }}">Approve</button>
+                                        {% endif %}
+                                        {% if user.status != 'rejected' %}
+                                        <button class="act-btn reject" type="submit" formaction="{{ url_for('admin_user_action', user_id=user.id, action='reject') }}">Reject</button>
+                                        {% endif %}
+                                    </form>
+                                </td>
+                            </tr>
+                        {% else %}
+                            <tr>
+                                <td colspan="6" class="empty-state">No registered users found.</td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+{# ================= AI QUERIES ================= #}
+{% elif page == 'assistant-queries' %}
+
+        <section class="page-heading">
+            <div>
+                <h1>AI Assistant Queries</h1>
+                <p>Latest questions submitted by users.</p>
+            </div>
+        </section>
+
+        <section class="table-panel">
+            <div class="table-scroll">
+                <table>
+                    <thead><tr><th>User</th><th>Category</th><th>User Question</th><th>Submitted At</th></tr></thead>
+                    <tbody>
+                        {% for item in recent_assistant_queries %}
+                            <tr>
+                                <td>{% if item.user_id and item.full_name %}<a class="user-link" href="{{ url_for('admin_user_history', user_id=item.user_id) }}">{{ item.full_name }}</a>{% else %}<span class="muted">Guest</span>{% endif %}</td>
+                                <td>{{ item.category or 'Not specified' }}</td>
+                                <td>{{ item.question }}</td>
+                                <td>{{ item.created_at }}</td>
+                            </tr>
+                        {% else %}
+                            <tr><td colspan="4" class="empty-state">No assistant queries recorded yet.</td></tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+{# ================= LOGIN HISTORY ================= #}
+{% elif page == 'login-history' %}
+
+        <section class="page-heading">
+            <div>
+                <h1>User Login History</h1>
+                <p>Latest recorded user logins. Click a name to open that user's history.</p>
+            </div>
+        </section>
+
+        <section class="table-panel">
+            <div class="table-scroll">
+                <table>
+                    <thead><tr><th>User Name</th><th>Email Address</th><th>Login Date &amp; Time</th></tr></thead>
+                    <tbody>
+                        {% for item in login_history %}
+                            <tr>
+                                <td>{% if item.user_id and item.full_name %}<a class="user-link" href="{{ url_for('admin_user_history', user_id=item.user_id) }}">{{ item.full_name }}</a>{% else %}<span class="muted">Deleted user</span>{% endif %}</td>
+                                <td>{{ item.email }}</td>
+                                <td>{{ item.login_time }}</td>
+                            </tr>
+                        {% else %}
+                            <tr><td colspan="3" class="empty-state">No login history available.</td></tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+{% endif %}
+
+        <div class="footer-note">
+            SchemeSaathi AI · Policy-Aware Government Scheme Eligibility Verification
+        </div>
+
+    </main>
+</div>
+
+
+{% if chart_data is defined %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+(function () {
+    var D = {{ chart_data|tojson }};
+    if (typeof Chart === 'undefined') {
+        document.querySelectorAll('.chart-empty').forEach(function (e) {
+            e.textContent = 'Charts could not load. Please check your internet connection and refresh.';
+        });
+        document.querySelectorAll('.chart-box').forEach(function (b) { b.classList.add('is-empty'); });
+        return;
+    }
+    Chart.defaults.font.family = "Inter, Arial, sans-serif";
+    Chart.defaults.font.size = 12;
+    Chart.defaults.color = '#a9bad0';
+    Chart.defaults.plugins.legend.labels.usePointStyle = true;
+    Chart.defaults.plugins.legend.labels.boxWidth = 8;
+
+    var C = ['#4c9aff', '#f5a53a', '#2fc588', '#a98bff', '#ff7a95', '#35c4d3'];
+    var GRID = '#22364f', CARD = '#13233a';
+    var STATUS = { Approved: '#2fc588', Pending: '#f5a53a', Rejected: '#ff7a95' };
+
+    function sum(a) { return a.reduce(function (x, y) { return x + (y || 0); }, 0); }
+    function short(t, n) { n = n || 34; t = String(t || ''); return t.length > n ? t.slice(0, n - 2) + '…' : t; }
+
+    // Draws a chart, or shows the empty message when every value is zero.
+    function make(id, config, values) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        var box = el.parentElement;
+        if (!values.length || sum(values) === 0) { box.classList.add('is-empty'); return; }
+        config.options = config.options || {};
+        config.options.responsive = true;
+        config.options.maintainAspectRatio = false;
+        new Chart(el, config);
+    }
+
+    function doughnut(id, rows, colors) {
+        make(id, {
+            type: 'doughnut',
+            data: { labels: rows.map(function (r) { return r.label; }),
+                    datasets: [{ data: rows.map(function (r) { return r.value; }),
+                                 backgroundColor: colors || C, borderWidth: 2, borderColor: CARD }] },
+            options: { cutout: '62%', plugins: { legend: { position: 'bottom' } } }
+        }, rows.map(function (r) { return r.value; }));
+    }
+
+    function hbar(id, rows, color) {
+        make(id, {
+            type: 'bar',
+            data: { labels: rows.map(function (r) { return short(r.label, 24); }),
+                    datasets: [{ label: 'Count', data: rows.map(function (r) { return r.value; }),
+                                 backgroundColor: color, borderRadius: 6, maxBarThickness: 22 }] },
+            options: { indexAxis: 'y', plugins: { legend: { display: false } },
+                       scales: { x: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: GRID } },
+                                 y: { grid: { display: false } } } }
+        }, rows.map(function (r) { return r.value; }));
+    }
+
+    // Trend (line)
+    var T = D.trend;
+    function line(label, key, color) {
+        return { label: label, data: T[key], borderColor: color, backgroundColor: color + '22',
+                 tension: .35, borderWidth: 2.5, pointRadius: 3, pointHoverRadius: 5, fill: false };
+    }
+    make('ch-trend', {
+        type: 'line',
+        data: { labels: T.labels, datasets: [
+            line('Searches', 'searches', C[0]), line('AI questions', 'assistant', C[1]),
+            line('Eligibility checks', 'eligibility', C[2]), line('Logins', 'logins', C[3]) ] },
+        options: { interaction: { mode: 'index', intersect: false },
+                   plugins: { legend: { position: 'bottom' } },
+                   scales: { y: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: GRID } },
+                             x: { grid: { display: false } } } }
+    }, [].concat(T.searches, T.assistant, T.eligibility, T.logins));
+
+    // Activity mix
+    make('ch-totals', {
+        type: 'bar',
+        data: { labels: D.totals.map(function (r) { return r.label; }),
+                datasets: [{ label: 'Total', data: D.totals.map(function (r) { return r.value; }),
+                             backgroundColor: C, borderRadius: 8, maxBarThickness: 46 }] },
+        options: { plugins: { legend: { display: false } },
+                   scales: { y: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: GRID } },
+                             x: { grid: { display: false } } } }
+    }, D.totals.map(function (r) { return r.value; }));
+
+    // Users by status
+    doughnut('ch-users', D.user_status, D.user_status.map(function (r) { return STATUS[r.label] || '#999'; }));
+
+    // Analytics-page-only charts
+    if (document.getElementById('ch-top')) {
+        make('ch-top', {
+            type: 'bar',
+            data: { labels: D.top_schemes.map(function (r) { return short(r.label); }),
+                    datasets: [
+                        { label: 'Searches', data: D.top_schemes.map(function (r) { return r.searches; }), backgroundColor: C[0], borderRadius: 4, maxBarThickness: 22 },
+                        { label: 'Views', data: D.top_schemes.map(function (r) { return r.views; }), backgroundColor: C[1], borderRadius: 4, maxBarThickness: 22 } ] },
+            options: { indexAxis: 'y', plugins: { legend: { position: 'bottom' } },
+                       scales: { x: { stacked: true, beginAtZero: true, ticks: { precision: 0 }, grid: { color: GRID } },
+                                 y: { stacked: true, grid: { display: false } } } }
+        }, D.top_schemes.map(function (r) { return r.searches + r.views; }));
+
+        hbar('ch-applied', D.applied_schemes, C[2]);
+        doughnut('ch-ai', D.ai_categories);
+        doughnut('ch-elig', D.eligibility_results, [C[2], C[4]]);
+        hbar('ch-eligscheme', D.eligibility_by_scheme, C[3]);
+        make('ch-cat', {
+            type: 'bar',
+            data: { labels: D.schemes_by_category.map(function (r) { return r.label; }),
+                    datasets: [{ label: 'Schemes', data: D.schemes_by_category.map(function (r) { return r.value; }),
+                                 backgroundColor: C[0], borderRadius: 6, maxBarThickness: 36 }] },
+            options: { plugins: { legend: { display: false } },
+                       scales: { y: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: GRID } },
+                                 x: { grid: { display: false }, ticks: { maxRotation: 45, minRotation: 0 } } } }
+        }, D.schemes_by_category.map(function (r) { return r.value; }));
+        doughnut('ch-state', D.schemes_by_state);
+    }
+})();
+</script>
+{% endif %}
+</body>
+</html>

@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Schemes | SchemeSaathi AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        /* Light, professional theme for the Explore Schemes page */
+        :root {
+            --navy: #0b2a5b;
+            --blue: #1558c0;
+            --ink: #1b2a41;
+            --muted: #5f6f86;
+            --line: #e1e8f2;
+            --page: #f4f7fb;
+        }
+
+        body { background: var(--page); color: var(--ink); }
+
+        /* Hero: same India Gate banner as the homepage, with a deep
+           navy wash on the left so the heading stays readable. */
+        body {
+            background:
+                radial-gradient(1200px 420px at 85% 0%, rgba(231,139,24,.07), transparent 70%),
+                linear-gradient(180deg, #eef3fa 0%, #f6f8fb 420px);
+            background-color: #f6f8fb;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+        .explore-hero {
+            position: relative;
+            isolation: isolate;
+            min-height: 330px;
+            display: flex;
+            align-items: center;
+            padding: 56px 20px 70px;
+            background-image: url("{{ url_for('static', filename='images/hero-india-background.png') }}");
+            background-size: cover;
+            background-position: center 62%;
+            overflow: hidden;
+        }
+        .explore-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background:
+                linear-gradient(90deg, rgba(6,27,66,.92) 0%, rgba(6,27,66,.78) 38%, rgba(6,27,66,.30) 72%, rgba(6,27,66,.10) 100%),
+                linear-gradient(0deg, rgba(6,27,66,.35), transparent 45%);
+        }
+        /* Saffron / white / green rule along the bottom edge */
+        .explore-hero::after {
+            content: "";
+            position: absolute;
+            left: 0; right: 0; bottom: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #f29a2e 0 33.33%, #ffffff 33.33% 66.66%, #1f8a4c 66.66% 100%);
+        }
+        .explore-hero-inner { width: 100%; max-width: 1200px; margin: 0 auto; }
+        .explore-hero .eyebrow-text {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .4px;
+            color: #ffd29a;
+            margin-bottom: 12px;
+        }
+        .explore-hero .eyebrow-text::before {
+            content: "";
+            width: 26px; height: 2px;
+            background: #f29a2e;
+        }
+        .explore-hero h1 {
+            margin: 0 0 12px;
+            font-size: clamp(30px, 4.4vw, 46px);
+            line-height: 1.1;
+            letter-spacing: -1px;
+            color: #ffffff;
+            max-width: 640px;
+        }
+        .explore-hero p {
+            margin: 0;
+            max-width: 560px;
+            color: #d6e2f5;
+            font-size: 15.5px;
+            line-height: 1.7;
+        }
+        .hero-facts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 22px;
+        }
+        .hero-facts span {
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #fff;
+            background: rgba(255,255,255,.12);
+            border: 1px solid rgba(255,255,255,.22);
+            border-radius: 999px;
+            padding: 7px 14px;
+            backdrop-filter: blur(4px);
+        }
+        .hero-facts b { color: #ffd29a; }
+
+        .schemes-page {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px 70px;
+        }
+
+        .toolbar {
+            position: sticky;
+            top: 76px;
+            z-index: 5;
+            margin-top: -38px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+            box-shadow: 0 10px 30px rgba(17, 42, 90, .08);
+        }
+        .toolbar-row {
+            display: grid;
+            grid-template-columns: 1fr 230px;
+            gap: 12px;
+        }
+        .toolbar input,
+        .toolbar select {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            font: inherit;
+            font-size: 14px;
+            color: var(--ink);
+            background: #f8fafd;
+            outline: none;
+        }
+        .toolbar input:focus,
+        .toolbar select:focus {
+            border-color: var(--blue);
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(21, 88, 192, .12);
+        }
+
+        .filter-area {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 14px;
+        }
+        .filter {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            border: 1px solid var(--line);
+            background: #fff;
+            color: #3a4b66;
+            padding: 8px 15px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 650;
+            cursor: pointer;
+            transition: .15s;
+        }
+        .filter:hover { border-color: var(--blue); color: var(--blue); background: #fff; }
+        .filter.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+        .filter .count {
+            font-size: 11px;
+            background: #eef2f8;
+            color: #50607a;
+            border-radius: 999px;
+            padding: 1px 8px;
+        }
+        .filter.active .count { background: rgba(255,255,255,.22); color: #fff; }
+
+        #resultCount {
+            margin: 22px 2px 14px;
+            font-size: 13px;
+            color: var(--muted);
+            font-weight: 600;
+        }
+
+        .scheme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+            gap: 20px;
+            margin-top: 0;
+        }
+
+        .scheme-card {
+            --accent: #1558c0;
+            --tint: #eaf2ff;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-top: 4px solid var(--accent);
+            border-radius: 14px;
+            padding: 20px 20px 18px;
+            box-shadow: 0 4px 14px rgba(17, 42, 90, .05);
+            transition: box-shadow .2s, transform .2s;
+        }
+        .scheme-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px rgba(17, 42, 90, .12);
+        }
+        .scheme-card[data-category="Farmers"]     { --accent: #1f8a4c; --tint: #e8f6ee; }
+        .scheme-card[data-category="Education"]   { --accent: #4a43c9; --tint: #efeefc; }
+        .scheme-card[data-category="Health Care"] { --accent: #0e8aa0; --tint: #e5f5f8; }
+        .scheme-card[data-category="Women"]       { --accent: #c9456b; --tint: #fcebf0; }
+        .scheme-card[data-category="Household"]   { --accent: #c77b12; --tint: #fdf2e0; }
+
+        .card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .scheme-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            font-size: 24px;
+            background: var(--tint);
+        }
+        .gov-badge {
+            font-size: 11px;
+            font-weight: 700;
+            color: #36496a;
+            background: #eef2f8;
+            border-radius: 999px;
+            padding: 5px 11px;
+            white-space: nowrap;
+        }
+        .cat-pill {
+            align-self: flex-start;
+            margin: 14px 0 8px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .6px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: var(--tint);
+            border-radius: 6px;
+            padding: 4px 9px;
+        }
+        .scheme-card h3 {
+            margin: 0 0 8px;
+            font-size: 17px;
+            line-height: 1.35;
+            color: var(--navy);
+        }
+        .scheme-card .summary {
+            margin: 0;
+            font-size: 13.5px;
+            line-height: 1.65;
+            color: var(--muted);
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 0;
+        }
+
+        .scheme-card details {
+            margin-top: 16px;
+            border-top: 1px solid #edf1f7;
+            padding-top: 12px;
+        }
+        .scheme-card summary {
+            cursor: pointer;
+            color: var(--blue);
+            font-weight: 700;
+            font-size: 13.5px;
+            list-style: none;
+        }
+        .scheme-card summary::-webkit-details-marker { display: none; }
+        .scheme-card summary::after { content: " ▾"; }
+        .scheme-card details[open] summary::after { content: " ▴"; }
+
+        .detail-block {
+            margin-top: 12px;
+            padding: 11px 13px;
+            border-radius: 10px;
+            background: #f7f9fc;
+            border: 1px solid #edf1f7;
+        }
+        .detail-block h4 {
+            margin: 0 0 4px;
+            font-size: 11px;
+            letter-spacing: .8px;
+            text-transform: uppercase;
+            color: #6b7b94;
+        }
+        .detail-block p {
+            margin: 0;
+            font-size: 13px;
+            line-height: 1.65;
+            color: #33445f;
+            min-height: 0;
+        }
+        .verify-note {
+            margin-top: 12px;
+            font-size: 12px;
+            line-height: 1.55;
+            color: #7a5c1f;
+            background: #fff8e8;
+            border: 1px solid #f3e3b8;
+            border-radius: 10px;
+            padding: 9px 12px;
+        }
+        .official-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 14px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #fff;
+            background: var(--blue);
+            border-radius: 9px;
+            padding: 9px 15px;
+            text-decoration: none;
+        }
+        .official-link:hover { background: #0f46a0; }
+        .applied-note {
+            display: inline-block;
+            margin: 14px 0 0 8px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #1f8a4c;
+        }
+        .nav-links a.my-activity { color: #0a4ca9; }
+
+        .no-results {
+            padding: 50px 25px;
+            text-align: center;
+            color: var(--muted);
+            background: #fff;
+            border: 1px dashed #cfd9e8;
+            border-radius: 14px;
+            margin-top: 10px;
+        }
+
+        [hidden] { display: none !important; }
+
+        @media (max-width: 700px) {
+            .toolbar { position: static; margin-top: -24px; }
+            .explore-hero { min-height: 300px; padding: 40px 18px 56px; background-position: 70% 62%; }
+            .explore-hero::before { background: linear-gradient(180deg, rgba(6,27,66,.85), rgba(6,27,66,.70)); }
+            .toolbar-row { grid-template-columns: 1fr; }
+            .scheme-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="top-strip">Government schemes, made easier for every Indian citizen</div>
+
+<nav class="navbar">
+    <a class="brand" href="/">
+        <span class="brand-mark">S</span>
+        <span>SchemeSaathi <b>AI</b></span>
+    </a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/assistant">AI Assistant</a>
+        <a href="/eligibility">Eligibility</a>
+        <a href="/my-activity" class="my-activity">My Activity</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<header class="explore-hero">
+    <div class="explore-hero-inner">
+        <span class="eyebrow-text">Scheme catalogue</span>
+        <h1>Explore Government Schemes</h1>
+        <p>Central Government and Andhra Pradesh schemes in one place. Open any scheme to see benefits, eligibility, documents and how to apply.</p>
+        <div class="hero-facts">
+            <span><b>{{ schemes|length }}</b> schemes listed</span>
+            <span><b>{{ schemes|selectattr('state', 'equalto', 'Central Government')|list|length }}</b> Central</span>
+            <span><b>{{ schemes|selectattr('state', 'equalto', 'Andhra Pradesh')|list|length }}</b> Andhra Pradesh</span>
+        </div>
+    </div>
+</header>
+
+<main class="schemes-page">
+
+    <section class="toolbar">
+        <div class="toolbar-row">
+            <input
+                type="search"
+                id="schemeSearch"
+                placeholder="Search by scheme name, benefit or keyword..."
+                value="{{ query|default('') }}"
+            >
+
+            <select id="stateFilter">
+                <option value="All">All governments</option>
+                <option value="Central Government">Central Government</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+            </select>
+        </div>
+
+        <div class="filter-area">
+            <button class="filter active" data-category="all">All Categories <span class="count"></span></button>
+            <button class="filter" data-category="Farmers">Farmers <span class="count"></span></button>
+            <button class="filter" data-category="Education">Education <span class="count"></span></button>
+            <button class="filter" data-category="Health Care">Health Care <span class="count"></span></button>
+            <button class="filter" data-category="Women">Women <span class="count"></span></button>
+            <button class="filter" data-category="Household">Household <span class="count"></span></button>
+        </div>
+    </section>
+
+    <p id="resultCount"></p>
+
+    <div class="scheme-grid" id="schemeGrid">
+
+        {% for s in schemes %}
+        <article class="scheme-card"
+                 data-id="{{ s.id }}"
+                 data-name="{{ s.name }}"
+                 data-state="{{ s.state|default('Central Government') }}"
+                 data-category="{{ s.category|default('Household') }}"
+                 data-search="{{ (s.name ~ ' ' ~ s.summary ~ ' ' ~ s.benefits ~ ' ' ~ s.eligibility ~ ' ' ~ s.category ~ ' ' ~ s.state)|lower }}">
+
+            <div class="card-top">
+                <div class="scheme-icon">{{ s.icon|default('📋') }}</div>
+                <span class="gov-badge">{{ s.state|default('Central Government') }}</span>
+            </div>
+
+            <span class="cat-pill">{{ s.category|default('Household') }}</span>
+
+            <h3>{{ s.name }}</h3>
+            <p class="summary">{{ s.summary|default('Scheme information is being updated.') }}</p>
+
+            <details>
+                <summary>View scheme details</summary>
+
+                {% if s.benefits %}
+                    <div class="detail-block"><h4>Benefits</h4><p>{{ s.benefits }}</p></div>
+                {% endif %}
+
+                {% if s.eligibility %}
+                    <div class="detail-block"><h4>Eligibility</h4><p>{{ s.eligibility }}</p></div>
+                {% endif %}
+
+                {% if s.documents %}
+                    <div class="detail-block"><h4>Documents</h4><p>{{ s.documents }}</p></div>
+                {% endif %}
+
+                {% if s.how_to_apply %}
+                    <div class="detail-block"><h4>How to apply</h4><p>{{ s.how_to_apply }}</p></div>
+                {% endif %}
+
+                {% if not (s.benefits or s.eligibility or s.documents or s.how_to_apply) %}
+                    <div class="detail-block"><p>Detailed information for this scheme is being updated. Please use the official link below.</p></div>
+                {% endif %}
+
+                {% if s.status %}
+                    <div class="verify-note"><b>Verification:</b> {{ s.status }}</div>
+                {% endif %}
+
+                {% if s.source_url %}
+                    <a class="official-link js-apply" href="{{ s.source_url }}" target="_blank" rel="noopener">
+                        {{ s.source_name|default('Official source') }} ↗
+                    </a>
+                {% else %}
+                    <a class="official-link js-apply" href="https://www.myscheme.gov.in/" target="_blank" rel="noopener">
+                        myScheme – Government of India portal ↗
+                    </a>
+                {% endif %}
+            </details>
+        </article>
+        {% endfor %}
+
+    </div>
+
+    <p class="no-results" id="noResults" hidden>
+        No schemes found. Try another search or filter.
+    </p>
+
+</main>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("schemeSearch");
+    const stateFilter = document.getElementById("stateFilter");
+    const cards = [...document.querySelectorAll(".scheme-card")];
+    const buttons = [...document.querySelectorAll(".filter")];
+
+    const noResults = document.getElementById("noResults");
+    const resultCount = document.getElementById("resultCount");
+
+    let selectedCategory = "all";
+
+    // Number of schemes in every category, shown on the filter buttons.
+    buttons.forEach(button => {
+        const cat = button.dataset.category;
+        const total = cat === "all"
+            ? cards.length
+            : cards.filter(c => c.dataset.category === cat).length;
+        button.querySelector(".count").textContent = total;
+    });
+
+    function applyFilters() {
+        const searchText = searchInput.value.trim().toLowerCase();
+        const selectedState = stateFilter.value;
+
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+            const stateMatch =
+                selectedState === "All" ||
+                card.dataset.state === selectedState;
+
+            const categoryMatch =
+                selectedCategory === "all" ||
+                card.dataset.category === selectedCategory;
+
+            const searchMatch =
+                card.dataset.search.includes(searchText);
+
+            const visible = stateMatch && categoryMatch && searchMatch;
+
+            card.hidden = !visible;
+
+            if (visible) visibleCount++;
+        });
+
+        noResults.hidden = visibleCount !== 0;
+        resultCount.textContent =
+            "Showing " + visibleCount + " scheme" + (visibleCount === 1 ? "" : "s");
+    }
+
+    buttons.forEach(button => {
+        button.addEventListener("click", function () {
+            buttons.forEach(b => b.classList.remove("active"));
+            this.classList.add("active");
+
+            selectedCategory = this.dataset.category;
+            applyFilters();
+        });
+    });
+
+    searchInput.addEventListener("input", applyFilters);
+    stateFilter.addEventListener("change", applyFilters);
+
+    applyFilters();
+
+    // ---------- Activity tracking (search / view / apply) ----------
+    const CSRF = "{{ csrf_token() }}";
+
+    function track(payload) {
+        try {
+            fetch("/api/activity", {
+                method: "POST",
+                keepalive: true,
+                headers: { "Content-Type": "application/json", "X-CSRF": CSRF },
+                body: JSON.stringify(payload)
+            }).catch(() => {});
+        } catch (e) { /* tracking must never break the page */ }
+    }
+
+    // Search: saved 1.2 s after the user stops typing (homepage searches
+    // are already saved by the server, so the pre-filled text is skipped).
+    let lastLogged = searchInput.value.trim().toLowerCase();
+    let searchTimer = null;
+
+    function logSearch() {
+        const q = searchInput.value.trim();
+        if (q.length < 3 || q.toLowerCase() === lastLogged) return;
+        lastLogged = q.toLowerCase();
+        const visible = cards.filter(c => !c.hidden);
+        track({
+            type: "search",
+            query: q,
+            scheme_id: visible.length === 1 ? visible[0].dataset.id : null
+        });
+    }
+
+    searchInput.addEventListener("input", function () {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(logSearch, 1200);
+    });
+    searchInput.addEventListener("keydown", function (e) {
+        if (e.key === "Enter") { clearTimeout(searchTimer); logSearch(); }
+    });
+    searchInput.addEventListener("blur", function () {
+        clearTimeout(searchTimer); logSearch();
+    });
+
+    cards.forEach(card => {
+        const details = card.querySelector("details");
+        if (details) {
+            details.addEventListener("toggle", function () {
+                if (details.open) track({ type: "view", scheme_id: card.dataset.id });
+            });
+        }
+        const link = card.querySelector(".js-apply");
+        if (link) {
+            link.addEventListener("click", function () {
+                track({ type: "apply", scheme_id: card.dataset.id, url: link.href, source: "explore" });
+                if (!card.querySelector(".applied-note")) {
+                    const note = document.createElement("span");
+                    note.className = "applied-note";
+                    note.textContent = "✓ Saved to My Activity";
+                    link.after(note);
+                }
+            });
+        }
+    });
+});
+</script>
+
+</body>
+</html>

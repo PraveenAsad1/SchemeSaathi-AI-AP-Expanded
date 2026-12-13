@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Activity | SchemeSaathi AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        :root {
+            --navy: #0b2a5b;
+            --blue: #1558c0;
+            --ink: #1b2a41;
+            --muted: #5f6f86;
+            --line: #e1e8f2;
+            --saffron: #f29a2e;
+            --green: #1f8a4c;
+        }
+        body {
+            color: var(--ink);
+            background:
+                radial-gradient(1200px 420px at 85% 0%, rgba(231,139,24,.07), transparent 70%),
+                linear-gradient(180deg, #eef3fa 0%, #f6f8fb 420px);
+            background-color: #f6f8fb;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+        .nav-links a.current { color: var(--blue); }
+
+        .act-hero {
+            position: relative;
+            isolation: isolate;
+            padding: 46px 20px 74px;
+            background-image: url("{{ url_for('static', filename='images/hero-india-background.png') }}");
+            background-size: cover;
+            background-position: center 62%;
+        }
+        .act-hero::before {
+            content: "";
+            position: absolute; inset: 0; z-index: -1;
+            background: linear-gradient(90deg, rgba(6,27,66,.93) 0%, rgba(6,27,66,.80) 45%, rgba(6,27,66,.35) 100%);
+        }
+        .act-hero::after {
+            content: "";
+            position: absolute; left: 0; right: 0; bottom: 0; height: 5px;
+            background: linear-gradient(90deg, var(--saffron) 0 33.33%, #fff 33.33% 66.66%, var(--green) 66.66% 100%);
+        }
+        .act-hero-inner { max-width: 1100px; margin: 0 auto; color: #fff; }
+        .act-hero h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 40px); letter-spacing: -.8px; }
+        .act-hero p { margin: 0; color: #d6e2f5; font-size: 15px; line-height: 1.7; max-width: 560px; }
+
+        .act-page { max-width: 1100px; margin: -44px auto 0; padding: 0 20px 70px; position: relative; }
+
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+        .sum-card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 18px 18px 16px;
+            box-shadow: 0 10px 28px rgba(17,42,90,.08);
+        }
+        .sum-card b { display: block; font-size: 30px; color: var(--navy); line-height: 1.1; }
+        .sum-card span { font-size: 13px; color: var(--muted); font-weight: 600; }
+        .sum-card.applied b { color: var(--green); }
+
+        .tabs {
+            display: flex; flex-wrap: wrap; gap: 8px;
+            margin: 28px 0 16px;
+        }
+        .tab {
+            border: 1px solid var(--line);
+            background: #fff;
+            color: #3a4b66;
+            padding: 9px 16px;
+            border-radius: 999px;
+            font: inherit; font-size: 13.5px; font-weight: 650;
+            cursor: pointer;
+        }
+        .tab:hover { border-color: var(--blue); color: var(--blue); }
+        .tab[aria-selected="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+        .tab:focus-visible { outline: 3px solid rgba(21,88,192,.35); outline-offset: 2px; }
+
+        .panel {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            box-shadow: 0 4px 14px rgba(17,42,90,.05);
+            overflow: hidden;
+        }
+        .panel-head { padding: 18px 20px 6px; }
+        .panel-head h2 { margin: 0 0 4px; font-size: 18px; color: var(--navy); }
+        .panel-head p { margin: 0; font-size: 13px; color: var(--muted); }
+
+        .table-wrap { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+        th {
+            text-align: left; font-size: 12px; font-weight: 700; color: #6b7b94;
+            background: #f7f9fc; padding: 11px 20px; border-bottom: 1px solid var(--line);
+            white-space: nowrap;
+        }
+        td { padding: 12px 20px; border-bottom: 1px solid #eef2f7; vertical-align: middle; color: #33445f; }
+        tr:last-child td { border-bottom: 0; }
+        td strong { color: var(--navy); }
+        .when { color: #8190a6; font-size: 12.5px; white-space: nowrap; }
+
+        .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+        .pill.applied { background: #e8f6ee; color: var(--green); }
+        .pill.viewed { background: #eaf2ff; color: var(--blue); }
+        .pill.search { background: #f1effd; color: #4a43c9; }
+        .pill.general { background: #eef2f8; color: #50607a; }
+        .pill.eligible { background: #e8f6ee; color: var(--green); }
+        .pill.review { background: #fff8e8; color: #9a6a12; }
+        .pill.not { background: #fcebf0; color: #b23a5c; }
+
+        .btn {
+            display: inline-flex; align-items: center; gap: 6px;
+            font-size: 12.5px; font-weight: 700; text-decoration: none;
+            border-radius: 8px; padding: 7px 12px;
+        }
+        .btn.primary { background: var(--blue); color: #fff; }
+        .btn.primary:hover { background: #0f46a0; }
+        .btn.ghost { color: var(--blue); background: #eef4ff; }
+        .btn.ghost:hover { background: #dfeaff; }
+
+        .empty {
+            padding: 34px 20px 38px; text-align: center; color: var(--muted); font-size: 14px;
+        }
+        .empty a { color: var(--blue); font-weight: 700; }
+
+        [hidden] { display: none !important; }
+
+        @media (max-width: 800px) {
+            .summary { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 560px) {
+            th, td { padding: 10px 14px; }
+            .act-hero::before { background: linear-gradient(180deg, rgba(6,27,66,.88), rgba(6,27,66,.72)); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-strip">Government schemes, made easier for every Indian citizen</div>
+
+<nav class="navbar">
+    <a class="brand" href="/">
+        <span class="brand-mark">S</span>
+        <span>SchemeSaathi <b>AI</b></span>
+    </a>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/schemes">Explore Schemes</a>
+        <a href="/assistant">AI Assistant</a>
+        <a href="/eligibility">Eligibility</a>
+        <a href="/my-activity" class="current">My Activity</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<header class="act-hero">
+    <div class="act-hero-inner">
+        <h1>My Activity</h1>
+        <p>{{ user_name }}, here is everything you searched, the schemes you opened or applied for, and the PDFs you downloaded.</p>
+    </div>
+</header>
+
+<main class="act-page">
+
+    {% set applied_count = act.schemes|selectattr('applied')|list|length %}
+
+    <section class="summary">
+        <div class="sum-card"><b>{{ act.searches|length }}</b><span>Searches</span></div>
+        <div class="sum-card"><b>{{ act.schemes|length }}</b><span>Schemes searched or opened</span></div>
+        <div class="sum-card applied"><b>{{ applied_count }}</b><span>Applied (official link opened)</span></div>
+        <div class="sum-card"><b>{{ act.downloads|length }}</b><span>PDFs downloaded</span></div>
+    </section>
+
+    <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-tab="schemes">My schemes</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="searches">Search history</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="downloads">Downloaded PDFs</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="checks">Eligibility checks</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="assistant">AI questions</button>
+    </div>
+
+    <!-- MY SCHEMES -->
+    <section class="panel" data-panel="schemes" role="tabpanel">
+        <div class="panel-head">
+            <h2>Schemes you searched or opened</h2>
+            <p>A scheme is marked “Applied for this scheme” once you open its official link.</p>
+        </div>
+        {% if act.schemes %}
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Scheme</th><th>Status</th><th>Last activity</th><th></th></tr></thead>
+                <tbody>
+                {% for r in act.schemes %}
+                    <tr>
+                        <td><strong>{{ r.scheme_name }}</strong></td>
+                        <td>
+                            {% if r.applied %}<span class="pill applied">✓ Applied for this scheme</span>
+                            {% elif r.viewed %}<span class="pill viewed">Viewed details</span>
+                            {% else %}<span class="pill search">Searched</span>{% endif %}
+                        </td>
+                        <td class="when">{{ r.last_seen }}</td>
+                        <td>
+                            {% if r.apply_link %}<a class="btn ghost" href="{{ r.apply_link }}" target="_blank" rel="noopener">Official link ↗</a>
+                            {% else %}<a class="btn ghost" href="/schemes?q={{ r.scheme_name|urlencode }}">Open scheme</a>{% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+            <div class="empty">You have not searched for any scheme yet. <a href="/schemes">Explore schemes</a></div>
+        {% endif %}
+    </section>
+
+    <!-- SEARCH HISTORY -->
+    <section class="panel" data-panel="searches" role="tabpanel" hidden>
+        <div class="panel-head">
+            <h2>Search history</h2>
+            <p>What you typed in Explore Schemes or the homepage search.</p>
+        </div>
+        {% if act.searches %}
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>You searched</th><th>Matched scheme</th><th>Date &amp; time</th><th></th></tr></thead>
+                <tbody>
+                {% for s in act.searches %}
+                    <tr>
+                        <td><strong>{{ s.search_query }}</strong></td>
+                        <td>{% if s.scheme_name %}{{ s.scheme_name }}{% else %}<span class="pill general">General search</span>{% endif %}</td>
+                        <td class="when">{{ s.searched_at }}</td>
+                        <td><a class="btn ghost" href="/schemes?q={{ s.search_query|urlencode }}">Search again</a></td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+            <div class="empty">No searches yet. <a href="/schemes">Search for a scheme</a></div>
+        {% endif %}
+    </section>
+
+    <!-- DOWNLOADS -->
+    <section class="panel" data-panel="downloads" role="tabpanel" hidden>
+        <div class="panel-head">
+            <h2>Downloaded PDFs</h2>
+            <p>Eligibility guide documents you downloaded. You can download them again.</p>
+        </div>
+        {% if act.downloads %}
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Scheme</th><th>File</th><th>Downloaded</th><th></th></tr></thead>
+                <tbody>
+                {% for d in act.downloads %}
+                    <tr>
+                        <td><strong>{{ d.scheme_name }}</strong></td>
+                        <td>{{ d.detail or 'Eligibility guide (PDF)' }}</td>
+                        <td class="when">{{ d.created_at }}</td>
+                        <td>
+                            {% if d.scheme_id in eligible_ids %}
+                                <a class="btn primary" href="{{ url_for('eligibility_download', scheme_id=d.scheme_id) }}">⬇ Download again</a>
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+            <div class="empty">No PDFs downloaded yet. Check your <a href="/eligibility">eligibility</a> to get a scheme guide.</div>
+        {% endif %}
+    </section>
+
+    <!-- ELIGIBILITY CHECKS -->
+    <section class="panel" data-panel="checks" role="tabpanel" hidden>
+        <div class="panel-head">
+            <h2>Eligibility checks</h2>
+            <p>Results of the schemes you checked.</p>
+        </div>
+        {% if act.checks %}
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Scheme</th><th>Result</th><th>Checked</th></tr></thead>
+                <tbody>
+                {% for c in act.checks %}
+                    {% set label = (c.benchmark_label or '')|lower %}
+                    <tr>
+                        <td><strong>{{ c.scheme_name }}</strong></td>
+                        <td>
+                            {% if label == 'eligible' %}<span class="pill eligible">Eligible</span>
+                            {% elif label == 'review' %}<span class="pill review">Check manually</span>
+                            {% else %}<span class="pill not">Not eligible</span>{% endif %}
+                        </td>
+                        <td class="when">{{ c.checked_at }}</td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+            <div class="empty">No eligibility checks yet. <a href="/eligibility">Check eligibility</a></div>
+        {% endif %}
+    </section>
+
+    <!-- AI QUESTIONS -->
+    <section class="panel" data-panel="assistant" role="tabpanel" hidden>
+        <div class="panel-head">
+            <h2>AI assistant questions</h2>
+            <p>Questions you asked the assistant.</p>
+        </div>
+        {% if act.assistant %}
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Question</th><th>Category</th><th>Asked</th></tr></thead>
+                <tbody>
+                {% for q in act.assistant %}
+                    <tr>
+                        <td>{{ q.question }}</td>
+                        <td>{{ q.category or 'General' }}</td>
+                        <td class="when">{{ q.created_at }}</td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+            <div class="empty">No questions yet. <a href="/assistant">Ask the AI assistant</a></div>
+        {% endif %}
+    </section>
+
+</main>
+
+<script>
+(function () {
+    const tabs = [...document.querySelectorAll(".tab")];
+    const panels = [...document.querySelectorAll("[data-panel]")];
+
+    function show(name) {
+        tabs.forEach(t => t.setAttribute("aria-selected", t.dataset.tab === name ? "true" : "false"));
+        panels.forEach(p => { p.hidden = p.dataset.panel !== name; });
+    }
+
+    tabs.forEach(t => t.addEventListener("click", () => {
+        show(t.dataset.tab);
+        history.replaceState(null, "", "#" + t.dataset.tab);
+    }));
+
+    const start = location.hash.slice(1);
+    if (tabs.some(t => t.dataset.tab === start)) show(start);
+})();
+</script>
+
+</body>
+</html>

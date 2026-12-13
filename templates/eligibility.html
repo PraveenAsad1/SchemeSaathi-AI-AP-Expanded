@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eligibility Checker | SchemeSaathi AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/page-hero.css') }}">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:#202b45}
+.navbar{background:white;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #18264a0d;position:sticky;top:0;z-index:5}
+.brand{font-size:21px;font-weight:800;color:#202b45;text-decoration:none}.brand b{color:#6558d3}
+.nav-links{display:flex;gap:24px;flex-wrap:wrap}.nav-links a{color:#536078;text-decoration:none;font-size:14px;font-weight:600}.nav-links a:hover,.nav-links a.active{color:#6558d3}
+.welcome{padding:25px 6% 0}.welcome h2{margin:0 0 6px;font-size:24px}.welcome p{margin:0;color:#758098}
+.container{max-width:1050px;margin:30px auto;padding:0 20px}
+.hero{background:linear-gradient(120deg,#5548bd,#8275e8);color:white;border-radius:20px;padding:30px;margin-bottom:24px}
+.hero h1{margin:0 0 8px;font-size:28px}.hero p{margin:0;color:#eeecff;line-height:1.6}
+.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.panel{background:white;border:1px solid #e8eaf2;border-radius:17px;padding:24px;box-shadow:0 7px 25px #27365a09}
+.panel h2{font-size:19px;margin:0 0 7px}.sub{font-size:13px;color:#7a8499;margin:0 0 20px;line-height:1.5}
+.field{margin-bottom:15px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px;color:#45516b}
+input,select{width:100%;padding:12px;border:1px solid #dfe3ee;border-radius:10px;font:inherit;background:white;outline:none}
+input:focus,select:focus{border-color:#776be0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+button{width:100%;border:0;background:#6558d3;color:white;padding:14px;border-radius:10px;font-weight:700;font-size:14px;cursor:pointer;margin-top:7px}
+button:disabled{opacity:.6;cursor:wait}
+.result{min-height:230px;background:#fafaff;border:1px dashed #d9d6f6;border-radius:13px;padding:18px}
+.placeholder{text-align:center;color:#818aa0;padding:45px 10px;font-size:14px;line-height:1.7}
+.result h3{margin:0 0 13px;font-size:18px}.result p{font-size:13px;line-height:1.6;color:#58647a}
+.result-label{display:inline-block;padding:7px 12px;border-radius:20px;background:#eeecff;color:#5749bd;font-weight:800;font-size:12px;margin-bottom:12px}
+.metric{background:white;border:1px solid #ececf5;border-radius:10px;padding:12px;margin:10px 0;font-size:13px}
+.notice{font-size:12px;color:#7a8499;line-height:1.6;margin-top:20px}
+.error{color:#b42318;background:#fff1f0;padding:12px;border-radius:9px;font-size:13px}
+.evidence{padding:11px;background:white;border:1px solid #ececf5;border-radius:9px;margin:8px 0;font-size:12px;line-height:1.5}
+.verdict{border-radius:14px;padding:20px;text-align:center;margin-bottom:14px}
+.verdict .big{font-size:26px;font-weight:800;letter-spacing:.5px}.verdict .small{font-size:13px;margin-top:4px}
+.verdict.yes{background:#e7f7ee;color:#116b3f;border:1px solid #9bd8b8}.verdict.no{background:#fdecec;color:#a42323;border:1px solid #f1b0b0}
+.reason-title{font-weight:800;font-size:14px;margin:6px 0 8px;color:#a42323}.met-title{font-weight:800;font-size:14px;margin:12px 0 8px;color:#116b3f}
+.reason{background:#fff;border:1px solid #f1c4c4;border-left:4px solid #d03d3d;border-radius:9px;padding:11px 13px;margin:8px 0;font-size:13px;line-height:1.55;color:#4a2323}
+.reason small{display:block;color:#8a6a6a;margin-top:4px;font-size:11px}
+.met{font-size:13px;color:#2b5a41;margin:5px 0;line-height:1.5}
+.sec-title{font-weight:800;font-size:14px;margin:14px 0 7px;color:#202b45}
+.doc-list{margin:0;padding-left:20px;font-size:13px;line-height:1.7;color:#3d4963}
+.btn-dl{display:block;text-align:center;background:#1f9d62;color:#fff;text-decoration:none;padding:13px;border-radius:10px;font-weight:700;font-size:14px;margin-top:16px}
+.btn-dl:hover{background:#178350}
+.btn-link{display:block;text-align:center;border:1px solid #6558d3;color:#5749bd;text-decoration:none;padding:11px;border-radius:10px;font-weight:700;font-size:13px;margin-top:9px;background:#fff}
+.verdict.review{background:#fff7e0;color:#8a5a00;border:1px solid #f0d58a}
+.hidden{display:none!important}
+.page-hero-inner{max-width:1010px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}}
+@media(max-width:620px){.navbar{align-items:flex-start;flex-direction:column;gap:14px}.nav-links{gap:12px}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="ss-page">
+<nav class="navbar">
+<a class="brand" href="{{ url_for('home') }}">SchemeSaathi <b>AI</b></a>
+<div class="nav-links">
+<a href="{{ url_for('home') }}">Home</a>
+<a href="{{ url_for('schemes') }}">Explore Schemes</a>
+<a href="{{ url_for('assistant') }}">AI Assistant</a>
+<a href="{{ url_for('benefits') }}">Benefits</a>
+<a class="active" href="{{ url_for('eligibility') }}">Eligibility</a>
+<a href="{{ url_for('my_activity') }}">My Activity</a>
+<a href="{{ url_for('logout') }}">Logout</a>
+</div>
+</nav>
+
+<header class="page-hero">
+<div class="page-hero-inner">
+<span class="ph-eyebrow">Welcome, {{ session.get('user_name', 'User') }}</span>
+<h1>AI Eligibility Checker</h1>
+<p>Select a scheme and enter your details. SchemeSaathi AI tells you whether you are eligible, and if you are, you can download a document with the benefits and required documents.</p>
+<div class="ph-facts"><span><b>{{ schemes|length }}</b> schemes you can check</span><span>Result in seconds</span></div>
+</div>
+</header>
+
+<main class="container ph-overlap">
+<div class="layout">
+<section class="panel">
+<h2>Applicant Details</h2>
+<p class="sub">Choose a scheme to see the details it needs.</p>
+
+<form id="eligibilityForm">
+<div class="field">
+<label for="scheme_id">Select Government Scheme *</label>
+<select id="scheme_id" required>
+<option value="">Choose a scheme</option>
+{% for scheme in schemes %}
+<option value="{{ scheme.id }}">{{ scheme.name }} — {{ scheme.state }}</option>
+{% endfor %}
+</select>
+</div>
+
+<div id="dynamicFields">
+{% for key, d in field_defs.items() %}
+<div class="field hidden" data-field="{{ key }}"{% if d.when %} data-when-field="{{ d.when[0] }}" data-when-value="{{ d.when[1] }}"{% endif %}>
+<label for="f_{{ key }}">{{ d.label }}</label>
+{% if d.type == 'select' %}
+<select id="f_{{ key }}" name="{{ key }}">
+<option value="">Select</option>
+{% for o in d.options %}<option value="{{ o }}">{{ o }}</option>{% endfor %}
+</select>
+{% else %}
+<input id="f_{{ key }}" name="{{ key }}" type="number" min="{{ d.min|default(0) }}"{% if d.max is defined %} max="{{ d.max }}"{% endif %} step="{{ d.step|default(1) }}" placeholder="Enter value">
+{% endif %}
+</div>
+{% endfor %}
+</div>
+<p class="sub" id="pickHint">Select a scheme above to see the questions.</p>
+<button type="submit" id="checkBtn">Check Eligibility →</button>
+</form>
+</section>
+
+<section class="panel">
+<h2>Eligibility Result</h2>
+<p class="sub">Your result and the reasons will appear here.</p>
+<div class="result" id="result">
+<div class="placeholder">📋<br><br>Your eligibility result will appear here after you submit the applicant details.</div>
+</div>
+</section>
+</div>
+
+<p class="notice">Important: This result is indicative and is not an official government eligibility decision or approval. Please verify requirements with the relevant government department.</p>
+</main>
+
+<script>
+const SCHEME_FIELDS={{ scheme_fields|tojson }};
+const form=document.getElementById("eligibilityForm");
+const result=document.getElementById("result");
+const checkBtn=document.getElementById("checkBtn");
+const schemeSelect=document.getElementById("scheme_id");
+const fieldBoxes=[...document.querySelectorAll("[data-field]")];
+
+function activeKeys(){
+ return SCHEME_FIELDS[schemeSelect.value]||[];
+}
+function refreshFields(){
+ const keys=activeKeys();
+ fieldBoxes.forEach(box=>{
+  let show=keys.includes(box.dataset.field);
+  if(show&&box.dataset.whenField){
+   const trigger=document.getElementById("f_"+box.dataset.whenField);
+   show=!!trigger&&trigger.value===box.dataset.whenValue;
+  }
+  box.classList.toggle("hidden",!show);
+  const input=box.querySelector("input,select");
+  input.required=show;
+  input.disabled=!show;
+ });
+ document.getElementById("pickHint").classList.toggle("hidden",keys.length>0);
+}
+schemeSelect.addEventListener("change",()=>{result.innerHTML='<div class="placeholder">📋<br><br>Your eligibility result will appear here after you submit the details.</div>';refreshFields();});
+form.addEventListener("change",refreshFields);
+refreshFields();
+
+form.addEventListener("submit",async function(e){
+ e.preventDefault();
+ if(!schemeSelect.value){
+  result.innerHTML='<div class="error">Please select a government scheme.</div>';
+  return;
+ }
+ const profile={scheme_id:schemeSelect.value};
+ fieldBoxes.forEach(box=>{
+  const input=box.querySelector("input,select");
+  if(!input.disabled&&input.value!=="")profile[box.dataset.field]=input.value;
+ });
+ checkBtn.disabled=true;
+ checkBtn.textContent="Checking...";
+ result.innerHTML='<div class="placeholder">⏳<br><br>Checking your eligibility...</div>';
+ try{
+  const response=await fetch("/api/eligibility",{
+   method:"POST",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify(profile)
+  });
+  const data=await response.json();
+  if(!response.ok){
+   result.innerHTML='<div class="error">'+escapeHTML(data.error||"Unable to check eligibility.")+'</div>';
+   return;
+  }
+  let html='<h3>'+escapeHTML(data.scheme||"Eligibility Result")+'</h3>';
+  if(data.eligible){
+   html+='<div class="verdict yes"><div class="big">✓ ELIGIBLE</div><div class="small">You meet the conditions for this scheme.</div></div>';
+   if(data.met&&data.met.length){
+    html+='<div class="met-title">Conditions you meet</div>';
+    data.met.forEach(m=>{html+='<div class="met">✓ '+escapeHTML(m)+'</div>';});
+   }
+   if(data.benefit)html+='<div class="sec-title">🎁 Benefits</div><p>'+escapeHTML(data.benefit)+'</p>';
+   if(data.documents&&data.documents.length){
+    html+='<div class="sec-title">📄 Required documents to apply</div><ul class="doc-list">';
+    data.documents.forEach(d=>{html+='<li>'+escapeHTML(d)+'</li>';});
+    html+='</ul>';
+   }
+   if(data.download_url)html+='<a class="btn-dl" href="'+escapeHTML(data.download_url)+'">⬇ Download Document (PDF)</a>';
+   if(data.official_url)html+='<a class="btn-link" href="'+escapeHTML(data.official_url)+'" target="_blank" rel="noopener">🔗 Official link</a>';
+  }else if(data.needs_review){
+   html+='<div class="verdict review"><div class="big">CHECK MANUALLY</div><div class="small">Automatic rules are not available for this scheme.</div></div>';
+   if(data.eligibility_text)html+='<div class="sec-title">Eligibility conditions</div><p>'+escapeHTML(data.eligibility_text)+'</p>';
+   if(data.official_url)html+='<a class="btn-link" href="'+escapeHTML(data.official_url)+'" target="_blank" rel="noopener">🔗 Official link</a>';
+  }else{
+   html+='<div class="verdict no"><div class="big">✕ NOT ELIGIBLE</div><div class="small">You do not meet the conditions for this scheme.</div></div>';
+   html+='<div class="reason-title">Why you are not eligible</div>';
+   data.reasons.forEach(r=>{
+    html+='<div class="reason">'+escapeHTML(r.reason)+(r.clause_id?'<small>Policy clause: '+escapeHTML(r.clause_id)+'</small>':'')+'</div>';
+   });
+   if(data.official_url)html+='<a class="btn-link" href="'+escapeHTML(data.official_url)+'" target="_blank" rel="noopener">🔗 Check official link</a>';
+  }
+  html+='<p class="notice">'+escapeHTML(data.notice||"")+'</p>';
+  result.innerHTML=html;
+  result.dataset.schemeId=data.scheme_id||"";
+ }catch(error){
+  result.innerHTML='<div class="error">Unable to connect to the server. Please try again.</div>';
+ }finally{
+  checkBtn.disabled=false;
+  checkBtn.textContent="Check Eligibility →";
+ }
+});
+// Opening the official link is recorded as "applied" in My Activity.
+result.addEventListener("click",function(e){
+ const link=e.target.closest(".btn-link");
+ if(!link||!result.dataset.schemeId)return;
+ fetch("/api/activity",{method:"POST",keepalive:true,
+  headers:{"Content-Type":"application/json","X-CSRF":"{{ csrf_token() }}"},
+  body:JSON.stringify({type:"apply",scheme_id:result.dataset.schemeId,url:link.href,source:"eligibility"})
+ }).catch(()=>{});
+});
+function escapeHTML(value){
+ return String(value).replace(/[&<>"']/g,function(char){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char];
+ });
+}
+</script>
+</body>
+</html>

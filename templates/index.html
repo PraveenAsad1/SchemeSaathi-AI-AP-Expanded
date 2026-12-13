@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SchemeSaathi AI | Government Schemes Made Simple</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+  <div class="top-strip">
+    Government schemes, made easier for every Indian citizen
+  </div>
+
+  <nav class="navbar">
+
+    <a class="brand" href="/">
+      <span class="brand-mark">S</span>
+      <span>SchemeSaathi <b>AI</b></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <div class="nav-links" id="navLinks">
+
+      {% if session.get('role') == 'user' %}
+
+        <span class="nav-admin">Welcome, {{ session.get('user_name', 'User') }}</span>
+        <a class="nav-admin" href="/my-activity">My Activity</a>
+        <a class="nav-login" href="/logout">Logout</a>
+
+      {% elif session.get('role') == 'admin' %}
+
+        <a class="nav-admin" href="/admin">Admin Dashboard</a>
+        <a class="nav-login" href="/admin/logout">Logout</a>
+
+      {% else %}
+
+        <a class="nav-admin" href="/admin/login">Admin Login</a>
+        <button class="nav-login" type="button" data-open="loginModal">Login</button>
+        <button class="nav-register" type="button" data-open="registerModal">Register</button>
+
+      {% endif %}
+
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="hero" id="home">
+
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+
+        <div class="eyebrow">
+          <span></span> YOUR GUIDE TO GOVERNMENT SUPPORT <span></span>
+        </div>
+
+        <h1>SchemeSaathi <em>AI</em></h1>
+
+        <h2>Find the Right Government Scheme for You</h2>
+
+        <p>
+          Smart AI-powered government scheme eligibility verification.<br>
+          Get accurate information, check eligibility and know your benefits easily.
+        </p>
+
+        <form class="search-bar" id="searchForm" action="/schemes" method="GET">
+
+          <span class="search-icon">⌕</span>
+
+          <input
+            id="schemeSearch"
+            name="q"
+            type="search"
+            placeholder="Search for schemes... (e.g. Ayushman Bharat, PM Kisan)"
+            aria-label="Search schemes"
+          >
+
+          <button type="submit">Search <span>→</span></button>
+
+        </form>
+
+        {% if session.get('role') == 'user' %}
+
+        <div class="quick-actions">
+
+          <a href="/schemes" class="quick-card">
+            <span class="quick-icon blue">▤</span>
+            <span>Explore<br>Schemes</span>
+            <b>→</b>
+          </a>
+
+          <a href="/assistant" class="quick-card">
+            <span class="quick-icon purple">▣</span>
+            <span>Ask<br>AI Assistant</span>
+            <b>→</b>
+          </a>
+
+          <a href="/eligibility" class="quick-card">
+            <span class="quick-icon teal">✓</span>
+            <span>Check<br>Eligibility</span>
+            <b>→</b>
+          </a>
+
+          <a href="/benefits" class="quick-card">
+            <span class="quick-icon orange">♧</span>
+            <span>View<br>Benefits</span>
+            <b>→</b>
+          </a>
+
+        </div>
+
+        {% endif %}
+
+      </div>
+    </header>
+
+  </main>
+
+  <footer id="contact">
+
+    <a class="brand footer-brand" href="/">
+      <span class="brand-mark">S</span>
+      <span>SchemeSaathi <b>AI</b></span>
+    </a>
+
+    <p>Helping citizens find the support they may be eligible for.</p>
+
+    <small>© 2026 SchemeSaathi AI. Project demonstration website.</small>
+
+  </footer>
+
+  <!-- Popup notice (registration / login messages) -->
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      {% set category = messages[0][0] %}
+      {% set kind = category if category in ['success', 'rejected', 'pending', 'error'] else 'info' %}
+      <div class="modal-backdrop show" id="noticeModal">
+        <div class="modal notice {{ kind }}" role="alertdialog" aria-labelledby="noticeTitle">
+          <button class="modal-close" data-close aria-label="Close">×</button>
+          <div class="notice-icon">{% if kind == 'success' %}✓{% elif kind in ['rejected', 'error'] %}✕{% else %}!{% endif %}</div>
+          <h2 id="noticeTitle">{% if kind == 'success' %}Success{% elif kind == 'rejected' %}You are rejected{% elif kind == 'pending' %}Approval pending{% elif kind == 'error' %}Login failed{% else %}Notice{% endif %}</h2>
+          {% for category, message in messages %}<p>{{ message }}</p>{% endfor %}
+          <button class="primary-button" data-close>OK</button>
+        </div>
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <!-- Scheme Details Modal -->
+  <div class="modal-backdrop" id="infoModal">
+    <div class="modal">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <span class="kicker">SCHEME DETAILS</span>
+      <h2 id="modalTitle">Scheme</h2>
+      <p id="modalInfo"></p>
+      <button class="primary-button" data-close>Got it</button>
+    </div>
+  </div>
+
+  <!-- USER LOGIN MODAL -->
+  <div class="modal-backdrop" id="loginModal">
+
+    <div class="modal">
+
+      <button class="modal-close" data-close aria-label="Close">×</button>
+
+      <span class="kicker">WELCOME BACK</span>
+      <h2>Login</h2>
+
+      <form class="modal-form" action="{{ url_for('login') }}" method="POST">
+
+        <label>
+          Email
+          <input
+            type="email"
+            name="email"
+            required
+            placeholder="Enter your email"
+          >
+        </label>
+
+        <label>
+          Password
+          <input
+            type="password"
+            name="password"
+            required
+            placeholder="Enter password"
+          >
+        </label>
+
+        <button class="primary-button" type="submit">Login</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- USER REGISTRATION MODAL -->
+  <div class="modal-backdrop" id="registerModal">
+
+    <div class="modal">
+
+      <button class="modal-close" data-close aria-label="Close">×</button>
+
+      <span class="kicker">JOIN SCHEMESAATHI</span>
+      <h2>Create Account</h2>
+
+      <form class="modal-form" action="{{ url_for('register') }}" method="POST">
+
+        <label>
+          Full Name
+          <input
+            type="text"
+            name="full_name"
+            required
+            placeholder="Enter your full name"
+          >
+        </label>
+
+        <label>
+          Email
+          <input
+            type="email"
+            name="email"
+            required
+            placeholder="Enter your email"
+          >
+        </label>
+
+        <label>
+          Password
+          <input
+            type="password"
+            name="password"
+            minlength="6"
+            required
+            placeholder="Create password"
+          >
+        </label>
+
+        <button class="primary-button" type="submit">Register</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>

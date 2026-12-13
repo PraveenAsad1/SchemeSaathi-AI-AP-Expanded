@@ -1,0 +1,88 @@
+/* Shared page banner: same India Gate image as the homepage and
+   Explore Schemes, with a navy wash and a tricolour bottom edge. */
+body.ss-page {
+    background:
+        radial-gradient(1200px 420px at 85% 0%, rgba(231,139,24,.07), transparent 70%),
+        linear-gradient(180deg, #eef3fa 0%, #f6f8fb 420px);
+    background-color: #f6f8fb;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+.page-hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    padding: 52px 20px 76px;
+    background-image: url("../images/hero-india-background.png");
+    background-size: cover;
+    background-position: center 62%;
+    overflow: hidden;
+    text-align: left;
+}
+.page-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(90deg, rgba(6,27,66,.92) 0%, rgba(6,27,66,.78) 38%, rgba(6,27,66,.30) 72%, rgba(6,27,66,.10) 100%),
+        linear-gradient(0deg, rgba(6,27,66,.35), transparent 45%);
+}
+.page-hero::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #f29a2e 0 33.33%, #ffffff 33.33% 66.66%, #1f8a4c 66.66% 100%);
+}
+.page-hero-inner { width: 100%; max-width: 1150px; margin: 0 auto; }
+.page-hero .ph-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffd29a;
+    margin-bottom: 12px;
+}
+.page-hero .ph-eyebrow::before {
+    content: "";
+    width: 26px; height: 2px;
+    background: #f29a2e;
+}
+.page-hero h1 {
+    margin: 0 0 12px;
+    font-size: clamp(30px, 4.4vw, 46px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    color: #fff;
+    max-width: 660px;
+}
+.page-hero p {
+    margin: 0;
+    max-width: 580px;
+    color: #d6e2f5;
+    font-size: 15.5px;
+    line-height: 1.7;
+}
+.page-hero .ph-facts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.page-hero .ph-facts span {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #fff;
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.22);
+    border-radius: 999px;
+    padding: 7px 14px;
+}
+.page-hero .ph-facts b { color: #ffd29a; }
+/* Content that should overlap the bottom of the banner */
+.ph-overlap { position: relative; margin-top: -44px !important; }
+
+@media (max-width: 700px) {
+    .page-hero { min-height: 260px; padding: 40px 18px 64px; background-position: 70% 62%; }
+    .page-hero::before { background: linear-gradient(180deg, rgba(6,27,66,.86), rgba(6,27,66,.72)); }
+}

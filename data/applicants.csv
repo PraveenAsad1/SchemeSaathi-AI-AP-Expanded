@@ -1,0 +1,955 @@
+applicant_id,age,gender,area,state,occupation,household_monthly_income,household_bpl,secc_deprived,owns_agri_land,land_acres,govt_employee_class,monthly_pension,income_tax_payer,owns_motor_vehicle,house_type,rooms,has_lpg_connection,has_child,child_age,child_gender,existing_ssy_accounts,multiple_birth
+A0001,18,male,rural,Telangana,farmer,128800,False,False,True,7.6,none,0,False,True,semi_pucca,5,False,False,,,0,False
+A0002,56,male,rural,Tamil Nadu,farmer,10900,False,False,True,7.8,none,0,False,False,pucca,1,True,False,,,0,False
+A0003,85,female,rural,Andhra Pradesh,farmer,9800,False,False,True,7.8,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0004,37,male,rural,Andhra Pradesh,farmer,88500,False,False,True,5.9,none,0,False,True,semi_pucca,1,True,False,,,0,False
+A0005,54,male,rural,Bihar,farmer,90300,False,False,True,5.8,none,0,False,True,pucca,4,False,False,,,0,False
+A0006,27,male,rural,Uttar Pradesh,farmer,9800,True,True,True,7.9,none,0,False,False,pucca,1,False,True,10,male,0,False
+A0007,40,female,rural,Andhra Pradesh,farmer,16000,False,True,True,5.7,none,0,False,False,kutcha,2,True,False,,,0,False
+A0008,35,female,rural,Uttar Pradesh,farmer,10900,False,False,True,7.2,none,0,False,False,pucca,2,True,False,,,0,False
+A0009,52,female,rural,Andhra Pradesh,farmer,178600,False,True,True,5.6,none,0,False,False,semi_pucca,2,True,True,2,male,0,False
+A0010,44,male,rural,Uttar Pradesh,farmer,8500,True,False,True,6.6,none,0,False,False,pucca,2,True,True,16,female,1,False
+A0011,26,male,rural,Bihar,farmer,68100,False,False,True,5.2,none,0,False,True,pucca,2,True,True,3,male,0,False
+A0012,35,female,rural,Andhra Pradesh,farmer,46500,False,False,True,6.6,none,0,False,True,semi_pucca,2,True,False,,,0,False
+A0013,54,female,rural,Karnataka,farmer,5300,False,False,True,5.4,none,0,False,False,pucca,2,False,True,0,male,0,False
+A0014,39,female,rural,Tamil Nadu,farmer,5700,False,False,True,5.1,none,0,False,False,kutcha,2,True,False,,,0,False
+A0015,39,male,rural,Odisha,farmer,11200,False,False,True,5.6,none,0,False,False,pucca,1,True,True,3,male,3,False
+A0016,23,female,rural,Andhra Pradesh,farmer,29200,False,False,True,7.4,none,0,False,False,kutcha,4,True,False,,,0,False
+A0017,46,male,rural,Andhra Pradesh,farmer,16500,False,False,True,6.1,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0018,61,female,rural,Andhra Pradesh,farmer,14900,False,False,True,6.6,none,0,False,True,pucca,2,True,True,14,female,0,True
+A0019,18,male,rural,Andhra Pradesh,farmer,218900,False,False,True,6.9,none,0,False,True,kutcha,1,True,True,7,female,1,False
+A0020,60,female,rural,Tamil Nadu,farmer,21300,False,False,True,6.9,none,0,False,True,pucca,2,True,False,,,0,False
+A0021,26,female,rural,Uttar Pradesh,farmer,6400,True,True,True,5.3,none,0,False,False,pucca,3,False,False,,,0,False
+A0022,39,female,rural,Odisha,farmer,7700,True,True,True,6.0,none,0,False,False,pucca,1,False,True,3,female,0,False
+A0023,29,female,rural,Andhra Pradesh,farmer,68500,False,False,True,5.2,none,0,False,False,semi_pucca,3,True,True,15,male,0,False
+A0024,60,male,rural,Andhra Pradesh,farmer,5100,True,True,True,6.5,none,0,False,False,pucca,3,False,True,7,male,1,False
+A0025,56,female,rural,Bihar,farmer,3700,True,True,True,6.5,none,0,False,False,pucca,2,False,False,,,0,False
+A0026,29,male,rural,Odisha,farmer,3600,True,False,True,5.1,none,0,False,False,semi_pucca,3,False,False,,,0,False
+A0027,49,female,rural,Andhra Pradesh,farmer,28800,False,False,True,5.9,none,0,False,False,pucca,3,True,True,4,female,0,False
+A0028,18,male,rural,Bihar,farmer,14500,False,False,True,6.9,none,0,False,True,pucca,1,False,False,,,0,False
+A0029,54,male,rural,Karnataka,farmer,12700,False,False,True,0.9,none,0,False,False,pucca,5,False,False,,,0,False
+A0030,22,male,rural,Andhra Pradesh,self_employed,43800,False,False,True,2.5,none,0,False,True,pucca,3,True,True,9,female,1,False
+A0031,18,male,rural,Andhra Pradesh,farmer,10400,True,True,True,1.5,none,0,False,False,pucca,1,True,True,6,female,1,False
+A0032,44,male,rural,Andhra Pradesh,farmer,6100,True,True,True,0.5,none,0,False,False,kutcha,1,False,True,0,male,1,False
+A0033,62,male,rural,Bihar,farmer,5800,True,True,True,2.5,none,0,False,False,kutcha,2,True,True,0,female,0,False
+A0034,51,female,rural,Andhra Pradesh,farmer,17900,False,False,True,1.2,none,0,False,False,semi_pucca,2,True,True,14,female,1,True
+A0035,40,female,rural,Bihar,self_employed,36000,False,False,True,0.9,none,0,False,True,houseless,0,False,True,7,female,0,False
+A0036,18,male,rural,Tamil Nadu,farmer,7200,True,False,True,1.6,none,0,False,False,pucca,1,False,False,,,0,False
+A0037,47,female,rural,Tamil Nadu,farmer,7300,True,True,True,1.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0038,48,male,rural,Andhra Pradesh,farmer,5800,True,True,True,2.7,none,0,False,False,semi_pucca,1,True,True,7,female,1,False
+A0039,55,female,rural,Odisha,self_employed,23500,False,False,True,0.5,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0040,33,female,rural,Andhra Pradesh,farmer,10200,True,False,True,1.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0041,59,male,rural,Andhra Pradesh,farmer,12000,False,False,True,1.0,none,0,False,True,pucca,1,True,False,,,0,False
+A0042,64,male,rural,Telangana,farmer,6300,True,True,True,0.8,none,0,False,False,houseless,0,False,False,,,0,False
+A0043,47,male,rural,Andhra Pradesh,private_job,10100,False,False,True,3.4,none,0,False,False,pucca,1,True,False,,,0,False
+A0044,54,male,rural,Andhra Pradesh,farmer,15300,False,False,True,1.3,none,0,False,False,kutcha,2,True,True,1,female,1,False
+A0045,50,female,rural,Bihar,farmer,7600,True,True,True,1.5,none,0,False,False,semi_pucca,1,False,True,1,female,1,False
+A0046,36,female,rural,Odisha,farmer,8700,False,False,True,3.0,none,0,False,False,pucca,4,True,True,10,female,0,False
+A0047,18,male,rural,Uttar Pradesh,farmer,14800,False,False,True,1.4,none,0,False,False,houseless,0,True,False,,,0,False
+A0048,18,female,rural,Andhra Pradesh,farmer,9600,False,False,True,1.7,none,0,False,False,pucca,4,True,True,3,male,1,False
+A0049,18,male,rural,Andhra Pradesh,farmer,13000,False,False,True,3.9,none,0,False,False,semi_pucca,2,True,True,6,female,0,False
+A0050,66,male,rural,Andhra Pradesh,farmer,7100,False,False,True,2.9,none,0,False,False,pucca,3,True,False,,,0,False
+A0051,41,male,rural,Maharashtra,farmer,5100,True,True,True,2.5,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0052,45,male,rural,Karnataka,farmer,5000,True,False,True,0.6,none,0,False,False,kutcha,2,False,False,,,0,False
+A0053,45,male,rural,Tamil Nadu,farmer,11200,False,False,True,1.6,none,0,False,False,pucca,4,True,False,,,0,False
+A0054,52,female,rural,Maharashtra,agricultural_labourer,9100,True,True,True,1.6,none,0,False,False,pucca,3,True,False,,,0,False
+A0055,38,female,rural,Maharashtra,farmer,7700,True,True,True,1.6,none,0,False,False,semi_pucca,2,False,True,5,female,1,False
+A0056,27,female,rural,Karnataka,farmer,4800,False,False,True,0.6,none,0,False,False,pucca,1,True,False,,,0,False
+A0057,53,female,rural,Andhra Pradesh,farmer,9600,False,False,True,3.1,none,0,False,False,pucca,2,True,False,,,0,False
+A0058,28,female,rural,Tamil Nadu,private_job,22300,False,True,True,0.8,none,0,False,True,semi_pucca,3,True,True,8,male,0,False
+A0059,39,male,rural,Andhra Pradesh,farmer,8800,True,True,True,0.6,none,0,False,False,pucca,2,False,False,,,0,False
+A0060,58,female,rural,Karnataka,agricultural_labourer,12200,False,True,True,1.9,none,0,False,True,semi_pucca,5,True,False,,,0,False
+A0061,18,male,rural,Karnataka,private_job,26000,False,False,True,4.7,none,0,False,False,pucca,1,True,True,15,female,0,False
+A0062,18,male,rural,Andhra Pradesh,private_job,23500,False,False,True,0.8,none,0,False,False,pucca,2,True,True,6,male,0,False
+A0063,62,male,rural,Andhra Pradesh,farmer,28000,False,False,True,2.8,none,0,False,False,pucca,1,True,False,,,0,False
+A0064,60,male,rural,Andhra Pradesh,farmer,10100,False,False,True,1.3,none,0,False,False,semi_pucca,3,False,True,6,female,1,False
+A0065,25,female,rural,Andhra Pradesh,self_employed,26200,False,False,True,5.0,none,0,False,True,semi_pucca,4,True,True,3,male,0,False
+A0066,32,male,rural,Odisha,farmer,11800,True,False,True,1.6,none,0,False,False,pucca,2,False,True,9,female,0,False
+A0067,57,male,rural,Andhra Pradesh,self_employed,9800,True,False,True,1.1,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0068,25,male,rural,Karnataka,farmer,12500,False,False,True,1.1,none,0,False,True,semi_pucca,2,False,True,14,male,0,False
+A0069,26,female,rural,Andhra Pradesh,farmer,8100,False,False,True,2.5,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0070,43,male,rural,Andhra Pradesh,farmer,5800,True,True,True,2.8,none,0,False,False,kutcha,1,True,False,,,0,False
+A0071,62,female,rural,Bihar,govt_employee,107200,False,False,False,0.0,regular,0,True,False,pucca,4,True,False,,,0,False
+A0072,21,female,rural,Andhra Pradesh,private_job,19200,False,False,False,0.0,none,0,False,False,semi_pucca,4,True,True,3,female,0,False
+A0073,48,female,rural,Maharashtra,private_job,22500,False,False,False,0.0,none,0,False,False,semi_pucca,3,True,True,1,female,3,False
+A0074,72,female,rural,Andhra Pradesh,daily_wage,6000,True,True,False,0.0,none,0,False,False,pucca,1,False,True,5,female,0,False
+A0075,42,female,rural,Telangana,self_employed,20100,False,False,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0076,55,male,rural,Karnataka,daily_wage,3400,True,False,False,0.0,none,0,True,False,houseless,0,False,True,11,female,0,True
+A0077,47,male,rural,Andhra Pradesh,self_employed,22400,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0078,61,female,rural,Bihar,farmer,13600,False,True,True,1.0,none,0,True,False,kutcha,2,True,True,2,female,1,False
+A0079,70,male,rural,Tamil Nadu,private_job,27400,False,False,False,0.0,none,0,False,True,semi_pucca,1,True,False,,,0,False
+A0080,37,female,rural,Andhra Pradesh,govt_employee,73800,False,False,False,0.0,regular,0,True,False,kutcha,1,True,True,5,male,0,False
+A0081,50,female,rural,Uttar Pradesh,agricultural_labourer,9800,False,False,False,0.0,none,0,False,False,pucca,1,True,True,0,male,1,False
+A0082,62,female,rural,Andhra Pradesh,agricultural_labourer,5000,True,True,False,0.0,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0083,45,female,urban,Maharashtra,govt_employee,23600,False,False,False,0.0,group_d,0,False,False,semi_pucca,1,True,False,,,0,False
+A0084,65,female,rural,Andhra Pradesh,govt_employee,65600,False,False,False,0.0,regular,0,True,True,pucca,1,True,True,1,male,0,False
+A0085,21,female,rural,Maharashtra,professional,90800,False,False,False,0.0,none,0,True,True,pucca,2,True,False,,,0,False
+A0086,42,female,rural,Andhra Pradesh,private_job,23900,False,False,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0087,58,female,rural,Andhra Pradesh,private_job,18200,False,True,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0088,38,female,rural,Andhra Pradesh,govt_employee,15600,False,False,False,0.0,regular,0,False,True,semi_pucca,1,True,True,2,male,0,False
+A0089,71,male,rural,Andhra Pradesh,professional,80700,False,True,False,0.0,none,0,True,True,kutcha,2,True,False,,,0,False
+A0090,26,female,rural,Bihar,daily_wage,6900,False,False,False,0.0,none,0,True,False,kutcha,4,True,True,3,female,3,False
+A0091,25,male,rural,Andhra Pradesh,self_employed,17200,False,False,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0092,38,male,rural,Andhra Pradesh,agricultural_labourer,9800,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0093,53,female,rural,Telangana,professional,118400,False,False,False,0.0,none,0,True,True,pucca,2,True,False,,,0,False
+A0094,37,male,rural,Karnataka,daily_wage,12000,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,12,male,0,False
+A0095,30,female,rural,Maharashtra,self_employed,9400,False,False,False,0.0,none,0,False,False,pucca,4,True,True,14,female,1,False
+A0096,68,female,rural,Odisha,homemaker,9000,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0097,64,female,rural,Bihar,retired,10300,True,True,True,0.8,regular,12000,False,False,pucca,5,True,True,3,male,0,False
+A0098,55,female,rural,Maharashtra,daily_wage,5900,True,True,False,0.0,none,0,False,False,pucca,2,False,True,9,female,0,False
+A0099,46,female,rural,Maharashtra,private_job,19700,False,False,False,0.0,none,0,False,False,pucca,5,True,False,,,0,False
+A0100,52,male,rural,Bihar,private_job,15900,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,16,female,1,False
+A0101,18,female,rural,Maharashtra,daily_wage,11200,False,False,False,0.0,none,0,False,True,pucca,3,True,False,,,0,False
+A0102,66,male,rural,Karnataka,farmer,13000,False,True,False,0.0,none,0,False,False,kutcha,1,False,False,,,0,False
+A0103,62,female,rural,Andhra Pradesh,private_job,29800,False,False,False,0.0,none,0,False,True,pucca,1,True,True,4,male,2,True
+A0104,40,male,rural,Bihar,professional,62200,False,False,False,0.0,none,0,True,True,pucca,1,True,True,6,female,0,False
+A0105,48,female,rural,Tamil Nadu,homemaker,8800,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0106,51,female,rural,Bihar,private_job,42200,False,False,False,0.0,none,0,False,True,semi_pucca,1,True,False,,,0,False
+A0107,20,female,rural,Andhra Pradesh,agricultural_labourer,2700,True,False,False,0.0,none,0,True,False,semi_pucca,3,False,True,0,female,0,False
+A0108,50,female,rural,Bihar,daily_wage,7000,True,True,False,0.0,none,0,False,False,kutcha,5,False,False,,,0,False
+A0109,49,female,rural,Tamil Nadu,farmer,33700,False,False,False,0.0,none,0,False,True,semi_pucca,1,True,True,3,female,0,False
+A0110,51,male,rural,Maharashtra,professional,136100,False,False,False,0.0,none,0,True,False,pucca,3,True,True,17,male,0,False
+A0111,33,male,rural,Andhra Pradesh,agricultural_labourer,5100,True,True,False,0.0,none,0,False,False,pucca,1,False,True,14,female,1,False
+A0112,77,female,rural,Andhra Pradesh,daily_wage,8600,True,True,False,0.0,none,0,False,False,pucca,3,False,False,,,0,False
+A0113,21,male,rural,Andhra Pradesh,daily_wage,10500,False,False,False,0.0,none,0,False,False,semi_pucca,4,False,False,,,0,False
+A0114,41,male,rural,Uttar Pradesh,daily_wage,5800,False,False,False,0.0,none,0,False,False,pucca,1,True,True,16,male,0,False
+A0115,20,male,rural,Odisha,private_job,10700,False,False,False,0.0,none,0,False,False,pucca,4,True,False,,,0,False
+A0116,31,female,rural,Andhra Pradesh,self_employed,25100,False,False,False,0.0,none,0,False,True,pucca,2,True,False,,,0,False
+A0117,47,female,rural,Andhra Pradesh,daily_wage,4400,True,True,False,0.0,none,0,False,False,semi_pucca,1,False,True,17,female,0,False
+A0118,53,male,rural,Bihar,daily_wage,4300,False,False,False,0.0,none,0,False,False,kutcha,1,True,True,12,female,2,False
+A0119,57,female,rural,Odisha,self_employed,9500,True,True,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0120,59,female,rural,Andhra Pradesh,daily_wage,6100,True,False,False,0.0,none,0,False,True,semi_pucca,1,False,False,,,0,False
+A0121,59,male,rural,Karnataka,retired,8000,True,True,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0122,53,male,rural,Bihar,private_job,32600,False,False,False,0.0,none,0,False,True,semi_pucca,4,True,False,,,0,False
+A0123,52,male,rural,Odisha,self_employed,24100,False,False,False,0.0,none,0,False,False,pucca,3,True,True,13,male,1,False
+A0124,54,female,rural,Karnataka,daily_wage,6400,True,False,False,0.0,none,0,False,False,semi_pucca,3,True,False,,,0,False
+A0125,29,male,rural,Uttar Pradesh,daily_wage,9800,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0126,55,female,rural,Maharashtra,farmer,5800,True,True,False,0.0,none,0,False,True,pucca,3,False,False,,,0,False
+A0127,18,male,rural,Andhra Pradesh,daily_wage,8700,True,True,False,0.0,none,0,False,False,semi_pucca,4,True,True,17,male,0,False
+A0128,40,male,rural,Odisha,agricultural_labourer,4000,True,True,False,0.0,none,0,True,False,semi_pucca,2,False,False,,,0,False
+A0129,37,female,rural,Andhra Pradesh,govt_employee,56300,False,False,True,1.2,regular,0,True,True,pucca,1,True,True,17,male,2,False
+A0130,19,female,rural,Tamil Nadu,govt_employee,33700,False,False,False,0.0,group_d,0,False,False,kutcha,1,True,False,,,0,False
+A0131,76,male,rural,Bihar,daily_wage,4900,True,True,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0132,53,male,rural,Odisha,private_job,40400,False,False,False,0.0,none,0,True,True,pucca,4,True,False,,,0,False
+A0133,38,male,rural,Andhra Pradesh,daily_wage,6900,True,True,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0134,64,male,rural,Andhra Pradesh,self_employed,17100,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0135,36,male,rural,Uttar Pradesh,self_employed,7000,True,True,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0136,18,male,rural,Tamil Nadu,private_job,34200,False,False,True,6.6,none,0,False,False,kutcha,4,True,False,,,0,False
+A0137,54,male,rural,Andhra Pradesh,farmer,12900,False,False,True,3.8,none,0,False,False,semi_pucca,1,True,True,12,male,0,False
+A0138,48,male,rural,Andhra Pradesh,farmer,6600,True,True,True,0.7,none,0,False,False,kutcha,2,False,True,15,female,0,False
+A0139,60,male,rural,Andhra Pradesh,self_employed,18200,False,False,False,0.0,none,0,False,True,pucca,2,True,True,11,female,0,False
+A0140,76,female,rural,Andhra Pradesh,farmer,13600,False,False,True,0.5,none,0,False,True,pucca,2,True,True,7,male,2,False
+A0141,48,female,rural,Bihar,agricultural_labourer,9500,False,False,False,0.0,none,0,False,False,pucca,1,True,True,4,female,1,False
+A0142,24,female,rural,Uttar Pradesh,farmer,5100,True,False,True,1.2,none,0,False,False,semi_pucca,1,False,True,12,female,0,False
+A0143,58,male,rural,Andhra Pradesh,farmer,13300,False,False,True,2.2,none,0,False,True,pucca,2,True,False,,,0,False
+A0144,45,female,rural,Uttar Pradesh,farmer,7300,True,True,True,1.9,none,0,False,False,kutcha,1,False,True,9,male,0,False
+A0145,82,female,rural,Andhra Pradesh,farmer,8900,False,False,True,6.3,none,0,False,False,pucca,4,True,True,6,male,0,False
+A0146,34,male,rural,Odisha,agricultural_labourer,8100,True,True,False,0.0,none,0,False,False,semi_pucca,4,False,True,12,male,0,False
+A0147,58,female,rural,Bihar,farmer,8500,False,False,True,0.2,none,0,False,False,pucca,2,True,True,9,male,0,False
+A0148,40,female,rural,Andhra Pradesh,private_job,8200,False,False,True,5.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0149,39,female,rural,Tamil Nadu,self_employed,21000,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0150,37,male,rural,Maharashtra,self_employed,13700,False,False,False,0.0,none,0,False,False,semi_pucca,5,True,False,,,0,False
+A0151,37,male,rural,Andhra Pradesh,farmer,11900,True,True,True,0.9,none,0,False,False,pucca,2,False,True,17,female,3,False
+A0152,38,male,rural,Tamil Nadu,private_job,16600,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0153,34,male,rural,Maharashtra,farmer,11600,False,False,True,1.9,none,0,False,False,pucca,1,True,False,,,0,False
+A0154,19,male,rural,Telangana,farmer,6400,True,False,True,3.9,none,0,False,False,kutcha,2,False,True,16,male,0,True
+A0155,18,female,rural,Andhra Pradesh,agricultural_labourer,3800,True,True,True,3.3,none,0,False,False,houseless,0,False,True,11,male,0,False
+A0156,36,female,rural,Andhra Pradesh,agricultural_labourer,6700,True,True,False,0.0,none,0,False,False,semi_pucca,4,True,True,6,female,0,False
+A0157,47,female,rural,Odisha,farmer,22600,False,False,True,0.8,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0158,42,female,rural,Uttar Pradesh,farmer,13900,False,False,True,4.6,none,0,False,True,semi_pucca,2,False,True,15,female,2,False
+A0159,33,male,rural,Andhra Pradesh,farmer,5800,True,True,False,0.0,none,0,False,False,semi_pucca,1,True,True,7,female,1,False
+A0160,40,male,rural,Odisha,agricultural_labourer,2900,True,True,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0161,23,male,rural,Karnataka,agricultural_labourer,8600,True,True,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0162,28,female,rural,Andhra Pradesh,farmer,6300,True,True,True,1.0,none,0,False,False,pucca,2,True,True,3,female,3,False
+A0163,44,male,rural,Andhra Pradesh,farmer,11200,False,True,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0164,41,male,rural,Maharashtra,daily_wage,4500,True,True,False,0.0,none,0,False,False,kutcha,3,False,True,14,female,0,False
+A0165,18,female,rural,Andhra Pradesh,daily_wage,11300,False,True,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0166,40,female,rural,Andhra Pradesh,daily_wage,8400,False,True,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0167,43,female,rural,Tamil Nadu,farmer,7900,True,True,True,4.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0168,48,female,rural,Karnataka,agricultural_labourer,7100,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0169,50,female,urban,Uttar Pradesh,private_job,5700,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0170,58,male,rural,Andhra Pradesh,agricultural_labourer,5500,True,True,False,0.0,none,0,False,False,kutcha,4,False,False,,,0,False
+A0171,83,female,urban,Andhra Pradesh,homemaker,21500,False,True,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0172,54,female,rural,Tamil Nadu,farmer,7800,True,True,True,2.8,none,0,False,False,pucca,3,True,False,,,0,False
+A0173,20,male,rural,Andhra Pradesh,agricultural_labourer,7500,True,True,True,5.3,none,0,False,False,houseless,0,True,False,,,0,False
+A0174,76,male,rural,Uttar Pradesh,private_job,41100,False,True,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0175,56,male,rural,Andhra Pradesh,farmer,7200,True,True,True,1.3,none,0,False,False,kutcha,1,True,False,,,0,False
+A0176,54,male,rural,Bihar,farmer,11900,True,True,True,4.4,none,0,False,False,pucca,1,True,False,,,0,False
+A0177,48,female,rural,Maharashtra,farmer,11200,False,True,True,3.2,none,0,False,False,kutcha,1,True,True,7,female,0,False
+A0178,25,female,rural,Karnataka,agricultural_labourer,3800,True,True,False,0.0,none,0,False,False,pucca,2,True,True,17,female,0,False
+A0179,43,female,rural,Karnataka,agricultural_labourer,6400,True,True,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0180,38,female,rural,Andhra Pradesh,daily_wage,7200,True,True,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0181,36,male,rural,Bihar,agricultural_labourer,3000,True,True,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0182,31,male,rural,Uttar Pradesh,farmer,12600,False,True,True,0.3,none,0,False,False,semi_pucca,4,True,False,,,0,False
+A0183,57,female,rural,Karnataka,daily_wage,5300,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0184,18,female,rural,Telangana,farmer,5200,True,True,True,2.0,none,0,False,False,semi_pucca,4,False,False,,,0,False
+A0185,27,female,urban,Karnataka,self_employed,6000,False,True,False,0.0,none,0,False,False,pucca,2,True,True,1,male,0,False
+A0186,55,female,rural,Bihar,daily_wage,9600,False,True,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0187,26,male,rural,Tamil Nadu,farmer,14200,False,True,True,6.4,none,0,False,False,semi_pucca,1,False,True,2,female,2,False
+A0188,61,male,urban,Bihar,self_employed,16900,True,True,False,0.0,none,0,False,False,semi_pucca,3,False,True,0,male,0,False
+A0189,52,female,rural,Andhra Pradesh,daily_wage,4900,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,1,male,2,False
+A0190,48,male,rural,Telangana,daily_wage,5400,True,True,False,0.0,none,0,False,False,pucca,2,False,True,4,male,0,False
+A0191,57,female,urban,Andhra Pradesh,daily_wage,4200,True,True,True,2.3,none,0,False,False,kutcha,4,False,True,12,male,0,False
+A0192,20,female,urban,Telangana,private_job,15800,False,True,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0193,54,male,rural,Maharashtra,daily_wage,7300,True,True,False,0.0,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0194,67,male,rural,Andhra Pradesh,farmer,9100,True,True,True,3.7,none,0,False,False,houseless,0,False,True,2,male,1,False
+A0195,42,male,rural,Andhra Pradesh,daily_wage,4100,True,True,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0196,46,male,urban,Andhra Pradesh,private_job,14300,False,True,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0197,38,male,rural,Bihar,self_employed,7000,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0198,49,male,urban,Karnataka,agricultural_labourer,6300,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0199,62,female,rural,Telangana,farmer,7300,True,True,True,1.4,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0200,61,male,rural,Andhra Pradesh,daily_wage,7500,True,True,False,0.0,none,0,False,False,semi_pucca,5,False,True,2,female,0,False
+A0201,37,male,urban,Andhra Pradesh,agricultural_labourer,6800,True,True,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0202,43,male,rural,Telangana,farmer,12500,True,True,True,2.3,none,0,False,False,pucca,1,True,True,4,male,0,False
+A0203,45,female,urban,Andhra Pradesh,agricultural_labourer,6500,True,True,False,0.0,none,0,False,False,pucca,3,True,True,5,male,1,False
+A0204,32,male,rural,Telangana,farmer,3700,True,True,True,1.0,none,0,False,False,houseless,0,False,True,3,male,0,False
+A0205,42,female,rural,Andhra Pradesh,agricultural_labourer,6900,True,True,False,0.0,none,0,False,False,houseless,0,False,True,13,male,0,False
+A0206,33,female,rural,Andhra Pradesh,farmer,6200,True,True,True,0.5,none,0,False,False,semi_pucca,2,False,True,1,female,0,False
+A0207,18,female,rural,Uttar Pradesh,homemaker,4500,True,True,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0208,40,female,rural,Andhra Pradesh,agricultural_labourer,2900,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,0,male,0,False
+A0209,59,male,rural,Andhra Pradesh,self_employed,6000,True,True,False,0.0,none,0,False,False,kutcha,5,False,False,,,0,False
+A0210,25,male,rural,Andhra Pradesh,farmer,5400,True,True,True,0.8,none,0,False,False,kutcha,1,False,False,,,0,False
+A0211,76,female,urban,Andhra Pradesh,daily_wage,3600,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0212,22,male,rural,Telangana,self_employed,7500,True,True,False,0.0,none,0,False,False,pucca,2,False,True,2,female,0,False
+A0213,40,male,rural,Maharashtra,daily_wage,8300,False,True,False,0.0,none,0,False,False,houseless,0,False,True,0,female,1,False
+A0214,28,male,rural,Uttar Pradesh,agricultural_labourer,4700,True,True,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0215,51,female,rural,Andhra Pradesh,farmer,4000,True,True,True,3.0,none,0,False,False,houseless,0,False,True,13,female,0,False
+A0216,53,female,rural,Odisha,agricultural_labourer,6900,True,True,False,0.0,none,0,False,False,semi_pucca,1,False,True,13,female,0,False
+A0217,57,male,rural,Andhra Pradesh,daily_wage,6000,False,True,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0218,70,male,rural,Maharashtra,agricultural_labourer,3700,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,5,male,0,False
+A0219,46,male,rural,Maharashtra,farmer,5500,True,True,True,3.0,none,0,False,False,kutcha,1,False,True,1,male,2,False
+A0220,49,male,urban,Andhra Pradesh,private_job,20600,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0221,18,male,urban,Andhra Pradesh,self_employed,38300,False,False,False,0.0,none,0,False,True,semi_pucca,1,True,False,,,0,False
+A0222,29,male,rural,Odisha,govt_employee,51300,False,True,False,0.0,regular,0,False,False,semi_pucca,1,True,True,15,female,0,False
+A0223,52,female,urban,Odisha,professional,114200,False,False,False,0.0,none,0,True,False,pucca,5,True,False,,,0,False
+A0224,49,male,urban,Tamil Nadu,govt_employee,20700,False,False,False,0.0,regular,0,False,False,pucca,5,True,False,,,0,False
+A0225,41,male,rural,Tamil Nadu,self_employed,12100,False,False,False,0.0,none,0,False,True,pucca,1,True,False,,,0,False
+A0226,45,male,rural,Karnataka,professional,33300,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0227,32,female,rural,Telangana,professional,57300,False,False,False,0.0,none,0,False,False,pucca,2,True,True,11,male,1,False
+A0228,24,male,rural,Andhra Pradesh,homemaker,22400,False,False,True,0.9,none,0,False,False,pucca,2,True,True,10,female,2,False
+A0229,41,male,urban,Andhra Pradesh,govt_employee,47600,False,False,False,0.0,regular,0,False,True,pucca,3,True,True,16,male,0,False
+A0230,29,female,urban,Tamil Nadu,self_employed,10800,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0231,40,male,rural,Maharashtra,farmer,7200,True,False,True,2.8,none,0,False,False,pucca,1,False,False,,,0,False
+A0232,64,male,urban,Andhra Pradesh,self_employed,21100,False,False,False,0.0,none,0,False,False,pucca,1,True,True,6,male,0,False
+A0233,71,male,rural,Telangana,farmer,9200,False,False,True,2.3,none,0,False,False,kutcha,2,True,False,,,0,False
+A0234,48,female,rural,Odisha,homemaker,11800,False,False,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0235,31,male,urban,Maharashtra,private_job,22200,False,False,False,0.0,none,0,True,True,pucca,2,True,False,,,0,False
+A0236,51,male,urban,Andhra Pradesh,private_job,26200,False,False,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0237,44,male,urban,Andhra Pradesh,self_employed,39700,False,False,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0238,18,female,urban,Andhra Pradesh,student,11100,False,False,False,0.0,none,0,False,False,pucca,4,True,False,,,0,False
+A0239,35,female,rural,Andhra Pradesh,private_job,35900,False,False,False,0.0,none,0,True,False,pucca,4,True,False,,,0,False
+A0240,39,male,rural,Andhra Pradesh,self_employed,37300,False,False,False,0.0,none,0,False,True,pucca,2,True,False,,,0,False
+A0241,38,male,rural,Andhra Pradesh,farmer,4900,True,True,True,1.7,none,0,False,True,semi_pucca,2,False,False,,,0,False
+A0242,18,male,rural,Andhra Pradesh,professional,43700,False,False,False,0.0,none,0,True,True,semi_pucca,2,True,False,,,0,False
+A0243,35,male,urban,Andhra Pradesh,private_job,14600,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0244,57,male,rural,Tamil Nadu,self_employed,20500,False,False,False,0.0,none,0,False,False,semi_pucca,3,True,False,,,0,False
+A0245,42,female,rural,Andhra Pradesh,govt_employee,138200,False,False,False,0.0,regular,0,True,True,pucca,4,True,False,,,0,False
+A0246,79,female,urban,Odisha,self_employed,47900,False,False,False,0.0,none,0,True,True,semi_pucca,3,True,False,,,0,False
+A0247,46,female,rural,Andhra Pradesh,private_job,21300,False,False,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0248,61,female,rural,Andhra Pradesh,homemaker,6600,False,False,True,2.4,none,0,False,False,kutcha,1,False,False,,,0,False
+A0249,27,female,rural,Andhra Pradesh,homemaker,11800,False,False,False,0.0,none,0,False,False,pucca,4,True,False,,,0,False
+A0250,26,male,rural,Karnataka,govt_employee,73000,False,False,False,0.0,group_d,0,True,True,pucca,3,True,False,,,0,False
+A0251,42,female,urban,Andhra Pradesh,homemaker,20900,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0252,55,female,urban,Andhra Pradesh,daily_wage,8500,False,False,False,0.0,none,0,False,False,pucca,2,True,True,3,male,0,False
+A0253,44,female,urban,Andhra Pradesh,private_job,24800,False,False,False,0.0,none,0,False,False,pucca,5,True,False,,,0,False
+A0254,79,male,urban,Odisha,govt_employee,28400,False,False,True,0.3,regular,0,False,False,semi_pucca,2,True,False,,,0,False
+A0255,45,male,rural,Andhra Pradesh,professional,100500,False,False,False,0.0,none,0,True,False,pucca,2,True,True,16,female,1,False
+A0256,57,male,urban,Andhra Pradesh,govt_employee,62700,False,False,False,0.0,group_d,0,True,True,pucca,1,True,True,10,male,0,False
+A0257,62,male,rural,Tamil Nadu,farmer,7800,False,False,True,3.8,none,0,False,False,kutcha,4,False,True,14,female,0,False
+A0258,39,female,urban,Andhra Pradesh,govt_employee,74500,True,True,True,0.5,group_d,0,True,True,semi_pucca,3,False,True,4,male,1,False
+A0259,48,female,urban,Maharashtra,agricultural_labourer,4500,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0260,60,female,urban,Bihar,govt_employee,13100,False,False,False,0.0,regular,0,False,False,semi_pucca,3,True,True,0,female,0,False
+A0261,42,male,urban,Odisha,self_employed,14800,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0262,31,female,rural,Uttar Pradesh,self_employed,8700,False,False,False,0.0,none,0,False,False,pucca,1,True,True,4,male,0,False
+A0263,54,female,urban,Andhra Pradesh,daily_wage,5900,True,False,False,0.0,none,0,False,True,pucca,2,False,True,3,female,0,False
+A0264,49,female,urban,Andhra Pradesh,private_job,30600,False,False,False,0.0,none,0,False,True,pucca,1,True,False,,,0,False
+A0265,32,female,urban,Andhra Pradesh,govt_employee,81100,True,False,False,0.0,regular,0,True,True,pucca,1,True,True,5,male,0,False
+A0266,48,female,urban,Andhra Pradesh,professional,63900,False,False,False,0.0,none,0,True,True,pucca,3,True,False,,,0,False
+A0267,29,female,urban,Uttar Pradesh,professional,77300,False,False,False,0.0,none,0,True,False,semi_pucca,2,True,False,,,0,False
+A0268,67,male,rural,Andhra Pradesh,agricultural_labourer,10100,False,False,False,0.0,none,0,False,False,pucca,2,False,True,10,male,0,False
+A0269,45,male,rural,Bihar,farmer,7800,True,False,True,1.4,none,0,False,False,kutcha,1,False,False,,,0,False
+A0270,64,female,urban,Andhra Pradesh,private_job,23200,False,False,False,0.0,none,0,False,True,semi_pucca,3,True,True,8,female,0,False
+A0271,58,female,rural,Karnataka,daily_wage,3800,True,False,False,0.0,none,0,False,False,kutcha,1,False,True,3,male,1,False
+A0272,47,female,urban,Tamil Nadu,self_employed,21200,False,False,True,0.3,none,0,False,True,semi_pucca,1,True,False,,,0,False
+A0273,34,female,rural,Tamil Nadu,daily_wage,14700,False,False,True,2.4,none,0,False,True,kutcha,1,True,False,,,0,False
+A0274,79,female,rural,Tamil Nadu,private_job,13800,False,False,False,0.0,none,0,False,False,pucca,5,True,True,10,male,3,False
+A0275,59,male,rural,Tamil Nadu,daily_wage,5300,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,3,male,0,False
+A0276,18,male,rural,Tamil Nadu,private_job,52400,False,False,False,0.0,none,0,True,True,pucca,1,True,True,8,female,0,False
+A0277,49,female,rural,Andhra Pradesh,daily_wage,4800,True,False,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0278,64,male,rural,Karnataka,govt_employee,32100,False,False,False,0.0,regular,0,False,True,pucca,1,True,False,,,0,False
+A0279,29,female,rural,Andhra Pradesh,self_employed,23800,False,False,False,0.0,none,0,False,True,pucca,4,True,False,,,0,False
+A0280,75,male,rural,Andhra Pradesh,private_job,28500,False,False,False,0.0,none,0,False,True,pucca,3,True,True,12,female,1,False
+A0281,59,female,urban,Odisha,retired,21400,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0282,37,male,rural,Andhra Pradesh,self_employed,18500,False,False,False,0.0,none,0,False,True,pucca,2,True,False,,,0,False
+A0283,27,female,rural,Tamil Nadu,private_job,31100,False,False,False,0.0,none,0,False,True,pucca,2,True,False,,,0,False
+A0284,58,female,rural,Andhra Pradesh,farmer,13700,False,False,True,1.1,none,0,False,True,semi_pucca,2,True,False,,,0,False
+A0285,57,female,urban,Uttar Pradesh,self_employed,38600,False,False,False,0.0,none,0,False,True,pucca,1,True,False,,,0,False
+A0286,34,female,rural,Andhra Pradesh,govt_employee,24700,False,True,False,0.0,regular,0,False,True,pucca,3,True,False,,,0,False
+A0287,51,female,rural,Karnataka,private_job,17200,False,False,False,0.0,none,0,False,False,pucca,2,True,True,13,male,0,False
+A0288,84,male,urban,Tamil Nadu,self_employed,51000,False,False,False,0.0,none,0,False,True,pucca,4,True,True,0,male,1,False
+A0289,48,male,urban,Telangana,farmer,18400,False,True,True,1.1,none,0,False,True,pucca,1,True,False,,,0,False
+A0290,37,male,rural,Andhra Pradesh,daily_wage,5400,True,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0291,56,male,rural,Tamil Nadu,farmer,10000,False,False,True,2.3,none,0,False,False,pucca,1,True,False,,,0,False
+A0292,49,male,rural,Karnataka,daily_wage,3800,True,False,False,0.0,none,0,False,False,semi_pucca,3,True,True,1,male,0,False
+A0293,44,male,urban,Andhra Pradesh,self_employed,15400,False,False,False,0.0,none,0,False,False,kutcha,4,True,False,,,0,False
+A0294,51,female,rural,Andhra Pradesh,daily_wage,12000,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0295,80,male,rural,Bihar,private_job,14000,False,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0296,44,female,rural,Andhra Pradesh,agricultural_labourer,2800,True,True,False,0.0,none,0,False,False,kutcha,2,True,True,2,female,0,False
+A0297,47,male,rural,Maharashtra,self_employed,5900,True,True,False,0.0,none,0,False,False,kutcha,1,False,False,,,0,False
+A0298,33,female,urban,Telangana,self_employed,11100,True,True,False,0.0,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0299,35,female,rural,Andhra Pradesh,homemaker,8100,False,False,False,0.0,none,0,True,False,kutcha,1,False,True,4,female,0,False
+A0300,87,male,urban,Bihar,private_job,6500,True,True,False,0.0,none,0,False,False,pucca,1,False,True,17,female,1,False
+A0301,39,male,rural,Andhra Pradesh,farmer,11400,False,False,True,2.1,none,0,False,False,kutcha,4,True,True,11,female,1,False
+A0302,18,female,rural,Telangana,student,13400,False,True,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0303,52,female,rural,Andhra Pradesh,agricultural_labourer,7600,True,True,True,0.8,none,0,False,False,kutcha,2,True,False,,,0,False
+A0304,46,male,rural,Karnataka,private_job,37000,False,False,False,0.0,none,0,False,True,semi_pucca,2,True,False,,,0,False
+A0305,24,female,urban,Bihar,self_employed,15300,False,False,False,0.0,none,0,False,False,semi_pucca,3,False,False,,,0,False
+A0306,38,male,urban,Andhra Pradesh,daily_wage,11800,False,True,False,0.0,none,0,False,False,pucca,2,False,True,6,male,0,False
+A0307,23,female,urban,Odisha,daily_wage,4300,False,False,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0308,18,male,rural,Maharashtra,self_employed,20800,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0309,43,female,urban,Bihar,self_employed,13200,False,False,False,0.0,none,0,False,False,pucca,2,True,True,0,female,0,False
+A0310,29,female,rural,Andhra Pradesh,daily_wage,4600,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0311,31,male,rural,Odisha,private_job,23000,False,False,False,0.0,none,0,False,False,pucca,3,True,True,6,female,1,False
+A0312,41,male,rural,Maharashtra,agricultural_labourer,9200,False,False,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0313,48,male,rural,Maharashtra,daily_wage,6900,True,True,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0314,51,female,rural,Andhra Pradesh,self_employed,14100,False,True,False,0.0,none,0,False,True,pucca,2,True,False,,,0,False
+A0315,57,male,rural,Uttar Pradesh,agricultural_labourer,12000,False,False,False,0.0,none,0,False,False,kutcha,3,True,False,,,0,False
+A0316,44,male,rural,Karnataka,daily_wage,10400,True,False,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0317,33,female,rural,Odisha,daily_wage,4000,True,True,True,1.4,none,0,False,False,kutcha,5,False,True,9,male,0,False
+A0318,19,male,urban,Uttar Pradesh,student,8700,False,True,False,0.0,none,0,False,False,semi_pucca,1,True,True,14,female,0,True
+A0319,77,male,rural,Andhra Pradesh,farmer,2700,True,False,True,0.8,none,0,False,False,kutcha,2,False,True,16,male,0,False
+A0320,78,male,rural,Bihar,agricultural_labourer,7200,True,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0321,72,female,rural,Tamil Nadu,farmer,4100,True,True,True,1.0,none,0,True,False,pucca,2,False,True,5,male,2,False
+A0322,78,male,rural,Telangana,farmer,4700,True,True,True,1.3,none,0,False,False,kutcha,4,False,False,,,0,False
+A0323,62,male,rural,Andhra Pradesh,farmer,4700,True,True,True,0.9,none,0,False,False,semi_pucca,4,True,False,,,0,False
+A0324,76,female,urban,Telangana,farmer,3000,True,True,True,1.8,none,0,False,False,pucca,4,False,True,13,female,1,False
+A0325,85,female,rural,Andhra Pradesh,daily_wage,4600,True,False,False,0.0,none,0,False,False,kutcha,4,False,False,,,0,False
+A0326,84,female,rural,Andhra Pradesh,daily_wage,2300,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,11,male,1,False
+A0327,69,male,urban,Karnataka,daily_wage,6900,True,False,True,3.9,none,0,True,False,pucca,1,False,True,2,female,0,False
+A0328,61,male,rural,Odisha,agricultural_labourer,7000,True,True,False,0.0,none,0,False,False,semi_pucca,3,False,False,,,0,False
+A0329,72,male,rural,Uttar Pradesh,agricultural_labourer,2400,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0330,77,female,rural,Bihar,homemaker,6600,True,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0331,86,female,rural,Uttar Pradesh,daily_wage,7200,True,True,True,1.8,none,0,False,False,semi_pucca,4,True,True,15,female,0,False
+A0332,67,female,urban,Odisha,daily_wage,11600,True,True,False,0.0,none,0,False,False,pucca,4,False,True,1,female,1,False
+A0333,64,female,rural,Andhra Pradesh,farmer,5900,True,True,True,1.0,none,0,False,False,kutcha,2,False,True,9,male,0,False
+A0334,73,male,rural,Andhra Pradesh,agricultural_labourer,6500,True,True,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0335,82,female,rural,Telangana,agricultural_labourer,5000,True,True,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0336,71,male,rural,Andhra Pradesh,retired,10400,True,True,False,0.0,regular,10000,False,False,kutcha,2,False,False,,,0,False
+A0337,64,male,urban,Maharashtra,agricultural_labourer,5400,True,False,False,0.0,none,0,True,False,pucca,1,False,True,14,male,0,False
+A0338,72,female,urban,Andhra Pradesh,farmer,6000,True,False,True,2.5,none,0,False,False,semi_pucca,5,False,True,11,female,1,False
+A0339,61,male,rural,Telangana,self_employed,11300,True,True,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0340,64,male,rural,Uttar Pradesh,farmer,6700,True,True,True,3.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0341,70,male,rural,Maharashtra,farmer,7100,True,True,True,1.1,none,0,False,True,semi_pucca,2,True,False,,,0,False
+A0342,77,female,urban,Maharashtra,daily_wage,5200,True,True,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0343,82,female,rural,Maharashtra,daily_wage,8300,True,False,False,0.0,none,0,False,True,kutcha,1,True,False,,,0,False
+A0344,81,male,rural,Andhra Pradesh,agricultural_labourer,8100,True,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0345,66,male,rural,Andhra Pradesh,farmer,13900,True,True,True,1.0,none,0,False,True,semi_pucca,2,False,False,,,0,False
+A0346,86,female,urban,Bihar,daily_wage,3300,True,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0347,63,female,rural,Andhra Pradesh,private_job,17700,True,True,False,0.0,none,0,False,True,pucca,2,False,False,,,0,False
+A0348,73,male,rural,Bihar,self_employed,10800,True,False,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0349,60,male,rural,Andhra Pradesh,daily_wage,4300,True,True,False,0.0,none,0,False,False,kutcha,1,False,False,,,0,False
+A0350,82,male,rural,Telangana,agricultural_labourer,6900,True,True,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0351,62,male,rural,Tamil Nadu,daily_wage,3900,True,True,False,0.0,none,0,False,False,kutcha,1,False,True,7,male,0,False
+A0352,62,female,rural,Odisha,daily_wage,6500,True,False,False,0.0,none,0,False,False,kutcha,2,True,True,6,male,0,False
+A0353,88,male,rural,Karnataka,agricultural_labourer,7200,True,True,True,1.9,none,0,False,False,kutcha,2,False,False,,,0,False
+A0354,78,male,urban,Telangana,private_job,7900,True,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0355,73,female,rural,Andhra Pradesh,daily_wage,3900,True,True,False,0.0,none,0,False,False,pucca,2,False,True,8,male,2,False
+A0356,66,male,urban,Tamil Nadu,self_employed,9600,True,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0357,61,female,rural,Andhra Pradesh,farmer,11900,True,True,True,1.4,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0358,65,female,rural,Andhra Pradesh,homemaker,11200,True,True,True,0.7,none,0,False,False,semi_pucca,3,False,True,12,male,0,False
+A0359,71,female,rural,Andhra Pradesh,homemaker,10200,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0360,88,male,urban,Andhra Pradesh,private_job,20300,True,False,False,0.0,none,0,False,False,semi_pucca,3,False,True,6,female,0,False
+A0361,88,female,rural,Andhra Pradesh,daily_wage,4400,True,False,False,0.0,none,0,False,False,semi_pucca,4,False,False,,,0,False
+A0362,75,female,urban,Andhra Pradesh,daily_wage,2800,True,True,True,0.4,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0363,67,male,rural,Tamil Nadu,daily_wage,5000,True,False,False,0.0,none,0,False,False,kutcha,2,False,True,12,male,0,False
+A0364,70,male,rural,Andhra Pradesh,farmer,3700,True,False,True,2.7,none,0,False,False,semi_pucca,2,False,True,14,male,1,False
+A0365,64,male,rural,Bihar,farmer,7000,True,False,True,1.2,none,0,False,False,kutcha,1,False,False,,,0,False
+A0366,60,female,rural,Uttar Pradesh,daily_wage,7800,True,True,False,0.0,none,0,True,False,semi_pucca,1,False,False,,,0,False
+A0367,72,male,rural,Maharashtra,daily_wage,3800,True,True,True,1.3,none,0,False,False,kutcha,2,False,True,7,male,1,False
+A0368,73,female,rural,Andhra Pradesh,daily_wage,3800,True,True,False,0.0,none,0,False,False,kutcha,2,True,True,4,female,0,False
+A0369,68,female,rural,Uttar Pradesh,agricultural_labourer,5400,True,True,False,0.0,none,0,False,False,kutcha,3,True,True,10,female,0,False
+A0370,65,male,rural,Bihar,farmer,6700,True,False,False,0.0,none,0,False,False,kutcha,2,False,True,7,male,0,False
+A0371,88,female,rural,Andhra Pradesh,daily_wage,6300,True,True,False,0.0,none,0,True,False,pucca,1,True,False,,,0,False
+A0372,73,female,rural,Andhra Pradesh,daily_wage,7900,True,True,False,0.0,none,0,False,False,semi_pucca,2,True,True,4,female,1,False
+A0373,65,male,urban,Andhra Pradesh,daily_wage,2800,True,False,False,0.0,none,0,False,False,pucca,2,True,True,17,female,0,False
+A0374,68,female,rural,Odisha,farmer,11400,True,True,True,1.3,none,0,False,True,pucca,5,True,False,,,0,False
+A0375,88,male,rural,Andhra Pradesh,daily_wage,5000,True,False,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0376,61,male,rural,Andhra Pradesh,agricultural_labourer,6100,True,True,False,0.0,none,0,False,False,semi_pucca,2,False,True,1,male,0,True
+A0377,86,female,rural,Andhra Pradesh,agricultural_labourer,6600,True,True,False,0.0,none,0,False,False,kutcha,1,False,False,,,0,False
+A0378,60,female,rural,Andhra Pradesh,private_job,26200,True,True,False,0.0,none,0,False,True,pucca,4,False,True,3,male,2,False
+A0379,18,male,rural,Maharashtra,farmer,12300,False,False,True,1.7,none,0,False,False,pucca,2,True,False,,,0,False
+A0380,39,female,rural,Karnataka,agricultural_labourer,8200,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0381,55,male,urban,Karnataka,private_job,19400,False,False,False,0.0,none,0,False,True,pucca,1,True,True,14,female,1,False
+A0382,55,female,rural,Andhra Pradesh,private_job,28300,False,False,False,0.0,none,0,False,True,semi_pucca,2,False,True,3,male,1,False
+A0383,61,female,rural,Andhra Pradesh,private_job,20500,False,False,False,0.0,none,0,False,True,pucca,3,True,True,15,male,0,False
+A0384,42,male,rural,Andhra Pradesh,govt_employee,125900,False,False,False,0.0,group_d,0,True,True,pucca,2,True,True,17,female,0,False
+A0385,27,female,rural,Tamil Nadu,govt_employee,31900,False,False,False,0.0,regular,0,False,False,semi_pucca,2,True,True,14,male,1,False
+A0386,49,female,rural,Maharashtra,daily_wage,4900,False,False,False,0.0,none,0,False,False,semi_pucca,5,True,True,5,female,0,False
+A0387,45,female,rural,Bihar,daily_wage,7500,False,False,False,0.0,none,0,False,False,semi_pucca,4,True,True,6,male,0,False
+A0388,78,female,urban,Andhra Pradesh,private_job,38800,False,False,False,0.0,none,0,False,True,pucca,1,True,True,12,male,2,False
+A0389,29,male,rural,Bihar,self_employed,6400,True,True,False,0.0,none,0,False,False,pucca,1,True,True,11,female,2,False
+A0390,49,female,urban,Andhra Pradesh,private_job,41500,False,False,False,0.0,none,0,False,True,pucca,1,True,True,3,female,0,False
+A0391,18,male,rural,Andhra Pradesh,agricultural_labourer,9100,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,True,6,male,0,False
+A0392,18,male,rural,Andhra Pradesh,private_job,35100,False,False,False,0.0,none,0,True,True,pucca,4,True,True,11,male,1,False
+A0393,51,female,rural,Tamil Nadu,govt_employee,32500,False,False,False,0.0,regular,0,False,False,pucca,3,False,False,,,0,False
+A0394,40,male,urban,Andhra Pradesh,self_employed,25100,False,False,False,0.0,none,0,False,False,pucca,4,True,False,,,0,False
+A0395,40,female,rural,Andhra Pradesh,self_employed,32200,False,False,False,0.0,none,0,False,True,pucca,2,True,True,5,female,0,False
+A0396,26,female,rural,Uttar Pradesh,daily_wage,8200,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,8,female,0,False
+A0397,49,female,urban,Maharashtra,private_job,15800,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0398,43,female,rural,Maharashtra,self_employed,30300,False,False,False,0.0,none,0,False,False,kutcha,1,False,True,11,male,0,False
+A0399,82,female,urban,Andhra Pradesh,private_job,19200,False,False,False,0.0,none,0,False,True,semi_pucca,2,True,False,,,0,False
+A0400,57,male,rural,Tamil Nadu,farmer,4600,True,True,True,1.6,none,0,False,False,pucca,1,False,False,,,0,False
+A0401,47,male,urban,Maharashtra,professional,215500,False,False,True,1.2,none,0,True,True,pucca,2,True,False,,,0,False
+A0402,76,male,urban,Andhra Pradesh,govt_employee,44200,False,False,False,0.0,regular,0,False,False,semi_pucca,2,True,False,,,0,False
+A0403,35,female,urban,Andhra Pradesh,govt_employee,17300,False,False,False,0.0,group_d,0,False,False,kutcha,2,True,True,12,female,0,False
+A0404,58,male,urban,Andhra Pradesh,professional,95200,False,False,False,0.0,none,0,True,True,pucca,4,True,True,16,male,1,False
+A0405,19,male,urban,Andhra Pradesh,student,14900,False,False,False,0.0,none,0,False,True,pucca,1,True,True,9,male,0,False
+A0406,40,female,rural,Maharashtra,farmer,13100,False,False,True,0.4,none,0,False,True,semi_pucca,2,True,False,,,0,False
+A0407,40,male,rural,Andhra Pradesh,govt_employee,43200,False,False,True,4.0,group_d,0,True,False,pucca,1,True,True,14,female,0,False
+A0408,45,male,urban,Andhra Pradesh,daily_wage,11000,False,False,False,0.0,none,0,False,False,pucca,4,True,True,0,female,0,False
+A0409,50,female,rural,Odisha,self_employed,14800,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,4,female,0,False
+A0410,47,female,rural,Maharashtra,agricultural_labourer,9600,False,False,False,0.0,none,0,False,True,kutcha,2,True,False,,,0,False
+A0411,61,female,urban,Andhra Pradesh,self_employed,14000,False,False,True,1.2,none,0,False,False,pucca,4,True,False,,,0,False
+A0412,31,male,rural,Tamil Nadu,homemaker,10400,False,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0413,41,male,urban,Andhra Pradesh,daily_wage,11600,True,True,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0414,61,male,rural,Uttar Pradesh,self_employed,22700,False,False,False,0.0,none,0,False,True,kutcha,2,True,False,,,0,False
+A0415,50,male,rural,Andhra Pradesh,farmer,7100,True,True,True,3.0,none,0,False,False,kutcha,2,False,True,8,female,1,False
+A0416,53,female,urban,Maharashtra,private_job,22600,False,False,False,0.0,none,0,False,True,semi_pucca,2,True,True,8,male,0,False
+A0417,21,male,urban,Andhra Pradesh,daily_wage,10600,False,False,False,0.0,none,0,False,False,semi_pucca,5,True,False,,,0,False
+A0418,26,male,urban,Uttar Pradesh,daily_wage,12000,False,False,False,0.0,none,0,False,False,pucca,3,True,True,17,female,1,False
+A0419,52,female,urban,Tamil Nadu,daily_wage,9600,False,False,False,0.0,none,0,False,True,semi_pucca,2,True,True,11,female,0,False
+A0420,29,female,rural,Tamil Nadu,farmer,9800,False,False,True,2.5,none,0,False,False,pucca,2,True,True,11,male,0,False
+A0421,42,female,rural,Tamil Nadu,private_job,52700,False,False,True,0.5,none,0,False,True,kutcha,2,True,False,,,0,False
+A0422,29,female,rural,Telangana,agricultural_labourer,2100,True,False,False,0.0,none,0,False,False,kutcha,5,False,False,,,0,False
+A0423,54,male,rural,Odisha,private_job,9600,False,False,False,0.0,none,0,False,False,pucca,1,True,True,3,female,0,False
+A0424,38,male,rural,Odisha,self_employed,24600,False,False,False,0.0,none,0,False,True,semi_pucca,3,True,True,2,female,0,False
+A0425,40,male,rural,Maharashtra,govt_employee,42200,False,False,False,0.0,regular,0,True,True,semi_pucca,3,True,False,,,0,False
+A0426,46,male,rural,Karnataka,farmer,10600,False,False,True,2.6,none,0,False,False,semi_pucca,2,True,True,14,male,0,False
+A0427,42,male,rural,Odisha,farmer,10800,False,False,True,1.5,none,0,False,False,pucca,1,True,False,,,0,False
+A0428,66,female,rural,Andhra Pradesh,self_employed,13800,False,False,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0429,23,male,rural,Andhra Pradesh,farmer,3600,True,True,True,1.2,none,0,False,False,kutcha,2,True,False,,,0,False
+A0430,52,female,urban,Telangana,farmer,14100,False,False,True,6.5,none,0,False,True,pucca,5,True,False,,,0,False
+A0431,52,male,rural,Karnataka,professional,126700,False,False,True,3.7,none,0,True,True,pucca,1,True,False,,,0,False
+A0432,51,female,rural,Maharashtra,private_job,12200,False,True,False,0.0,none,0,False,True,semi_pucca,1,False,False,,,0,False
+A0433,73,female,urban,Odisha,retired,20900,False,True,False,0.0,none,1500,True,False,semi_pucca,5,True,False,,,0,False
+A0434,63,male,urban,Telangana,self_employed,26500,False,True,True,2.8,none,0,False,True,pucca,2,True,False,,,0,False
+A0435,78,female,rural,Andhra Pradesh,farmer,9800,False,False,True,2.1,none,0,False,False,houseless,0,False,True,4,male,0,False
+A0436,18,female,rural,Bihar,agricultural_labourer,9000,False,False,False,0.0,none,0,False,False,pucca,4,False,False,,,0,False
+A0437,45,male,urban,Andhra Pradesh,professional,40000,False,False,False,0.0,none,0,True,True,semi_pucca,1,True,False,,,0,False
+A0438,49,female,rural,Andhra Pradesh,private_job,23200,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0439,18,female,rural,Telangana,self_employed,17400,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,True,7,female,0,False
+A0440,41,female,urban,Tamil Nadu,private_job,30000,False,False,False,0.0,none,0,True,False,pucca,1,True,False,,,0,False
+A0441,36,female,urban,Andhra Pradesh,self_employed,19800,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0442,26,female,urban,Andhra Pradesh,daily_wage,5400,True,False,False,0.0,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0443,40,male,rural,Andhra Pradesh,govt_employee,44300,False,False,False,0.0,regular,0,False,True,kutcha,5,True,False,,,0,False
+A0444,57,male,urban,Andhra Pradesh,professional,58900,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0445,33,male,rural,Bihar,professional,248700,False,False,False,0.0,none,0,True,True,semi_pucca,2,True,True,4,female,0,False
+A0446,34,male,rural,Telangana,govt_employee,68500,False,False,False,0.0,group_d,0,True,True,pucca,3,True,False,,,0,False
+A0447,41,male,urban,Andhra Pradesh,self_employed,12800,False,False,False,0.0,none,0,False,False,semi_pucca,2,False,True,12,male,0,False
+A0448,18,male,rural,Tamil Nadu,self_employed,45000,False,False,True,4.0,none,0,False,True,semi_pucca,2,False,True,12,female,0,False
+A0449,59,male,rural,Uttar Pradesh,agricultural_labourer,5600,False,True,False,0.0,none,0,False,False,semi_pucca,1,True,True,0,female,2,False
+A0450,33,male,urban,Andhra Pradesh,private_job,55300,False,False,True,6.2,none,0,False,False,kutcha,4,True,True,12,female,0,False
+A0451,45,male,rural,Andhra Pradesh,farmer,5300,False,False,True,4.7,none,0,False,False,kutcha,4,True,True,6,female,0,True
+A0452,51,male,urban,Uttar Pradesh,govt_employee,34100,False,False,False,0.0,regular,0,False,False,pucca,2,True,False,,,0,False
+A0453,22,male,rural,Andhra Pradesh,daily_wage,6700,True,False,False,0.0,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0454,35,male,rural,Maharashtra,farmer,5500,True,False,True,0.7,none,0,False,False,kutcha,1,False,True,7,male,0,False
+A0455,72,male,rural,Andhra Pradesh,daily_wage,18600,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0456,71,male,rural,Odisha,farmer,7500,False,False,True,0.7,none,0,False,False,kutcha,2,True,False,,,0,False
+A0457,53,female,rural,Odisha,farmer,8300,False,False,True,0.6,none,0,False,True,pucca,2,True,False,,,0,False
+A0458,39,female,rural,Bihar,private_job,29700,False,False,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0459,23,female,urban,Telangana,daily_wage,7100,True,True,False,0.0,none,0,False,False,pucca,3,False,True,1,female,0,False
+A0460,28,male,urban,Karnataka,professional,78300,True,True,False,0.0,none,0,True,False,pucca,1,False,False,,,0,False
+A0461,76,male,rural,Andhra Pradesh,private_job,30000,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0462,25,male,urban,Bihar,agricultural_labourer,4800,True,True,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0463,40,female,rural,Uttar Pradesh,daily_wage,4900,True,True,False,0.0,none,0,False,False,semi_pucca,2,False,True,6,female,1,False
+A0464,67,female,rural,Andhra Pradesh,agricultural_labourer,2600,True,True,False,0.0,none,0,False,False,semi_pucca,2,True,True,2,female,0,True
+A0465,57,male,rural,Andhra Pradesh,daily_wage,10500,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0466,64,male,urban,Tamil Nadu,self_employed,10300,False,False,False,0.0,none,0,False,False,pucca,1,True,True,1,female,0,False
+A0467,22,male,urban,Andhra Pradesh,self_employed,35000,False,False,True,2.6,none,0,False,True,pucca,4,True,True,13,male,1,False
+A0468,74,female,urban,Bihar,private_job,14400,False,False,False,0.0,none,0,False,True,semi_pucca,2,True,True,1,female,0,False
+A0469,31,male,rural,Andhra Pradesh,agricultural_labourer,3900,True,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0470,72,male,rural,Odisha,farmer,5500,True,True,True,6.2,none,0,False,False,houseless,0,False,False,,,0,False
+A0471,38,female,rural,Karnataka,farmer,11200,False,False,True,0.2,none,0,False,False,pucca,2,True,False,,,0,False
+A0472,73,male,rural,Andhra Pradesh,farmer,5200,False,True,True,1.7,none,0,False,False,semi_pucca,2,True,True,14,female,0,False
+A0473,76,female,urban,Karnataka,farmer,14400,False,False,True,1.4,none,0,False,False,kutcha,2,False,False,,,0,False
+A0474,60,female,rural,Odisha,farmer,14600,False,False,True,10.1,none,0,False,True,semi_pucca,2,False,False,,,0,False
+A0475,55,female,rural,Andhra Pradesh,govt_employee,38400,False,False,False,0.0,regular,0,False,True,kutcha,1,True,True,11,female,0,False
+A0476,61,female,urban,Maharashtra,private_job,83600,False,False,False,0.0,none,0,True,True,pucca,3,True,True,15,male,0,True
+A0477,27,female,urban,Karnataka,self_employed,19600,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0478,65,male,rural,Uttar Pradesh,agricultural_labourer,11700,True,False,False,0.0,none,0,False,False,houseless,0,False,True,12,female,0,False
+A0479,41,female,rural,Karnataka,private_job,12000,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0480,62,male,rural,Maharashtra,farmer,10300,True,True,True,0.9,none,0,False,False,houseless,0,False,True,4,female,0,False
+A0481,37,male,rural,Uttar Pradesh,farmer,14800,False,False,True,1.9,none,0,False,False,kutcha,2,True,False,,,0,False
+A0482,53,female,rural,Tamil Nadu,private_job,10100,False,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0483,22,male,rural,Karnataka,govt_employee,14800,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0484,59,male,rural,Uttar Pradesh,farmer,13600,False,False,True,2.7,none,0,False,False,kutcha,2,True,True,11,female,2,False
+A0485,71,male,rural,Andhra Pradesh,daily_wage,14500,True,True,False,0.0,none,0,False,False,kutcha,2,True,True,15,male,0,False
+A0486,40,female,rural,Telangana,private_job,11700,False,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0487,23,female,rural,Tamil Nadu,daily_wage,13000,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0488,46,male,rural,Odisha,private_job,12200,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0489,78,male,rural,Telangana,professional,13000,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,10,male,1,False
+A0490,36,male,rural,Maharashtra,govt_employee,13100,False,False,False,0.0,none,0,False,False,kutcha,1,True,True,15,male,0,False
+A0491,28,female,rural,Andhra Pradesh,daily_wage,12900,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0492,45,female,rural,Karnataka,homemaker,10100,False,False,True,3.3,none,0,False,False,kutcha,1,True,True,3,female,0,False
+A0493,48,male,rural,Karnataka,self_employed,12400,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0494,44,female,rural,Odisha,private_job,10400,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0495,66,male,rural,Andhra Pradesh,farmer,13200,False,False,True,1.1,none,0,False,False,kutcha,1,True,True,14,female,1,False
+A0496,30,female,rural,Andhra Pradesh,homemaker,10700,False,False,True,2.2,none,0,False,False,kutcha,2,True,True,15,female,0,False
+A0497,45,male,rural,Andhra Pradesh,govt_employee,14000,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0498,39,female,rural,Uttar Pradesh,agricultural_labourer,12300,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0499,30,male,rural,Maharashtra,homemaker,14900,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0500,44,female,rural,Maharashtra,govt_employee,11700,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0501,47,female,rural,Bihar,govt_employee,10500,False,False,False,0.0,none,0,False,False,houseless,0,False,True,11,female,0,False
+A0502,45,female,rural,Maharashtra,self_employed,13000,False,False,False,0.0,none,0,False,False,kutcha,1,True,True,11,male,1,False
+A0503,48,female,rural,Andhra Pradesh,private_job,10900,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,10,male,0,False
+A0504,19,female,rural,Andhra Pradesh,daily_wage,10900,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,17,male,2,False
+A0505,55,male,rural,Tamil Nadu,govt_employee,12200,False,False,True,4.1,none,0,False,False,houseless,0,True,True,15,male,0,False
+A0506,34,male,rural,Uttar Pradesh,farmer,8600,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0507,58,female,rural,Telangana,daily_wage,3600,True,True,False,0.0,none,0,False,False,houseless,0,True,True,3,male,0,False
+A0508,66,male,rural,Telangana,daily_wage,14800,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0509,60,male,rural,Maharashtra,farmer,9800,False,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0510,58,male,rural,Tamil Nadu,daily_wage,2900,False,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0511,18,male,rural,Andhra Pradesh,daily_wage,7300,True,True,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0512,18,male,rural,Andhra Pradesh,self_employed,8100,False,False,False,0.0,none,0,False,False,kutcha,1,True,True,6,male,0,False
+A0513,38,male,rural,Tamil Nadu,farmer,7900,True,True,True,0.6,none,0,False,False,kutcha,1,False,True,0,female,0,False
+A0514,35,male,rural,Tamil Nadu,daily_wage,5500,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0515,46,female,rural,Odisha,agricultural_labourer,6600,True,True,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0516,55,male,rural,Andhra Pradesh,agricultural_labourer,3900,True,False,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0517,51,male,rural,Telangana,daily_wage,6500,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0518,36,male,rural,Odisha,daily_wage,3700,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,1,female,1,False
+A0519,46,female,rural,Andhra Pradesh,daily_wage,7100,True,True,False,0.0,none,0,False,False,kutcha,1,False,True,2,male,1,False
+A0520,49,female,rural,Telangana,daily_wage,4700,False,False,False,0.0,none,0,False,False,kutcha,1,False,False,,,0,False
+A0521,56,male,rural,Andhra Pradesh,farmer,6500,True,True,True,0.9,none,0,False,False,kutcha,2,False,False,,,0,False
+A0522,38,male,rural,Andhra Pradesh,farmer,6100,True,False,True,3.6,none,0,False,False,houseless,0,False,True,13,female,0,False
+A0523,18,male,rural,Maharashtra,daily_wage,6400,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0524,46,male,rural,Bihar,daily_wage,3200,False,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0525,58,male,rural,Odisha,agricultural_labourer,3300,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,10,female,0,False
+A0526,35,male,rural,Andhra Pradesh,daily_wage,8400,False,False,False,0.0,none,0,False,False,houseless,0,True,True,6,female,1,False
+A0527,53,male,rural,Andhra Pradesh,farmer,6500,True,True,True,1.1,none,0,False,False,kutcha,1,False,False,,,0,False
+A0528,55,male,rural,Tamil Nadu,agricultural_labourer,6100,True,False,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0529,78,male,rural,Tamil Nadu,farmer,5600,False,False,True,1.5,none,0,False,False,kutcha,1,True,True,7,female,0,False
+A0530,58,female,rural,Maharashtra,agricultural_labourer,7400,True,True,False,0.0,none,0,False,False,kutcha,1,False,False,,,0,False
+A0531,18,female,rural,Uttar Pradesh,self_employed,5100,True,True,False,0.0,none,0,False,False,kutcha,1,True,True,17,male,1,False
+A0532,46,female,rural,Andhra Pradesh,daily_wage,7300,True,True,False,0.0,none,0,False,False,houseless,0,False,True,14,male,0,True
+A0533,34,female,rural,Andhra Pradesh,homemaker,7300,True,False,False,0.0,none,0,False,False,kutcha,1,True,True,3,male,0,False
+A0534,27,male,rural,Telangana,daily_wage,12400,False,False,False,0.0,none,0,False,False,kutcha,1,True,True,12,male,0,False
+A0535,47,male,rural,Andhra Pradesh,farmer,6900,True,True,True,5.1,none,0,False,False,kutcha,1,False,False,,,0,False
+A0536,38,female,rural,Maharashtra,farmer,9500,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,1,female,0,False
+A0537,42,male,rural,Maharashtra,farmer,7800,True,True,True,0.6,none,0,False,False,kutcha,1,True,True,6,male,0,False
+A0538,23,female,rural,Karnataka,agricultural_labourer,7100,True,False,False,0.0,none,0,False,False,houseless,0,True,True,10,female,0,False
+A0539,66,female,rural,Andhra Pradesh,self_employed,9500,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,4,male,0,False
+A0540,53,female,rural,Bihar,agricultural_labourer,3300,True,True,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0541,60,male,rural,Odisha,farmer,5200,True,False,True,1.5,none,0,False,False,kutcha,2,False,True,14,male,0,False
+A0542,26,male,rural,Telangana,private_job,12600,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0543,26,female,rural,Andhra Pradesh,agricultural_labourer,3300,True,True,False,0.0,none,0,False,False,kutcha,1,True,True,10,female,0,False
+A0544,64,female,rural,Uttar Pradesh,farmer,3800,True,True,True,4.8,none,0,False,False,kutcha,1,False,True,5,male,0,False
+A0545,30,male,rural,Andhra Pradesh,farmer,3800,False,True,True,2.9,none,0,False,False,kutcha,2,True,False,,,0,False
+A0546,38,female,rural,Andhra Pradesh,farmer,7700,False,False,True,4.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0547,67,male,rural,Andhra Pradesh,daily_wage,7700,True,True,False,0.0,none,0,False,False,kutcha,1,False,True,9,male,0,False
+A0548,38,female,rural,Maharashtra,homemaker,4400,True,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0549,48,male,rural,Andhra Pradesh,daily_wage,6900,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,12,female,0,False
+A0550,60,male,rural,Andhra Pradesh,professional,53500,False,True,False,0.0,none,0,False,True,pucca,2,True,True,15,male,3,False
+A0551,38,male,rural,Andhra Pradesh,private_job,26500,False,False,False,0.0,none,0,False,True,pucca,2,True,False,,,0,False
+A0552,48,male,rural,Andhra Pradesh,daily_wage,9800,False,False,False,0.0,none,0,False,False,pucca,3,True,True,16,male,2,False
+A0553,61,male,rural,Uttar Pradesh,daily_wage,7900,True,True,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0554,44,female,rural,Odisha,homemaker,6800,True,False,False,0.0,none,0,False,True,pucca,3,True,False,,,0,False
+A0555,43,male,rural,Odisha,private_job,41900,False,False,False,0.0,none,0,False,True,kutcha,1,True,False,,,0,False
+A0556,59,male,rural,Bihar,agricultural_labourer,5200,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0557,39,male,rural,Karnataka,farmer,11000,False,False,True,5.2,none,0,False,False,pucca,2,False,False,,,0,False
+A0558,33,male,rural,Maharashtra,self_employed,13900,False,False,False,0.0,none,0,False,False,kutcha,3,True,False,,,0,False
+A0559,52,male,rural,Tamil Nadu,daily_wage,6200,False,False,False,0.0,none,0,False,False,kutcha,3,True,True,6,male,1,False
+A0560,21,male,rural,Andhra Pradesh,professional,107500,False,False,False,0.0,none,0,False,True,semi_pucca,1,True,True,1,female,1,False
+A0561,31,male,rural,Karnataka,private_job,49400,False,False,True,3.7,none,0,False,True,pucca,3,True,True,1,female,1,False
+A0562,46,male,rural,Tamil Nadu,daily_wage,9500,True,True,False,0.0,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0563,24,male,rural,Uttar Pradesh,self_employed,8900,False,False,False,0.0,none,0,False,False,kutcha,3,True,True,9,female,0,False
+A0564,77,male,rural,Andhra Pradesh,agricultural_labourer,22900,False,False,False,0.0,none,0,False,True,pucca,1,True,False,,,0,False
+A0565,65,female,rural,Odisha,professional,84200,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0566,37,male,rural,Andhra Pradesh,self_employed,17000,False,False,False,0.0,none,0,False,True,pucca,4,True,False,,,0,False
+A0567,24,female,rural,Karnataka,govt_employee,130800,False,False,False,0.0,regular,0,False,False,pucca,1,True,True,6,male,0,False
+A0568,32,male,rural,Andhra Pradesh,agricultural_labourer,8700,True,True,False,0.0,none,0,False,False,pucca,5,False,False,,,0,False
+A0569,49,male,rural,Bihar,daily_wage,8400,False,True,True,0.7,none,0,False,False,pucca,2,True,True,3,male,0,False
+A0570,26,male,rural,Telangana,private_job,80500,False,False,True,0.9,none,0,True,True,semi_pucca,2,True,False,,,0,False
+A0571,33,male,rural,Bihar,daily_wage,9700,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,True,3,female,0,False
+A0572,72,female,rural,Andhra Pradesh,homemaker,11400,True,True,False,0.0,none,0,False,False,pucca,3,True,True,14,female,0,False
+A0573,45,female,rural,Telangana,agricultural_labourer,6600,True,False,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0574,58,male,rural,Uttar Pradesh,farmer,4400,True,True,True,1.3,none,0,False,False,pucca,2,False,False,,,0,False
+A0575,24,female,rural,Bihar,private_job,19200,False,False,False,0.0,none,0,False,True,houseless,0,True,True,15,male,0,False
+A0576,43,female,rural,Odisha,daily_wage,10900,False,False,False,0.0,none,0,True,False,pucca,1,True,True,5,female,0,False
+A0577,55,male,rural,Odisha,private_job,32600,False,False,False,0.0,none,0,False,False,pucca,2,True,True,16,male,0,False
+A0578,40,female,rural,Tamil Nadu,farmer,8800,False,False,True,0.8,none,0,False,True,pucca,4,True,True,4,male,1,False
+A0579,44,male,rural,Andhra Pradesh,professional,98600,False,False,False,0.0,none,0,True,False,semi_pucca,2,True,True,11,male,0,False
+A0580,49,male,rural,Bihar,private_job,29500,False,False,True,3.2,none,0,False,False,semi_pucca,3,True,False,,,0,False
+A0581,29,male,rural,Maharashtra,daily_wage,10400,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0582,51,female,rural,Andhra Pradesh,daily_wage,6400,True,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0583,87,male,rural,Odisha,professional,93400,True,True,False,0.0,none,0,True,True,pucca,3,False,False,,,0,False
+A0584,54,male,rural,Odisha,professional,150500,False,False,False,0.0,none,0,True,True,pucca,2,True,True,13,male,0,False
+A0585,28,female,rural,Andhra Pradesh,private_job,36800,False,False,False,0.0,none,0,True,True,pucca,2,True,False,,,0,False
+A0586,18,female,rural,Telangana,professional,138600,False,False,False,0.0,none,0,True,False,pucca,1,True,False,,,0,False
+A0587,41,male,rural,Telangana,private_job,30600,False,False,False,0.0,none,0,False,True,pucca,5,True,False,,,0,False
+A0588,51,male,rural,Maharashtra,private_job,49100,False,False,False,0.0,none,0,False,True,pucca,2,True,True,17,female,0,False
+A0589,18,female,rural,Odisha,daily_wage,4300,True,False,False,0.0,none,0,False,False,pucca,2,False,True,3,male,0,False
+A0590,61,male,urban,Andhra Pradesh,daily_wage,4200,False,True,False,0.0,none,0,False,False,semi_pucca,1,True,True,6,female,1,False
+A0591,72,male,rural,Andhra Pradesh,farmer,11400,True,True,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0592,35,male,rural,Andhra Pradesh,daily_wage,10500,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0593,50,male,rural,Maharashtra,farmer,4600,False,False,True,0.4,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0594,59,male,rural,Andhra Pradesh,professional,127000,False,False,False,0.0,none,0,True,False,semi_pucca,1,True,False,,,0,False
+A0595,18,female,rural,Maharashtra,farmer,9400,False,False,True,5.6,none,0,False,False,pucca,4,True,False,,,0,False
+A0596,66,female,rural,Karnataka,homemaker,10300,False,False,False,0.0,none,0,False,False,semi_pucca,5,True,True,10,female,0,False
+A0597,60,female,urban,Andhra Pradesh,private_job,26400,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0598,28,male,rural,Andhra Pradesh,self_employed,6800,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0599,50,female,rural,Telangana,daily_wage,21500,False,False,False,0.0,none,0,False,True,semi_pucca,3,True,True,1,female,0,False
+A0600,49,male,rural,Andhra Pradesh,agricultural_labourer,6000,True,True,False,0.0,none,0,False,False,semi_pucca,2,True,True,7,female,0,False
+A0601,40,female,urban,Andhra Pradesh,daily_wage,6800,True,True,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0602,66,male,rural,Odisha,agricultural_labourer,5700,False,False,False,0.0,none,0,False,False,pucca,2,False,True,5,female,0,False
+A0603,37,female,rural,Tamil Nadu,professional,53300,False,False,False,0.0,none,0,True,True,pucca,3,True,True,10,female,0,False
+A0604,25,male,rural,Andhra Pradesh,private_job,22100,False,False,True,3.5,none,0,False,True,kutcha,3,False,True,12,male,0,False
+A0605,39,male,rural,Karnataka,agricultural_labourer,7800,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0606,53,female,rural,Odisha,daily_wage,2100,True,True,True,1.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0607,28,male,rural,Andhra Pradesh,daily_wage,4600,True,True,False,0.0,none,0,False,False,pucca,2,False,True,15,female,0,False
+A0608,66,male,rural,Telangana,private_job,26400,False,False,True,0.6,none,0,False,True,pucca,4,True,True,6,male,1,False
+A0609,80,male,rural,Telangana,farmer,7700,True,False,True,3.8,none,0,False,True,pucca,2,True,False,,,0,False
+A0610,25,male,rural,Bihar,daily_wage,7300,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0611,68,male,rural,Andhra Pradesh,govt_employee,46700,False,False,False,0.0,regular,0,False,False,pucca,2,True,False,,,0,False
+A0612,18,female,rural,Odisha,farmer,4200,False,False,True,2.1,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0613,40,female,rural,Andhra Pradesh,daily_wage,4800,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0614,38,male,rural,Maharashtra,farmer,7600,False,False,True,1.5,none,0,False,False,kutcha,1,True,True,9,male,0,False
+A0615,51,female,rural,Odisha,farmer,11500,False,False,True,1.2,none,0,False,False,kutcha,2,True,True,14,male,0,False
+A0616,67,male,rural,Telangana,retired,7700,True,True,False,0.0,none,0,False,False,pucca,4,True,False,,,0,False
+A0617,43,female,rural,Andhra Pradesh,farmer,5100,False,False,True,1.3,none,0,False,False,kutcha,2,True,False,,,0,False
+A0618,41,female,rural,Telangana,farmer,3000,True,True,True,0.9,none,0,False,False,pucca,4,True,False,,,0,False
+A0619,55,male,rural,Karnataka,daily_wage,7600,True,True,True,7.0,none,0,False,False,kutcha,3,False,True,8,female,0,False
+A0620,47,male,rural,Odisha,agricultural_labourer,1800,False,False,False,0.0,none,0,False,False,pucca,5,True,False,,,0,False
+A0621,47,female,rural,Karnataka,farmer,7800,False,False,True,1.4,none,0,False,False,kutcha,1,True,False,,,0,False
+A0622,37,female,rural,Andhra Pradesh,agricultural_labourer,3600,True,True,False,0.0,none,0,False,False,houseless,0,True,True,15,female,0,False
+A0623,18,male,rural,Tamil Nadu,daily_wage,2900,True,True,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0624,31,male,rural,Andhra Pradesh,agricultural_labourer,6000,True,True,False,0.0,none,0,False,False,kutcha,3,True,False,,,0,False
+A0625,44,female,rural,Andhra Pradesh,self_employed,13900,False,True,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0626,57,male,rural,Andhra Pradesh,daily_wage,6700,True,True,False,0.0,none,0,False,False,semi_pucca,2,True,True,0,male,0,False
+A0627,52,male,rural,Karnataka,daily_wage,7500,True,True,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0628,83,male,rural,Maharashtra,agricultural_labourer,7000,True,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0629,45,female,rural,Tamil Nadu,self_employed,12200,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0630,49,male,rural,Telangana,self_employed,13400,True,True,False,0.0,none,0,False,False,pucca,4,False,False,,,0,False
+A0631,38,male,rural,Andhra Pradesh,farmer,6200,True,True,True,0.9,none,0,False,False,kutcha,2,True,False,,,0,False
+A0632,60,female,rural,Odisha,private_job,19000,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0633,28,female,rural,Andhra Pradesh,agricultural_labourer,5500,True,False,False,0.0,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0634,37,female,rural,Andhra Pradesh,daily_wage,5000,True,True,False,0.0,none,0,False,False,kutcha,1,False,True,8,female,0,True
+A0635,25,female,rural,Tamil Nadu,agricultural_labourer,5200,True,True,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0636,59,male,rural,Andhra Pradesh,farmer,9800,False,False,True,0.8,none,0,False,False,pucca,1,True,True,9,female,0,False
+A0637,42,female,rural,Karnataka,agricultural_labourer,3000,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,16,male,0,False
+A0638,44,female,urban,Tamil Nadu,daily_wage,9200,True,False,False,0.0,none,0,False,False,semi_pucca,3,False,True,15,female,0,False
+A0639,64,female,rural,Andhra Pradesh,self_employed,7600,True,True,False,0.0,none,0,False,False,pucca,2,False,True,11,female,1,False
+A0640,51,female,rural,Tamil Nadu,agricultural_labourer,10800,True,False,False,0.0,none,0,False,False,kutcha,4,False,True,14,male,0,False
+A0641,40,female,rural,Andhra Pradesh,agricultural_labourer,2500,True,False,False,0.0,none,0,False,False,semi_pucca,5,False,False,,,0,False
+A0642,30,female,rural,Andhra Pradesh,daily_wage,5000,True,True,False,0.0,none,0,False,False,pucca,5,False,False,,,0,False
+A0643,18,female,rural,Andhra Pradesh,agricultural_labourer,5900,True,True,False,0.0,none,0,False,False,semi_pucca,4,False,False,,,0,False
+A0644,68,female,urban,Andhra Pradesh,homemaker,9500,True,False,True,5.7,none,0,False,False,pucca,3,False,False,,,0,False
+A0645,54,female,rural,Andhra Pradesh,homemaker,7700,True,True,False,0.0,none,0,False,False,kutcha,4,False,True,16,male,1,False
+A0646,33,female,rural,Odisha,agricultural_labourer,3100,True,True,False,0.0,none,0,False,False,kutcha,3,False,False,,,0,False
+A0647,25,female,urban,Andhra Pradesh,self_employed,10300,True,True,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0648,56,female,rural,Maharashtra,farmer,10900,True,True,True,1.6,none,0,False,False,pucca,1,False,True,11,male,0,False
+A0649,54,female,rural,Tamil Nadu,agricultural_labourer,4200,True,True,False,0.0,none,0,False,False,kutcha,1,False,False,,,0,False
+A0650,49,female,urban,Andhra Pradesh,daily_wage,5400,True,False,False,0.0,none,0,False,False,semi_pucca,3,False,True,8,male,0,False
+A0651,36,female,rural,Tamil Nadu,daily_wage,6800,True,False,False,0.0,none,0,False,False,kutcha,2,False,True,8,female,1,False
+A0652,40,female,rural,Andhra Pradesh,farmer,5400,True,True,True,0.9,none,0,False,False,kutcha,2,False,False,,,0,False
+A0653,19,female,urban,Andhra Pradesh,farmer,2800,True,True,True,15.6,none,0,False,False,pucca,2,False,False,,,0,False
+A0654,29,female,urban,Andhra Pradesh,homemaker,5900,True,True,False,0.0,none,0,False,False,pucca,1,False,True,7,female,0,False
+A0655,18,female,rural,Tamil Nadu,agricultural_labourer,4600,True,False,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0656,28,female,rural,Telangana,agricultural_labourer,4100,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,14,male,1,False
+A0657,32,female,rural,Andhra Pradesh,homemaker,6200,True,False,False,0.0,none,0,False,False,kutcha,2,False,False,,,0,False
+A0658,41,female,rural,Andhra Pradesh,agricultural_labourer,11600,True,False,False,0.0,none,0,False,False,pucca,1,False,True,0,male,1,False
+A0659,55,female,rural,Maharashtra,daily_wage,6900,True,False,False,0.0,none,0,False,False,pucca,2,False,True,5,male,2,False
+A0660,65,female,urban,Andhra Pradesh,homemaker,9800,True,True,False,0.0,none,0,False,False,semi_pucca,3,False,False,,,0,False
+A0661,31,female,rural,Odisha,agricultural_labourer,5000,True,False,False,0.0,none,0,False,False,kutcha,4,False,False,,,0,False
+A0662,55,female,rural,Andhra Pradesh,daily_wage,7100,True,False,False,0.0,none,0,False,False,kutcha,3,False,True,9,female,1,False
+A0663,62,female,urban,Andhra Pradesh,daily_wage,6900,True,False,False,0.0,none,0,False,False,semi_pucca,1,False,True,16,male,3,False
+A0664,18,female,rural,Tamil Nadu,agricultural_labourer,3100,True,False,False,0.0,none,0,False,False,pucca,1,False,True,4,female,0,False
+A0665,21,female,rural,Andhra Pradesh,agricultural_labourer,5900,True,False,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0666,45,female,rural,Andhra Pradesh,farmer,7400,True,False,True,0.3,none,0,False,False,kutcha,2,False,False,,,0,False
+A0667,59,female,urban,Tamil Nadu,farmer,7000,True,True,True,2.5,none,0,False,True,pucca,4,False,False,,,0,False
+A0668,52,female,rural,Andhra Pradesh,farmer,4800,True,False,True,0.7,none,0,False,False,pucca,4,False,False,,,0,False
+A0669,41,female,rural,Andhra Pradesh,homemaker,7400,True,True,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0670,26,female,urban,Andhra Pradesh,daily_wage,8700,True,True,False,0.0,none,0,False,False,pucca,2,False,True,9,male,0,False
+A0671,41,female,rural,Maharashtra,agricultural_labourer,4200,True,True,False,0.0,none,0,False,False,houseless,0,False,True,14,female,0,False
+A0672,55,female,rural,Maharashtra,agricultural_labourer,3200,True,True,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0673,31,female,rural,Andhra Pradesh,farmer,4800,True,True,True,0.6,none,0,True,False,kutcha,5,False,True,10,female,0,False
+A0674,36,female,rural,Andhra Pradesh,farmer,11200,True,True,True,1.8,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0675,51,female,urban,Karnataka,homemaker,5700,True,True,True,2.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0676,53,female,urban,Andhra Pradesh,daily_wage,11200,True,True,False,0.0,none,0,False,False,pucca,2,False,True,6,male,0,False
+A0677,35,female,rural,Tamil Nadu,agricultural_labourer,5000,True,True,False,0.0,none,0,False,False,semi_pucca,2,False,True,13,male,0,False
+A0678,39,female,urban,Uttar Pradesh,self_employed,11300,True,False,False,0.0,none,0,False,False,pucca,1,False,True,11,male,2,False
+A0679,62,female,rural,Bihar,agricultural_labourer,8000,True,False,False,0.0,none,0,True,True,pucca,2,False,False,,,0,False
+A0680,18,female,rural,Tamil Nadu,agricultural_labourer,5400,True,True,False,0.0,none,0,False,False,semi_pucca,3,False,True,8,male,0,False
+A0681,32,female,rural,Andhra Pradesh,daily_wage,6800,True,True,False,0.0,none,0,False,False,semi_pucca,3,False,True,13,male,2,False
+A0682,57,female,urban,Andhra Pradesh,daily_wage,1600,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0683,36,female,rural,Karnataka,farmer,4700,True,True,True,2.9,none,0,True,False,kutcha,4,False,False,,,0,False
+A0684,23,female,rural,Andhra Pradesh,agricultural_labourer,3800,True,True,False,0.0,none,0,False,False,kutcha,1,False,True,15,female,0,False
+A0685,41,female,urban,Andhra Pradesh,daily_wage,3300,True,False,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0686,26,female,rural,Uttar Pradesh,agricultural_labourer,7300,True,True,False,0.0,none,0,False,False,houseless,0,False,True,9,male,0,False
+A0687,24,female,rural,Maharashtra,student,7400,True,False,False,0.0,none,0,False,False,pucca,4,False,False,,,0,False
+A0688,63,female,rural,Bihar,farmer,8600,True,True,True,1.6,none,0,False,False,pucca,1,False,True,16,male,1,False
+A0689,31,female,urban,Karnataka,private_job,61700,True,True,False,0.0,none,0,True,True,pucca,4,False,True,9,female,0,False
+A0690,38,female,rural,Maharashtra,homemaker,13000,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0691,54,female,rural,Andhra Pradesh,farmer,6600,True,False,True,10.0,none,0,False,False,kutcha,2,False,True,2,female,0,False
+A0692,30,female,urban,Telangana,daily_wage,5000,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0693,24,female,rural,Andhra Pradesh,agricultural_labourer,3200,True,False,False,0.0,none,0,False,True,kutcha,1,False,False,,,0,False
+A0694,24,female,urban,Andhra Pradesh,govt_employee,27200,True,True,False,0.0,regular,0,False,True,pucca,1,False,True,10,female,0,False
+A0695,23,female,rural,Odisha,daily_wage,6500,True,True,False,0.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0696,39,female,rural,Telangana,farmer,7100,True,True,True,0.7,none,0,False,False,houseless,0,False,False,,,0,False
+A0697,49,female,rural,Andhra Pradesh,self_employed,18900,False,True,False,0.0,none,0,False,True,semi_pucca,2,True,True,11,male,0,False
+A0698,64,male,rural,Odisha,daily_wage,10100,False,False,False,0.0,none,0,False,False,kutcha,3,True,False,,,0,False
+A0699,23,male,rural,Bihar,farmer,14800,False,False,True,3.7,none,0,False,False,pucca,4,True,True,16,male,0,False
+A0700,27,male,rural,Telangana,daily_wage,6000,True,False,True,0.9,none,0,False,False,kutcha,2,True,False,,,0,False
+A0701,53,female,rural,Andhra Pradesh,self_employed,8900,False,True,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0702,45,female,rural,Andhra Pradesh,govt_employee,43500,False,True,False,0.0,regular,0,False,True,semi_pucca,3,True,False,,,0,False
+A0703,26,female,urban,Odisha,daily_wage,7000,False,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0704,65,female,urban,Karnataka,private_job,18000,False,False,False,0.0,none,0,False,False,pucca,1,True,True,14,female,0,False
+A0705,60,female,rural,Andhra Pradesh,professional,105500,False,False,False,0.0,none,0,True,True,pucca,3,True,True,15,female,0,True
+A0706,46,male,rural,Odisha,private_job,12100,False,True,False,0.0,none,0,False,True,pucca,5,False,False,,,0,False
+A0707,59,male,rural,Uttar Pradesh,self_employed,32800,True,False,True,2.9,none,0,False,True,kutcha,1,False,False,,,0,False
+A0708,24,male,rural,Tamil Nadu,agricultural_labourer,3000,True,True,False,0.0,none,0,False,False,kutcha,1,False,True,12,female,1,False
+A0709,44,male,urban,Maharashtra,daily_wage,7000,True,True,False,0.0,none,0,False,False,pucca,3,False,True,6,male,1,False
+A0710,61,male,urban,Andhra Pradesh,govt_employee,47700,False,False,False,0.0,regular,0,True,False,pucca,4,True,True,15,male,1,False
+A0711,30,female,urban,Karnataka,private_job,13800,False,False,True,1.0,none,0,True,False,kutcha,3,True,False,,,0,False
+A0712,31,male,rural,Uttar Pradesh,farmer,27200,False,False,True,1.9,none,0,False,False,houseless,0,True,False,,,0,False
+A0713,45,male,rural,Andhra Pradesh,farmer,7500,True,False,True,0.9,none,0,False,False,pucca,3,False,False,,,0,False
+A0714,21,female,rural,Andhra Pradesh,student,14100,False,False,False,0.0,none,0,False,True,kutcha,5,True,True,13,male,0,False
+A0715,51,male,urban,Telangana,private_job,40600,False,False,False,0.0,none,0,True,True,pucca,1,True,False,,,0,False
+A0716,83,female,rural,Andhra Pradesh,private_job,21200,False,True,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0717,47,female,urban,Andhra Pradesh,self_employed,22600,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0718,44,female,urban,Andhra Pradesh,professional,108600,False,False,False,0.0,none,0,True,False,kutcha,2,True,False,,,0,False
+A0719,34,female,rural,Uttar Pradesh,agricultural_labourer,3000,False,False,False,0.0,none,0,False,False,kutcha,2,False,True,3,female,0,False
+A0720,46,female,rural,Andhra Pradesh,professional,113700,False,False,False,0.0,none,0,True,True,semi_pucca,1,True,False,,,0,False
+A0721,32,male,rural,Andhra Pradesh,farmer,14200,False,False,True,0.4,none,0,False,False,pucca,2,True,True,17,male,0,False
+A0722,61,male,urban,Telangana,self_employed,20000,False,False,False,0.0,none,0,False,False,pucca,1,True,True,14,male,0,False
+A0723,77,male,urban,Andhra Pradesh,private_job,45100,False,False,False,0.0,none,0,False,False,houseless,0,True,True,5,female,0,False
+A0724,36,male,urban,Tamil Nadu,private_job,37000,True,True,False,0.0,none,0,False,True,pucca,3,False,False,,,0,False
+A0725,26,female,urban,Tamil Nadu,daily_wage,13700,False,False,False,0.0,none,0,False,True,kutcha,1,True,False,,,0,False
+A0726,31,female,rural,Andhra Pradesh,govt_employee,32800,False,False,False,0.0,regular,0,False,True,pucca,3,True,False,,,0,False
+A0727,20,male,rural,Maharashtra,student,29600,False,True,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0728,68,male,urban,Karnataka,govt_employee,71600,False,False,False,0.0,group_d,0,False,False,pucca,1,True,True,6,male,0,False
+A0729,46,female,urban,Karnataka,daily_wage,9600,False,False,False,0.0,none,0,False,False,pucca,5,False,True,17,female,0,False
+A0730,44,male,rural,Karnataka,farmer,4900,True,True,True,1.9,none,0,False,False,houseless,0,True,False,,,0,False
+A0731,59,female,urban,Andhra Pradesh,private_job,31400,False,False,False,0.0,none,0,False,False,pucca,1,True,True,11,female,2,False
+A0732,23,female,rural,Odisha,private_job,22000,False,False,True,2.7,none,0,False,True,semi_pucca,1,False,True,14,female,0,False
+A0733,52,female,rural,Andhra Pradesh,farmer,4200,True,False,True,1.8,none,0,False,False,pucca,3,True,False,,,0,False
+A0734,44,female,urban,Tamil Nadu,self_employed,53500,False,False,False,0.0,none,0,True,True,semi_pucca,1,True,False,,,0,False
+A0735,83,male,urban,Andhra Pradesh,professional,142100,False,False,False,0.0,none,0,True,True,semi_pucca,3,True,True,9,male,0,False
+A0736,73,female,rural,Andhra Pradesh,farmer,5500,True,False,True,2.9,none,0,False,False,kutcha,4,True,False,,,0,False
+A0737,44,male,rural,Andhra Pradesh,self_employed,12500,False,False,False,0.0,none,0,False,True,pucca,4,True,False,,,0,False
+A0738,69,male,rural,Tamil Nadu,govt_employee,55800,False,False,False,0.0,regular,0,True,True,kutcha,2,True,False,,,0,False
+A0739,86,female,urban,Bihar,govt_employee,32000,False,False,False,0.0,regular,0,False,True,pucca,5,True,True,1,female,0,False
+A0740,47,male,urban,Tamil Nadu,private_job,10700,False,False,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0741,18,male,rural,Andhra Pradesh,agricultural_labourer,5600,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,4,female,1,False
+A0742,31,male,rural,Karnataka,daily_wage,2100,False,False,False,0.0,none,0,False,False,kutcha,2,True,True,0,male,0,False
+A0743,42,male,rural,Karnataka,farmer,4700,True,True,True,2.0,none,0,False,False,houseless,0,False,False,,,0,False
+A0744,18,female,rural,Andhra Pradesh,agricultural_labourer,10400,False,False,True,1.8,none,0,False,False,semi_pucca,3,True,True,15,female,0,False
+A0745,48,female,rural,Uttar Pradesh,govt_employee,88100,False,False,False,0.0,regular,0,True,False,pucca,5,True,False,,,0,False
+A0746,35,female,urban,Uttar Pradesh,homemaker,7200,False,False,True,1.5,none,0,False,False,pucca,5,True,True,2,male,0,False
+A0747,53,male,urban,Maharashtra,daily_wage,4900,True,False,False,0.0,none,0,True,False,pucca,1,True,False,,,0,False
+A0748,58,male,urban,Karnataka,private_job,25300,False,False,False,0.0,none,0,False,True,pucca,1,True,True,15,female,1,False
+A0749,33,female,rural,Andhra Pradesh,govt_employee,29200,False,False,True,4.3,regular,0,False,True,pucca,4,True,False,,,0,False
+A0750,51,female,rural,Andhra Pradesh,farmer,9300,False,False,True,7.2,none,0,False,False,pucca,4,True,False,,,0,False
+A0751,52,male,rural,Uttar Pradesh,farmer,7200,False,True,True,1.9,none,0,False,False,houseless,0,True,False,,,0,False
+A0752,24,female,rural,Maharashtra,govt_employee,37100,False,False,False,0.0,regular,0,False,True,semi_pucca,1,True,True,10,male,0,False
+A0753,53,female,urban,Bihar,private_job,45400,False,False,False,0.0,none,0,False,True,pucca,2,True,False,,,0,False
+A0754,48,male,rural,Maharashtra,farmer,22800,False,False,True,1.2,none,0,False,True,pucca,1,False,False,,,0,False
+A0755,50,female,rural,Andhra Pradesh,homemaker,11000,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,True,12,male,1,False
+A0756,40,male,rural,Andhra Pradesh,farmer,9000,False,False,True,0.4,none,0,False,False,pucca,2,True,False,,,0,False
+A0757,70,female,urban,Andhra Pradesh,govt_employee,91500,False,False,True,2.6,regular,0,True,False,pucca,3,False,False,,,0,False
+A0758,44,female,urban,Tamil Nadu,private_job,44000,False,False,False,0.0,none,0,False,True,pucca,1,True,False,,,0,False
+A0759,34,female,rural,Maharashtra,agricultural_labourer,3600,True,False,False,0.0,none,0,False,False,kutcha,1,True,True,16,female,0,False
+A0760,68,female,urban,Odisha,self_employed,12500,False,False,False,0.0,none,0,False,False,pucca,4,True,False,,,0,False
+A0761,30,male,urban,Uttar Pradesh,self_employed,20700,False,False,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0762,18,female,urban,Maharashtra,self_employed,44500,False,False,False,0.0,none,0,False,True,pucca,2,True,True,16,female,0,False
+A0763,54,female,urban,Uttar Pradesh,private_job,54700,False,False,True,4.9,none,0,False,True,semi_pucca,3,True,True,5,male,0,False
+A0764,24,female,urban,Karnataka,student,8900,False,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0765,48,male,urban,Andhra Pradesh,daily_wage,6900,True,True,False,0.0,none,0,False,False,semi_pucca,4,False,True,17,female,0,False
+A0766,49,male,rural,Andhra Pradesh,self_employed,27600,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0767,56,male,rural,Andhra Pradesh,farmer,9500,True,False,True,1.2,none,0,False,False,kutcha,2,True,False,,,0,False
+A0768,69,male,urban,Maharashtra,homemaker,19000,False,False,True,5.2,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0769,34,female,rural,Odisha,professional,53100,False,False,False,0.0,none,0,False,True,semi_pucca,1,True,True,11,male,0,False
+A0770,38,male,rural,Andhra Pradesh,farmer,8700,True,False,True,1.4,none,0,False,False,pucca,2,False,True,8,female,0,False
+A0771,33,female,urban,Telangana,daily_wage,15900,False,False,False,0.0,none,0,False,True,pucca,1,True,True,6,female,0,True
+A0772,58,male,rural,Andhra Pradesh,farmer,6500,True,True,True,0.7,none,0,False,False,semi_pucca,2,False,True,1,male,1,False
+A0773,72,female,rural,Andhra Pradesh,farmer,6400,True,True,True,2.8,none,0,False,False,pucca,1,True,False,,,0,False
+A0774,36,female,rural,Andhra Pradesh,daily_wage,8600,False,False,False,0.0,none,0,False,False,pucca,2,False,True,13,male,0,False
+A0775,40,female,rural,Andhra Pradesh,daily_wage,10500,True,True,True,1.0,none,0,False,False,semi_pucca,1,False,True,4,male,0,False
+A0776,50,female,urban,Andhra Pradesh,agricultural_labourer,17500,False,True,False,0.0,none,0,False,False,pucca,4,False,False,,,0,False
+A0777,45,female,urban,Telangana,govt_employee,45800,False,False,True,3.7,regular,0,False,True,semi_pucca,1,False,False,,,0,False
+A0778,50,female,rural,Andhra Pradesh,daily_wage,5000,True,True,False,0.0,none,0,False,False,pucca,2,False,True,13,male,0,False
+A0779,36,female,rural,Karnataka,homemaker,15200,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0780,55,female,rural,Uttar Pradesh,daily_wage,7000,True,False,False,0.0,none,0,False,False,semi_pucca,4,False,False,,,0,False
+A0781,36,female,urban,Odisha,agricultural_labourer,3100,True,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0782,61,female,rural,Andhra Pradesh,agricultural_labourer,3800,True,True,False,0.0,none,0,True,False,kutcha,2,True,True,6,female,0,False
+A0783,24,female,rural,Maharashtra,farmer,7800,True,False,True,0.5,none,0,False,False,pucca,5,False,True,9,male,0,False
+A0784,18,male,rural,Andhra Pradesh,daily_wage,11900,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,15,male,3,False
+A0785,18,female,rural,Odisha,farmer,5600,True,False,True,1.3,none,0,False,False,kutcha,1,True,True,11,male,0,False
+A0786,41,male,rural,Andhra Pradesh,daily_wage,3500,True,True,False,0.0,none,0,False,False,pucca,4,False,True,3,male,0,False
+A0787,29,female,urban,Andhra Pradesh,daily_wage,8800,True,True,False,0.0,none,0,False,False,pucca,4,False,True,7,female,1,False
+A0788,47,female,urban,Andhra Pradesh,private_job,10100,True,True,True,0.7,none,0,False,False,pucca,2,False,True,15,female,0,False
+A0789,35,female,rural,Andhra Pradesh,farmer,5800,True,True,True,2.5,none,0,False,False,kutcha,2,False,True,4,male,1,False
+A0790,58,male,rural,Odisha,agricultural_labourer,4600,False,False,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0791,31,female,rural,Telangana,govt_employee,62600,True,True,False,0.0,regular,0,True,True,pucca,3,False,False,,,0,False
+A0792,47,female,rural,Bihar,agricultural_labourer,3100,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0793,49,male,rural,Andhra Pradesh,farmer,10200,True,True,True,6.1,none,0,False,False,kutcha,5,False,False,,,0,False
+A0794,47,female,rural,Andhra Pradesh,private_job,14400,True,True,False,0.0,none,0,False,False,pucca,2,False,False,,,0,False
+A0795,55,male,rural,Bihar,farmer,6900,True,True,True,0.4,none,0,False,False,houseless,0,False,True,13,female,0,False
+A0796,40,female,rural,Telangana,private_job,27400,False,False,False,0.0,none,0,False,False,semi_pucca,4,True,True,4,female,0,False
+A0797,18,female,rural,Andhra Pradesh,agricultural_labourer,7600,False,False,False,0.0,none,0,False,False,kutcha,4,True,True,5,female,0,False
+A0798,18,male,urban,Tamil Nadu,private_job,14200,False,False,True,4.0,none,0,False,False,pucca,3,True,True,9,female,0,False
+A0799,33,male,rural,Maharashtra,daily_wage,10100,True,True,False,0.0,none,0,False,False,pucca,2,False,True,2,female,0,False
+A0800,56,male,rural,Bihar,daily_wage,15300,False,False,False,0.0,none,0,False,False,houseless,0,True,True,8,female,1,False
+A0801,31,male,urban,Odisha,private_job,18400,False,False,False,0.0,none,0,False,False,pucca,1,True,True,9,female,0,False
+A0802,25,female,urban,Uttar Pradesh,homemaker,8300,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,5,female,0,False
+A0803,31,female,rural,Andhra Pradesh,self_employed,15700,False,True,False,0.0,none,0,False,False,pucca,1,False,True,9,female,0,False
+A0804,55,male,rural,Andhra Pradesh,homemaker,6400,False,False,False,0.0,none,0,False,False,kutcha,3,False,True,6,female,1,True
+A0805,50,male,rural,Andhra Pradesh,self_employed,41800,False,False,False,0.0,none,0,False,True,kutcha,2,True,True,4,female,0,False
+A0806,48,female,rural,Odisha,homemaker,23600,False,False,False,0.0,none,0,False,False,semi_pucca,4,True,True,7,female,0,False
+A0807,46,female,rural,Maharashtra,agricultural_labourer,7200,False,False,False,0.0,none,0,False,False,semi_pucca,3,True,True,3,female,0,False
+A0808,70,male,rural,Maharashtra,farmer,8700,False,False,True,0.9,none,0,False,False,semi_pucca,1,False,True,1,female,0,False
+A0809,46,female,rural,Telangana,farmer,10500,True,True,True,3.3,none,0,False,False,pucca,2,True,True,4,female,0,False
+A0810,36,female,rural,Uttar Pradesh,daily_wage,11300,False,False,False,0.0,none,0,False,False,pucca,1,True,True,8,female,1,False
+A0811,86,female,urban,Karnataka,private_job,22300,False,False,False,0.0,none,0,False,True,semi_pucca,1,True,True,6,female,0,True
+A0812,43,female,rural,Andhra Pradesh,daily_wage,7700,True,True,False,0.0,none,0,False,False,kutcha,2,True,True,8,female,1,False
+A0813,18,male,rural,Maharashtra,daily_wage,7600,True,False,False,0.0,none,0,False,False,semi_pucca,2,False,True,0,female,0,False
+A0814,49,female,urban,Andhra Pradesh,private_job,24800,False,False,False,0.0,none,0,False,True,semi_pucca,4,True,True,0,female,0,False
+A0815,39,female,rural,Telangana,homemaker,13000,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,1,female,0,False
+A0816,50,male,rural,Tamil Nadu,daily_wage,9800,True,False,True,1.1,none,0,False,True,semi_pucca,1,True,True,4,female,0,False
+A0817,20,female,rural,Karnataka,govt_employee,61600,False,False,False,0.0,regular,0,True,True,semi_pucca,1,False,True,3,female,0,False
+A0818,73,female,urban,Telangana,professional,120200,False,False,False,0.0,none,0,True,True,semi_pucca,4,True,True,8,female,0,False
+A0819,24,female,urban,Andhra Pradesh,private_job,25100,False,False,True,1.8,none,0,False,False,pucca,2,False,True,6,female,1,False
+A0820,43,female,rural,Tamil Nadu,agricultural_labourer,11400,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,1,female,0,True
+A0821,75,male,rural,Uttar Pradesh,professional,158100,False,False,False,0.0,none,0,True,True,pucca,2,True,True,3,female,1,False
+A0822,85,female,rural,Maharashtra,self_employed,17100,False,False,True,0.5,none,0,False,True,pucca,2,True,True,4,female,0,False
+A0823,18,male,rural,Andhra Pradesh,professional,72900,False,False,False,0.0,none,0,True,False,pucca,1,True,True,5,female,1,False
+A0824,18,male,rural,Andhra Pradesh,farmer,9000,False,False,True,0.9,none,0,False,False,pucca,1,False,True,5,female,0,False
+A0825,20,female,rural,Odisha,self_employed,13700,False,False,False,0.0,none,0,False,False,pucca,1,True,True,4,female,0,False
+A0826,19,female,rural,Odisha,student,21200,False,False,False,0.0,none,0,False,False,houseless,0,True,True,9,female,0,False
+A0827,52,female,urban,Uttar Pradesh,daily_wage,4200,False,False,False,0.0,none,0,False,False,houseless,0,True,True,5,female,0,False
+A0828,18,male,rural,Karnataka,farmer,14200,False,False,True,1.0,none,0,False,False,pucca,2,True,True,3,female,0,False
+A0829,38,female,rural,Odisha,self_employed,28900,False,False,True,3.5,none,0,False,True,kutcha,1,True,True,0,female,0,False
+A0830,39,female,rural,Bihar,farmer,11400,False,False,True,0.5,none,0,False,False,pucca,1,True,True,1,female,0,False
+A0831,28,female,rural,Andhra Pradesh,farmer,5100,False,False,True,0.8,none,0,False,False,houseless,0,True,True,5,female,0,False
+A0832,31,male,urban,Andhra Pradesh,professional,27800,False,False,False,0.0,none,0,False,False,pucca,3,True,True,3,female,0,False
+A0833,79,male,rural,Tamil Nadu,govt_employee,59500,False,False,True,1.5,group_d,0,True,True,pucca,2,True,True,5,female,0,False
+A0834,31,male,urban,Bihar,professional,102300,False,False,False,0.0,none,0,True,True,semi_pucca,1,True,True,1,female,0,False
+A0835,69,male,rural,Andhra Pradesh,govt_employee,33800,False,False,False,0.0,group_d,0,True,True,pucca,2,True,True,7,female,0,False
+A0836,28,female,rural,Maharashtra,farmer,10500,True,True,True,0.7,none,0,False,False,pucca,2,False,True,4,female,0,False
+A0837,39,male,rural,Telangana,govt_employee,45500,False,False,False,0.0,regular,0,False,False,pucca,2,False,True,8,female,0,False
+A0838,18,female,urban,Odisha,agricultural_labourer,4900,True,True,False,0.0,none,0,False,False,semi_pucca,2,True,True,0,female,0,False
+A0839,32,female,urban,Andhra Pradesh,private_job,16600,False,False,True,1.6,none,0,False,False,pucca,3,True,True,9,female,0,False
+A0840,48,male,rural,Maharashtra,self_employed,17600,False,False,False,0.0,none,0,False,False,pucca,1,True,True,1,female,0,False
+A0841,46,male,urban,Tamil Nadu,govt_employee,19300,False,False,False,0.0,group_d,0,False,False,semi_pucca,2,True,True,1,female,1,False
+A0842,24,female,rural,Telangana,homemaker,21800,False,True,False,0.0,none,0,False,True,semi_pucca,2,True,True,8,female,1,False
+A0843,18,male,rural,Telangana,student,5000,False,False,False,0.0,none,0,False,True,pucca,2,True,True,1,female,0,False
+A0844,53,female,urban,Andhra Pradesh,private_job,118300,False,False,True,0.4,none,0,True,False,pucca,2,True,True,2,female,0,False
+A0845,52,male,rural,Karnataka,farmer,15200,False,False,True,1.2,none,0,False,True,semi_pucca,1,True,True,0,female,0,False
+A0846,27,male,urban,Karnataka,govt_employee,114500,False,False,False,0.0,regular,0,True,True,pucca,1,True,True,4,female,1,False
+A0847,18,female,urban,Bihar,self_employed,36400,False,False,False,0.0,none,0,False,False,semi_pucca,3,True,True,9,female,0,False
+A0848,45,female,rural,Bihar,farmer,6100,True,True,True,1.6,none,0,True,False,semi_pucca,1,False,True,7,female,0,False
+A0849,31,female,rural,Andhra Pradesh,govt_employee,20300,False,False,False,0.0,group_d,0,False,False,pucca,2,True,True,9,female,1,False
+A0850,28,female,rural,Odisha,private_job,27700,False,False,False,0.0,none,0,False,True,semi_pucca,2,True,True,9,female,0,False
+A0851,60,female,rural,Karnataka,daily_wage,7500,True,True,False,0.0,none,0,False,False,kutcha,3,False,True,7,female,1,False
+A0852,51,female,urban,Andhra Pradesh,daily_wage,4000,True,True,False,0.0,none,0,False,False,pucca,4,False,True,7,female,1,False
+A0853,25,male,rural,Andhra Pradesh,self_employed,17200,False,False,False,0.0,none,0,False,False,pucca,2,True,True,4,female,0,False
+A0854,44,female,urban,Andhra Pradesh,professional,80300,False,False,False,0.0,none,0,True,True,pucca,4,True,True,8,female,1,False
+A0855,45,female,urban,Andhra Pradesh,professional,101300,False,False,False,0.0,none,0,True,True,semi_pucca,2,True,True,7,female,0,False
+A0856,44,female,rural,Uttar Pradesh,self_employed,22100,False,True,False,0.0,none,0,False,False,semi_pucca,2,True,True,13,male,0,False
+A0857,22,female,urban,Tamil Nadu,homemaker,18800,False,False,False,0.0,none,0,False,False,pucca,2,True,True,2,male,0,False
+A0858,59,male,rural,Tamil Nadu,retired,25800,False,False,False,0.0,regular,8000,False,True,semi_pucca,1,True,True,7,male,0,False
+A0859,41,female,rural,Tamil Nadu,self_employed,21200,False,False,True,1.7,none,0,False,False,semi_pucca,1,False,False,,,0,False
+A0860,53,female,urban,Maharashtra,govt_employee,58200,False,False,False,0.0,regular,0,False,True,pucca,1,True,False,,,0,False
+A0861,58,female,urban,Andhra Pradesh,private_job,20300,False,False,False,0.0,none,0,False,False,pucca,5,True,True,10,female,0,False
+A0862,57,male,rural,Andhra Pradesh,self_employed,27800,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,16,female,3,False
+A0863,46,female,rural,Andhra Pradesh,farmer,20700,False,False,True,0.6,none,0,False,False,pucca,2,True,False,,,0,False
+A0864,30,female,rural,Karnataka,daily_wage,4800,False,False,False,0.0,none,0,False,False,kutcha,1,True,False,,,0,False
+A0865,35,female,rural,Karnataka,self_employed,16400,False,False,False,0.0,none,0,True,False,semi_pucca,1,False,True,7,male,0,False
+A0866,42,female,rural,Bihar,farmer,9100,False,False,True,1.2,none,0,False,False,kutcha,2,True,True,6,male,0,False
+A0867,56,female,rural,Karnataka,professional,155500,False,True,False,0.0,none,0,True,True,semi_pucca,1,True,False,,,0,False
+A0868,50,female,rural,Andhra Pradesh,private_job,34700,False,False,True,1.2,none,0,False,True,kutcha,3,True,True,11,female,2,False
+A0869,37,male,urban,Andhra Pradesh,govt_employee,26300,False,False,False,0.0,regular,0,False,False,semi_pucca,1,True,False,,,0,False
+A0870,60,female,rural,Bihar,homemaker,10300,False,False,False,0.0,none,0,False,True,semi_pucca,2,True,False,,,0,False
+A0871,46,male,urban,Telangana,private_job,15900,False,False,False,0.0,none,0,False,True,pucca,1,True,False,,,0,False
+A0872,44,female,rural,Andhra Pradesh,farmer,6400,True,True,True,0.8,none,0,False,False,kutcha,2,False,False,,,0,False
+A0873,18,female,urban,Uttar Pradesh,student,5500,True,True,True,1.1,none,0,False,True,pucca,1,False,False,,,0,False
+A0874,25,male,rural,Andhra Pradesh,daily_wage,12600,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0875,18,female,urban,Andhra Pradesh,homemaker,11500,False,False,False,0.0,none,0,False,False,pucca,5,False,False,,,0,False
+A0876,31,female,rural,Telangana,agricultural_labourer,6200,True,True,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0877,54,male,rural,Karnataka,private_job,22300,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,10,female,0,False
+A0878,40,female,rural,Andhra Pradesh,homemaker,6000,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0879,18,male,urban,Uttar Pradesh,private_job,18200,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0880,71,female,urban,Maharashtra,professional,47700,False,False,False,0.0,none,0,False,True,semi_pucca,2,False,False,,,0,False
+A0881,70,male,rural,Bihar,agricultural_labourer,4200,False,False,False,0.0,none,0,True,False,houseless,0,True,True,0,male,2,False
+A0882,74,female,rural,Andhra Pradesh,agricultural_labourer,5400,True,True,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0883,58,male,rural,Odisha,farmer,5700,True,False,True,2.7,none,0,False,False,semi_pucca,2,False,True,15,male,1,False
+A0884,42,female,rural,Andhra Pradesh,private_job,43000,False,False,False,0.0,none,0,True,False,pucca,2,True,False,,,0,False
+A0885,36,female,rural,Andhra Pradesh,daily_wage,3500,True,True,False,0.0,none,0,False,False,semi_pucca,3,True,False,,,0,False
+A0886,30,female,urban,Andhra Pradesh,daily_wage,14400,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0887,50,male,rural,Tamil Nadu,private_job,31700,False,False,False,0.0,none,0,False,True,kutcha,5,True,True,17,female,1,False
+A0888,18,male,rural,Andhra Pradesh,daily_wage,9000,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0889,78,male,rural,Odisha,farmer,5200,True,False,True,2.9,none,0,False,False,kutcha,5,False,False,,,0,False
+A0890,39,female,rural,Telangana,self_employed,14100,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0891,72,female,rural,Odisha,farmer,16000,False,False,True,4.8,none,0,False,True,semi_pucca,4,True,True,5,male,1,False
+A0892,42,female,rural,Andhra Pradesh,homemaker,9000,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0893,87,female,urban,Andhra Pradesh,daily_wage,10700,False,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0894,47,male,urban,Andhra Pradesh,private_job,80300,False,False,False,0.0,none,0,True,False,semi_pucca,4,True,False,,,0,False
+A0895,24,male,rural,Uttar Pradesh,private_job,26800,False,False,False,0.0,none,0,False,True,semi_pucca,2,True,False,,,0,False
+A0896,59,female,rural,Uttar Pradesh,self_employed,36500,False,False,False,0.0,none,0,True,True,pucca,1,False,False,,,0,False
+A0897,34,male,urban,Telangana,daily_wage,8600,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,True,16,female,0,False
+A0898,60,male,rural,Telangana,private_job,14600,False,False,False,0.0,none,0,False,False,semi_pucca,2,True,True,13,female,0,False
+A0899,26,female,rural,Andhra Pradesh,private_job,54600,False,False,False,0.0,none,0,False,True,pucca,1,True,True,12,female,0,False
+A0900,43,male,rural,Odisha,farmer,15600,False,False,True,0.7,none,0,False,True,semi_pucca,2,True,True,17,male,0,False
+A0901,65,male,rural,Maharashtra,self_employed,20400,False,False,False,0.0,none,0,False,False,kutcha,2,True,False,,,0,False
+A0902,55,female,urban,Maharashtra,private_job,9700,False,False,True,1.3,none,0,False,False,kutcha,3,True,False,,,0,False
+A0903,80,female,rural,Karnataka,daily_wage,2800,True,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0904,53,female,rural,Tamil Nadu,farmer,6400,False,False,True,3.5,none,0,False,False,kutcha,2,True,False,,,0,False
+A0905,27,male,rural,Andhra Pradesh,daily_wage,8300,False,True,False,0.0,none,0,False,False,pucca,3,True,False,,,0,False
+A0906,45,male,rural,Tamil Nadu,daily_wage,4500,False,False,False,0.0,none,0,False,False,houseless,0,True,True,12,male,0,False
+A0907,61,male,rural,Uttar Pradesh,agricultural_labourer,12400,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0908,18,female,rural,Andhra Pradesh,private_job,31200,False,False,False,0.0,none,0,False,True,pucca,4,False,False,,,0,False
+A0909,59,male,urban,Andhra Pradesh,professional,133000,False,False,False,0.0,none,0,True,False,pucca,1,True,False,,,0,False
+A0910,60,female,rural,Andhra Pradesh,homemaker,19200,False,False,False,0.0,none,0,False,False,semi_pucca,1,True,False,,,0,False
+A0911,23,male,urban,Andhra Pradesh,student,24500,False,True,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0912,60,female,rural,Andhra Pradesh,self_employed,17500,False,True,False,0.0,none,0,False,True,pucca,1,True,False,,,0,False
+A0913,18,male,urban,Uttar Pradesh,private_job,68300,False,False,False,0.0,none,0,True,True,kutcha,2,True,False,,,0,False
+A0914,46,male,rural,Uttar Pradesh,daily_wage,4900,True,True,True,1.9,none,0,False,False,houseless,0,False,False,,,0,False
+A0915,29,female,rural,Telangana,farmer,8000,False,False,True,1.0,none,0,False,False,pucca,2,True,True,12,male,0,False
+A0916,78,female,rural,Uttar Pradesh,retired,25300,False,False,False,0.0,regular,10000,False,True,pucca,1,True,True,13,male,1,False
+A0917,45,female,rural,Uttar Pradesh,agricultural_labourer,5800,True,True,False,0.0,none,0,False,False,kutcha,2,False,True,1,male,0,True
+A0918,41,male,rural,Tamil Nadu,self_employed,32200,False,False,False,0.0,none,0,False,True,pucca,2,True,True,12,male,0,False
+A0919,63,male,urban,Andhra Pradesh,professional,133100,False,False,False,0.0,none,0,True,True,pucca,2,True,True,15,female,0,False
+A0920,44,female,rural,Andhra Pradesh,agricultural_labourer,15000,False,False,False,0.0,none,0,False,False,kutcha,5,True,False,,,0,False
+A0921,18,male,rural,Tamil Nadu,self_employed,11300,False,True,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0922,52,female,rural,Andhra Pradesh,farmer,3600,False,False,True,0.3,none,0,False,False,houseless,0,False,False,,,0,False
+A0923,56,male,rural,Andhra Pradesh,farmer,7000,True,False,True,3.8,none,0,False,False,kutcha,1,False,True,17,female,0,False
+A0924,63,female,rural,Andhra Pradesh,daily_wage,11800,False,False,False,0.0,none,0,False,True,pucca,3,True,False,,,0,False
+A0925,57,female,urban,Andhra Pradesh,professional,109200,False,False,False,0.0,none,0,True,True,pucca,3,True,False,,,0,False
+A0926,68,female,rural,Andhra Pradesh,agricultural_labourer,8200,False,False,False,0.0,none,0,False,False,pucca,1,True,False,,,0,False
+A0927,38,female,rural,Bihar,agricultural_labourer,9700,False,False,False,0.0,none,0,False,False,semi_pucca,3,True,False,,,0,False
+A0928,43,male,rural,Tamil Nadu,farmer,6600,False,False,True,2.0,none,0,False,False,semi_pucca,4,False,False,,,0,False
+A0929,58,male,urban,Karnataka,govt_employee,39000,False,False,False,0.0,regular,0,False,False,pucca,2,True,True,15,male,0,False
+A0930,38,male,rural,Andhra Pradesh,daily_wage,8200,True,True,False,0.0,none,0,False,False,semi_pucca,4,False,True,8,male,0,False
+A0931,26,male,urban,Andhra Pradesh,govt_employee,62000,False,False,False,0.0,regular,0,True,True,pucca,2,True,False,,,0,False
+A0932,64,female,rural,Bihar,daily_wage,20500,True,True,False,0.0,none,0,False,True,kutcha,2,True,False,,,0,False
+A0933,33,male,urban,Andhra Pradesh,daily_wage,10100,False,False,False,0.0,none,0,False,False,pucca,1,False,False,,,0,False
+A0934,52,male,rural,Andhra Pradesh,self_employed,4400,True,True,True,1.7,none,0,False,False,kutcha,3,False,True,5,male,1,False
+A0935,63,female,rural,Tamil Nadu,farmer,22700,False,False,True,0.9,none,0,False,True,pucca,2,True,True,3,male,0,False
+A0936,54,female,urban,Maharashtra,govt_employee,37500,False,False,False,0.0,group_d,0,False,False,pucca,2,True,True,2,male,0,False
+A0937,50,male,urban,Telangana,professional,28800,False,False,False,0.0,none,0,False,True,pucca,5,True,False,,,0,False
+A0938,54,female,urban,Telangana,professional,28600,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0939,75,male,urban,Andhra Pradesh,govt_employee,30300,False,False,False,0.0,group_d,0,False,False,pucca,2,True,True,2,female,0,False
+A0940,51,male,rural,Odisha,daily_wage,9700,False,False,False,0.0,none,0,False,False,pucca,2,True,False,,,0,False
+A0941,39,female,rural,Karnataka,farmer,3800,True,False,True,12.4,none,0,False,False,semi_pucca,2,False,True,7,male,0,False
+A0942,62,female,rural,Maharashtra,private_job,55700,False,False,True,3.4,none,0,False,False,semi_pucca,4,True,False,,,0,False
+A0943,38,female,rural,Karnataka,self_employed,12500,False,True,False,0.0,none,0,False,False,semi_pucca,3,True,True,9,male,2,False
+A0944,30,male,rural,Karnataka,farmer,4900,True,True,True,1.3,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0945,52,female,rural,Andhra Pradesh,agricultural_labourer,4000,False,False,False,0.0,none,0,False,False,kutcha,4,True,True,10,female,0,False
+A0946,36,female,rural,Andhra Pradesh,self_employed,5300,True,False,False,0.0,none,0,False,False,houseless,0,True,False,,,0,False
+A0947,48,female,rural,Andhra Pradesh,private_job,53100,False,False,True,2.0,none,0,False,True,pucca,2,False,True,5,female,0,False
+A0948,50,male,rural,Odisha,farmer,9600,False,False,True,2.5,none,0,False,False,pucca,2,True,False,,,0,False
+A0949,44,male,rural,Uttar Pradesh,farmer,10400,False,False,True,3.8,none,0,False,False,semi_pucca,2,True,False,,,0,False
+A0950,59,male,urban,Andhra Pradesh,private_job,23100,False,False,False,0.0,none,0,False,False,pucca,4,True,False,,,0,False
+A0951,43,male,urban,Andhra Pradesh,private_job,26900,False,False,False,0.0,none,0,False,False,semi_pucca,4,True,False,,,0,False
+A0952,23,male,rural,Telangana,agricultural_labourer,2300,True,False,False,0.0,none,0,False,False,semi_pucca,2,False,False,,,0,False
+A0953,29,female,rural,Andhra Pradesh,agricultural_labourer,10500,False,False,True,1.2,none,0,False,False,pucca,3,True,False,,,0,False
+A0954,18,female,urban,Andhra Pradesh,professional,121100,False,False,False,0.0,none,0,True,True,pucca,2,True,False,,,0,False
